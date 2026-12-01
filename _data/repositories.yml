@@ -1,14 +1,11 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - ChuanfuChen
 
-repo_description_lines_max: 2
+repo_description_lines_max: 3
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - ChuanfuChen/obsidian-heic-preview
+  - ChuanfuChen/obsidian-icns-preview
+  - ChuanfuChen/obsidian-iwork-preview
+  # 可选：把本站源码也列进去（想加就取消下面一行的注释）
+  # - ChuanfuChen/ChuanfuChen.github.io
