@@ -486,6 +486,21 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
+            },},{id: "projects-heic-image-preview",
+          title: 'HEIC Image Preview',
+          description: "Decode .heic and .heif photos inside Obsidian — libheif compiled to WebAssembly, bundled in a single main.js, fully offline.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/obsidian-heic-preview/";
+            },},{id: "projects-icns-preview",
+          title: 'ICNS Preview',
+          description: "Preview Apple .icns icon files inside Obsidian — tab, modal or inline — with a pure-JavaScript parser and zero dependencies.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/obsidian-icns-preview/";
+            },},{id: "projects-iwork-preview",
+          title: 'iWork Preview',
+          description: "Preview Pages, Numbers and Keynote documents inside Obsidian — cover rendering, zoom, embedded media and one-click export, fully local.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/obsidian-iwork-preview/";
             },},{
         id: 'social-email',
         title: 'email',
