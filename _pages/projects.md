@@ -5,7 +5,7 @@ permalink: /projects/
 description: A growing collection of cool projects.
 nav: true
 nav_order: 3
-display_categories: [research, code, work, fun]
+display_categories: [research, obsidian, work, fun]
 horizontal: false
 ---
 
