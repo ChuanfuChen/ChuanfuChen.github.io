@@ -4,15 +4,14 @@
     "label": "Scientist",
     "image": "",
     "email": "chuanfu.chen@physics.msu.ru",
-    "phone": "+7 (925) 240-3456",
     "url": "https://chuanfuchen.github.io/",
     "summary": "Associate Professor at Dalian Maritime University, research on ionosphere, GNSS signal processing and space weather.",
     "location": {
-      "address": "st. Leninskie Gory, house 1, building E, Moscow, Russia",
-      "postalCode": "119991",
-      "city": "Moscow",
-      "countryCode": "RU",
-      "region": "Moscow"
+      "address": "Dalian Maritime University, Dalian, China",
+      "postalCode": "116026",
+      "city": "Dalian",
+      "countryCode": "CN",
+      "region": "Liaoning"
     },
     "profiles": [
       {
