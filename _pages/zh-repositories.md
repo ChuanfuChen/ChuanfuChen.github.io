@@ -12,21 +12,24 @@ nav: false
 
 ## 插件
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
+<div class="row row-cols-1 row-cols-md-3">
+  {% for repo in site.data.repositories.repositories %}
+  <div class="col mb-4">
+    <div style="height:100%;display:flex;flex-direction:column;padding:1rem 1.1rem;border:1px solid var(--global-divider-color);border-radius:8px;background:var(--global-card-bg-color);">
+      <h3 style="font-size:1.02rem;font-weight:600;margin:0 0 .5rem;">{{ repo.name }}</h3>
+      <p style="font-size:.88rem;line-height:1.5;margin:0 0 .75rem;">{{ repo.desc_zh }}</p>
+      <p style="font-size:.75rem;line-height:1.5;margin:0 0 .9rem;color:var(--global-text-color-light, #828282);">{{ repo.files }} · Obsidian ≥ {{ repo.min_app }} · {{ repo.platform_zh }} · {{ repo.license }}</p>
+      <p style="margin:auto 0 0;font-size:.82rem;">
+        <a href="https://github.com/{{ repo.repo }}" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">源码</a>
+        <span style="color:var(--global-divider-color, #ddd);margin:0 .5rem;">|</span>
+        <a href="https://github.com/{{ repo.repo }}/releases" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">下载</a>
+      </p>
+    </div>
+  </div>
   {% endfor %}
 </div>
 
-### 各自处理什么文件
-
-| 插件 | 文件类型 | 最低 Obsidian | 平台 |
-| :-- | :-- | :-- | :-- |
-| [HEIC Image Preview](https://github.com/ChuanfuChen/obsidian-heic-preview) | `.heic` `.heif` `.hif` | 1.4.0 | 仅桌面版 |
-| [ICNS Preview](https://github.com/ChuanfuChen/obsidian-icns-preview) | `.icns` | 1.5.0 | 仅桌面版 |
-| [iWork Preview](https://github.com/ChuanfuChen/obsidian-iwork-preview) | `.pages` `.numbers` `.key` `.keynote` | 1.4.0 | 桌面版 † |
-
-† iWork 的 manifest 没有标 `isDesktopOnly`，但插件是按桌面版设计和测试的。
+*平台说明：iWork 的 manifest 没有标 `isDesktopOnly`，但插件是按桌面版设计和测试的。*
 
 ### 安装
 
@@ -53,20 +56,6 @@ ChuanfuChen/obsidian-iwork-preview
 
 ## GitHub
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-
-{% if site.repo_trophies.enabled %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_trophies.liquid username=user %}
-  {% endfor %}
-</div>
-{% endif %}
-
-问题反馈、功能建议、PR 都欢迎提到各仓库的 issue 里。
+其余都在 [github.com/ChuanfuChen](https://github.com/ChuanfuChen)。问题反馈、功能建议、PR 都欢迎提到各仓库的 issue 里，我都会看。
 
 本站用 [al-folio](https://github.com/alshedivat/al-folio) 模板跑在 Jekyll 上，由 GitHub Actions 从 [ChuanfuChen/ChuanfuChen.github.io](https://github.com/ChuanfuChen/ChuanfuChen.github.io) 自动构建并部署。

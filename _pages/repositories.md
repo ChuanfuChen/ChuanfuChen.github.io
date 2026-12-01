@@ -13,21 +13,24 @@ Every tool below started as a file I needed to read inside my own vault and coul
 
 ## Plugins
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
+<div class="row row-cols-1 row-cols-md-3">
+  {% for repo in site.data.repositories.repositories %}
+  <div class="col mb-4">
+    <div style="height:100%;display:flex;flex-direction:column;padding:1rem 1.1rem;border:1px solid var(--global-divider-color);border-radius:8px;background:var(--global-card-bg-color);">
+      <h3 style="font-size:1.02rem;font-weight:600;margin:0 0 .5rem;">{{ repo.name }}</h3>
+      <p style="font-size:.88rem;line-height:1.5;margin:0 0 .75rem;">{{ repo.desc_en }}</p>
+      <p style="font-size:.75rem;line-height:1.5;margin:0 0 .9rem;color:var(--global-text-color-light, #828282);">{{ repo.files }} · Obsidian ≥ {{ repo.min_app }} · {{ repo.platform_en }} · {{ repo.license }}</p>
+      <p style="margin:auto 0 0;font-size:.82rem;">
+        <a href="https://github.com/{{ repo.repo }}" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">Source</a>
+        <span style="color:var(--global-divider-color, #ddd);margin:0 .5rem;">|</span>
+        <a href="https://github.com/{{ repo.repo }}/releases" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">Releases</a>
+      </p>
+    </div>
+  </div>
   {% endfor %}
 </div>
 
-### What each one handles
-
-| Plugin | File types | Minimum Obsidian | Platform |
-| :-- | :-- | :-- | :-- |
-| [HEIC Image Preview](https://github.com/ChuanfuChen/obsidian-heic-preview) | `.heic` `.heif` `.hif` | 1.4.0 | Desktop only |
-| [ICNS Preview](https://github.com/ChuanfuChen/obsidian-icns-preview) | `.icns` | 1.5.0 | Desktop only |
-| [iWork Preview](https://github.com/ChuanfuChen/obsidian-iwork-preview) | `.pages` `.numbers` `.key` `.keynote` | 1.4.0 | Desktop † |
-
-† The iWork manifest does not set `isDesktopOnly`, but the plugin is designed and tested against the desktop app.
+*Platform note: the iWork manifest does not set `isDesktopOnly`, but the plugin is designed and tested against the desktop app.*
 
 ### Install
 
@@ -54,20 +57,6 @@ The folder name must equal the plugin id: `heic-image-preview`, `icns-preview`, 
 
 ## GitHub
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-
-{% if site.repo_trophies.enabled %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_trophies.liquid username=user %}
-  {% endfor %}
-</div>
-{% endif %}
-
-Bug reports, feature requests and pull requests are welcome in each repository's issue tracker.
+Everything else lives on [github.com/ChuanfuChen](https://github.com/ChuanfuChen). Bug reports, feature requests and pull requests are welcome in each repository's issue tracker; I read all of them.
 
 This site itself is [al-folio](https://github.com/alshedivat/al-folio) on Jekyll, built and deployed by GitHub Actions from [ChuanfuChen/ChuanfuChen.github.io](https://github.com/ChuanfuChen/ChuanfuChen.github.io).

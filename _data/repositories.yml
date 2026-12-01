@@ -1,11 +1,40 @@
-github_users:
-  - ChuanfuChen
+# repositories 页面用的清单。纯 HTML 卡片，不依赖任何第三方图片服务。
+# 每张卡片渲染成：名称 + 描述 + 元信息行 + Source / Releases 两个按钮。
+# 描述分中英两份，两个页面各自取用，改这里一处即可。
 
-repo_description_lines_max: 3
+repositories:
+  - name: HEIC Image Preview
+    repo: ChuanfuChen/obsidian-heic-preview
+    files: ".heic .heif .hif"
+    min_app: "1.4.0"
+    platform_en: "Desktop only"
+    platform_zh: "仅桌面版"
+    license: "MIT"
+    desc_en: >-
+      Decode .heic and .heif photos inside Obsidian — libheif compiled to
+      WebAssembly, bundled in a single main.js, fully offline.
+    desc_zh: 在 Obsidian 里直接打开 iPhone 拍的 .heic / .heif 照片：libheif 编译成 WebAssembly 打包进单个 main.js，缩放、平移、嵌进笔记，全程离线。
 
-github_repos:
-  - ChuanfuChen/obsidian-heic-preview
-  - ChuanfuChen/obsidian-icns-preview
-  - ChuanfuChen/obsidian-iwork-preview
-  # 可选：把本站源码也列进去（想加就取消下面一行的注释）
-  # - ChuanfuChen/ChuanfuChen.github.io
+  - name: ICNS Preview
+    repo: ChuanfuChen/obsidian-icns-preview
+    files: ".icns"
+    min_app: "1.5.0"
+    platform_en: "Desktop only"
+    platform_zh: "仅桌面版"
+    license: "MIT"
+    desc_en: >-
+      Preview Apple .icns icon files inside Obsidian — tab, modal or inline —
+      with a pure-JavaScript parser and zero dependencies.
+    desc_zh: 在标签页、弹窗或笔记正文里看 macOS 的 .icns 图标：纯 JavaScript 解析容器，取内部分辨率最高的那张 PNG，零依赖，Windows / Linux 也能用。
+
+  - name: iWork Preview
+    repo: ChuanfuChen/obsidian-iwork-preview
+    files: ".pages .numbers .key .keynote"
+    min_app: "1.4.0"
+    platform_en: "Desktop"
+    platform_zh: "桌面版"
+    license: "MIT"
+    desc_en: >-
+      Preview Pages, Numbers and Keynote documents inside Obsidian — cover
+      rendering, zoom, embedded media and one-click export, fully local.
+    desc_zh: 预览 Pages / Numbers / Keynote 文档的封面：缩放、内嵌图片浏览、一键导出，同名 PDF 在场时自动切到矢量渲染，全本地解析。
