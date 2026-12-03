@@ -1452,7 +1452,7 @@ figure.cover {
     border: 1px solid var(--global-divider-color);
     border-radius: 999px;
     color: var(--global-text-color-light);
-    font-size: 0.74rem;
+    font-size: 0.8rem;
     font-weight: 500;
     letter-spacing: 0.02em;
     line-height: 1.15;
@@ -1478,8 +1478,9 @@ figure.cover {
 
   .i18n-menu {
     position: absolute;
-    top: calc(100% + 0.4rem);
+    top: 100%;
     right: 0;
+    margin-top: 0.4rem;
     z-index: 1035;
     min-width: 8.5rem;
     padding: 0.3rem;
@@ -1650,7 +1651,6 @@ figure.cover {
   }
 
   #navbar .navbar-nav .nav-item .nav-link {
-    font-size: 0.88rem;
     padding-right: 0.45rem;
     padding-left: 0.45rem;
   }
@@ -1659,9 +1659,9 @@ figure.cover {
 /* Long Russian labels: shrink the type before anything is allowed to wrap. */
 @media (min-width: 768px) {
   html[lang^='ru'] #navbar .navbar-nav .nav-item .nav-link {
-    font-size: 0.82rem;
-    padding-right: 0.36rem;
-    padding-left: 0.36rem;
+    font-size: 0.85rem;
+    padding-right: 0.34rem;
+    padding-left: 0.34rem;
   }
 }
 
@@ -1678,8 +1678,11 @@ figure.cover {
   }
 
   #navbar .navbar-nav .nav-item .nav-link {
-    font-size: 0.82rem;
     padding-right: 0.35rem;
     padding-left: 0.35rem;
+  }
+
+  html[lang^='ru'] #navbar .navbar-nav .nav-item .nav-link {
+    font-size: 0.8rem;
   }
 }
