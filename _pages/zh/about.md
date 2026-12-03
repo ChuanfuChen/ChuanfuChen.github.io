@@ -5,7 +5,7 @@ lang_ref: about
 display_name: 陈川福
 title: 关于
 permalink: /zh/
-subtitle: <a href="https://dissovet.msu.ru/dissertation/3411">物理—数学科学副博士（Ph.D.）</a>，罗蒙诺索夫莫斯科国立大学
+subtitle: <a href="https://dissovet.msu.ru/dissertation/3411">物理数学博士（Ph.D.）</a>，罗蒙诺索夫莫斯科国立大学
 
 profile:
   align: right
