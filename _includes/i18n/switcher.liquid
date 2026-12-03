@@ -4,39 +4,58 @@
   {%- assign i18n_alts = site.pages | where: "lang_ref", page.lang_ref -%}
 {%- endif -%}
 {%- assign i18n_languages = site.data.i18n_languages -%}
-{%- assign page_i18n = site.data.i18n[page_lang] -%}
+{%- assign i18n_current = i18n_languages | where: "code", page_lang | first -%}
 
 {%- comment -%}
-  Language switcher: three real links, so it works with JavaScript disabled.
+  Language switcher: one button showing the current language, with a menu that
+  opens on hover (pointer) or on click (touch). Every entry is still a real
+  <a href>, so switching keeps working without JavaScript — CSS :focus-within
+  keeps the menu reachable from the keyboard.
   The active language is the one declared by the page being rendered; every
   other entry points at the same `lang_ref` in that language. When a page has
   no translation at all, the link falls back to that language's home page.
 {%- endcomment -%}
-<div class="i18n-switch" role="group" aria-label="{{ 'meta.switch_language' | t }}" data-i18n-switch>
-  {%- for l in i18n_languages -%}
-    {%- assign i18n_target = i18n_alts | where: "lang", l.code | first -%}
-    {%- if l.code == page_lang -%}
-      {%- comment -%} Current language always points at this exact page. {%- endcomment -%}
-      {%- assign i18n_href = page.url -%}
-      {%- assign i18n_available = true -%}
-    {%- elsif i18n_target -%}
-      {%- assign i18n_href = i18n_target.url -%}
-      {%- assign i18n_available = true -%}
-    {%- else -%}
-      {%- assign i18n_href = l.home -%}
-      {%- assign i18n_available = false -%}
-    {%- endif -%}
-    <a
-      class="i18n-option{% if l.code == page_lang %} is-active{% endif %}{% unless i18n_available %} is-fallback{% endunless %}"
-      href="{{ i18n_href | relative_url }}"
-      hreflang="{{ l.hreflang }}"
-      lang="{{ l.code }}"
-      title="{{ l.name }}{% unless i18n_available %} — {{ 'notice.unavailable' | t: l.code }}{% endunless %}"
-      data-lang="{{ l.code }}"
-      {% if l.code == page_lang %}
-        aria-current="true"
-      {% endif %}
-      >{{ l.short }}</a
-    >
-  {%- endfor -%}
+<div class="i18n-switch" data-i18n-switch>
+  <button
+    class="i18n-trigger"
+    type="button"
+    aria-haspopup="true"
+    aria-expanded="false"
+    aria-label="{{ 'meta.switch_language' | t }}"
+  >
+    <span class="i18n-current">{{ i18n_current.short | default: page_lang }}</span>
+    <i class="ti ti-chevron-down" aria-hidden="true"></i>
+  </button>
+  <div class="i18n-menu">
+    {%- for l in i18n_languages -%}
+      {%- assign i18n_target = i18n_alts | where: "lang", l.code | first -%}
+      {%- if l.code == page_lang -%}
+        {%- comment -%} Current language always points at this exact page. {%- endcomment -%}
+        {%- assign i18n_href = page.url -%}
+        {%- assign i18n_available = true -%}
+      {%- elsif i18n_target -%}
+        {%- assign i18n_href = i18n_target.url -%}
+        {%- assign i18n_available = true -%}
+      {%- else -%}
+        {%- assign i18n_href = l.home -%}
+        {%- assign i18n_available = false -%}
+      {%- endif -%}
+      <a
+        class="i18n-option{% if l.code == page_lang %} is-active{% endif %}{% unless i18n_available %} is-fallback{% endunless %}"
+        href="{{ i18n_href | relative_url }}"
+        hreflang="{{ l.hreflang }}"
+        lang="{{ l.code }}"
+        title="{{ l.name }}{% unless i18n_available %} — {{ 'notice.unavailable' | t: l.code }}{% endunless %}"
+        data-lang="{{ l.code }}"
+        {% if l.code == page_lang %}
+          aria-current="true"
+        {% endif %}
+      >
+        <span class="i18n-name">{{ l.name }}</span>
+        {%- unless l.short == l.name -%}
+          <span class="i18n-tag">{{ l.short }}</span>
+        {%- endunless -%}
+      </a>
+    {%- endfor -%}
+  </div>
 </div>

@@ -1425,8 +1425,9 @@ figure.cover {
 }
 
 /* --------------------------------------------------------------------------
-   Language switcher — segmented pill in the navbar, plus the notice shown on
-   pages that are still served in the fallback language.
+   Language switcher — a compact button in the navbar that opens the three
+   languages on hover (pointer) or on click (touch); plus the notice shown on
+   pages that are still served in a fallback language.
    -------------------------------------------------------------------------- */
 
 .i18n-switch-item {
@@ -1435,54 +1436,171 @@ figure.cover {
 }
 
 .i18n-switch {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 2px;
-  margin-left: 0.85rem;
-  padding: 2px;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 999px;
+  flex: none;
+  margin-left: 0.9rem;
   line-height: 1;
 
-  .i18n-option {
-    display: inline-block;
-    padding: 0.3rem 0.5rem;
+  .i18n-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    padding: 0.3rem 0.55rem;
+    background-color: transparent;
+    border: 1px solid var(--global-divider-color);
     border-radius: 999px;
-    font-size: 0.72rem;
+    color: var(--global-text-color-light);
+    font-size: 0.74rem;
     font-weight: 500;
     letter-spacing: 0.02em;
-    color: var(--global-text-color-light) !important;
-    text-decoration: none !important;
+    line-height: 1.15;
+    white-space: nowrap;
+    cursor: pointer;
     transition:
       color 0.15s ease,
-      background-color 0.15s ease;
+      border-color 0.15s ease;
+
+    i {
+      font-size: 0.72rem;
+      opacity: 0.75;
+      transition: transform 0.15s ease;
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      outline: none;
+    }
+  }
+
+  .i18n-menu {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    right: 0;
+    z-index: 1035;
+    min-width: 8.5rem;
+    padding: 0.3rem;
+    background-color: var(--global-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.45rem;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition:
+      opacity 0.14s ease,
+      transform 0.14s ease,
+      visibility 0.14s;
+
+    /* invisible bridge: the pointer can travel from the button into the menu */
+    &::before {
+      content: '';
+      position: absolute;
+      top: -0.5rem;
+      right: 0;
+      left: 0;
+      height: 0.5rem;
+    }
+  }
+
+  &:hover .i18n-menu,
+  &:focus-within .i18n-menu,
+  &.is-open .i18n-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  &:hover .i18n-trigger i,
+  &:focus-within .i18n-trigger i,
+  &.is-open .i18n-trigger i {
+    transform: rotate(180deg);
+  }
+
+  .i18n-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.38rem 0.5rem;
+    border-radius: 0.3rem;
+    color: var(--global-text-color) !important;
+    font-size: 0.78rem;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition:
+      background-color 0.12s ease,
+      color 0.12s ease;
+
+    .i18n-tag {
+      color: var(--global-text-color-light);
+      font-size: 0.64rem;
+      letter-spacing: 0.04em;
+    }
 
     &:hover {
       color: var(--global-theme-color) !important;
-      text-decoration: none;
+      background-color: rgba(127, 127, 127, 0.1);
     }
 
     &.is-active {
-      background-color: var(--global-theme-color);
-      color: var(--global-bg-color) !important;
+      color: var(--global-theme-color) !important;
       font-weight: 600;
+      background-color: rgba(127, 127, 127, 0.08);
     }
 
     /* language exists, but not for this page: still clickable, dimmed */
     &.is-fallback {
-      opacity: 0.55;
+      opacity: 0.6;
     }
   }
 }
 
+/* Phones: the menu sits in the collapsed navbar, so drop the floating card and
+   let the button expand it in place. */
 @media (max-width: 767.98px) {
   .i18n-switch-item {
-    justify-content: flex-end;
-    padding: 0.5rem 0;
+    padding: 0.4rem 0;
   }
 
   .i18n-switch {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 100%;
     margin-left: 0;
+
+    .i18n-trigger {
+      padding: 0.35rem 0.7rem;
+      font-size: 0.82rem;
+    }
+
+    .i18n-menu {
+      position: static;
+      display: none;
+      width: 100%;
+      margin-top: 0.5rem;
+      padding: 0.25rem;
+      background-color: var(--global-bg-color);
+      border: 1px solid var(--global-divider-color);
+      border-radius: 0.45rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+
+    &.is-open .i18n-menu {
+      display: block;
+    }
+
+    .i18n-option {
+      padding: 0.45rem 0.5rem;
+      font-size: 0.92rem;
+    }
   }
 }
 
@@ -1514,19 +1632,16 @@ figure.cover {
   border-left-style: dashed;
 }
 
-/* Russian and Chinese labels are 1.2–1.6× wider than English. A slightly wider
-   bar, a touch tighter type and a fixed-width switcher keep all of it on one
-   line down to 992px; below that the nav wraps onto a second line. */
+/* --------------------------------------------------------------------------
+   Navbar alignment.
+   The bar uses the theme's own container width, so its right edge lands on the
+   same vertical line as the text column below it — the same geometry as the
+   unmodified al-folio header. Russian labels are the long ones, so the type
+   tightens a notch wherever the labels would otherwise push the bar out.
+   -------------------------------------------------------------------------- */
+
 .navbar-nav .nav-item .nav-link {
   white-space: nowrap;
-}
-
-.i18n-switch {
-  flex: none;
-
-  .i18n-option {
-    white-space: nowrap;
-  }
 }
 
 @media (min-width: 768px) {
@@ -1535,34 +1650,23 @@ figure.cover {
   }
 
   #navbar .navbar-nav .nav-item .nav-link {
-    font-size: 0.9rem;
-    padding-right: 0.5rem;
-    padding-left: 0.5rem;
+    font-size: 0.88rem;
+    padding-right: 0.45rem;
+    padding-left: 0.45rem;
   }
 }
 
-/* Roomy screens: give the bar enough width for the long Russian labels. */
-@media (min-width: 1200px) {
-  #navbar .container {
-    max-width: 1320px;
+/* Long Russian labels: shrink the type before anything is allowed to wrap. */
+@media (min-width: 768px) {
+  html[lang^='ru'] #navbar .navbar-nav .nav-item .nav-link {
+    font-size: 0.82rem;
+    padding-right: 0.36rem;
+    padding-left: 0.36rem;
   }
 }
 
-/* Laptops: keep one line by dropping the site name and tightening the type.
-   The name is still the home link in the menu and in the footer. */
-@media (min-width: 1100px) and (max-width: 1199.98px) {
-  #navbar .navbar-brand {
-    display: none;
-  }
-
-  #navbar .navbar-nav .nav-item .nav-link {
-    font-size: 0.84rem;
-    padding-right: 0.4rem;
-    padding-left: 0.4rem;
-  }
-}
-
-/* Tablets and small laptops: let the nav wrap instead of clipping. */
+/* Small laptops and tablets: the site name yields to the menu, which is still
+   the way back home from every page. */
 @media (min-width: 768px) and (max-width: 1099.98px) {
   #navbar .navbar-brand {
     display: none;
@@ -1574,8 +1678,8 @@ figure.cover {
   }
 
   #navbar .navbar-nav .nav-item .nav-link {
-    font-size: 0.84rem;
-    padding-right: 0.4rem;
-    padding-left: 0.4rem;
+    font-size: 0.82rem;
+    padding-right: 0.35rem;
+    padding-left: 0.35rem;
   }
 }
