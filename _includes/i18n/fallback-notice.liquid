@@ -1,0 +1,23 @@
+{%- comment -%}
+  Shown above the content when a page is either
+    * a generated English copy served under /zh/ or /ru/ (page.fallback_from), or
+    * a hand-written translation still marked `translation_status: draft`.
+  Remove the draft flag once a native speaker has reviewed the text.
+{%- endcomment -%}
+{%- if page.fallback_from -%}
+  {%- assign english_page = site.pages | where: "lang_ref", page.lang_ref | where: "lang", "en" | first -%}
+  <div class="i18n-notice" role="note">
+    <i class="ti ti-info-circle" aria-hidden="true"></i>
+    <span>{{ 'notice.fallback' | t }}</span>
+    {%- if english_page %}
+      <a class="i18n-notice-link" href="{{ english_page.url | relative_url }}" hreflang="en" lang="en">
+        {{- 'notice.fallback_short' | t -}}
+      </a>
+    {%- endif %}
+  </div>
+{%- elsif page.translation_status == 'draft' -%}
+  <div class="i18n-notice i18n-notice-draft" role="note">
+    <i class="ti ti-pencil" aria-hidden="true"></i>
+    <span>{{ 'notice.draft' | t }}</span>
+  </div>
+{%- endif -%}

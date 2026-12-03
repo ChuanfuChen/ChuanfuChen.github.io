@@ -1,10 +1,17 @@
 <header>
+  {%- assign page_lang = page.lang | default: site.lang | default: 'en' -%}
+  {%- assign page_i18n = site.data.i18n[page_lang] -%}
+  {%- assign about_page = site.pages | where: "lang", page_lang | where: "lang_ref", "about" | first -%}
+  {%- assign home_url = about_page.url | default: '/' -%}
+
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav id="navbar" class="navbar navbar-light navbar-expand-md {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% if page.permalink != '/' %}
-        <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
-          {% if site.title == 'blank' %}
+      {% if page.lang_ref != 'about' %}
+        <a class="navbar-brand title font-weight-lighter" href="{{ home_url | relative_url }}">
+          {% if page_i18n.meta.brand != blank %}
+            {{- page_i18n.meta.brand -}}
+          {% elsif site.title == 'blank' %}
             {% if site.first_name %}
               <span class="font-weight-bold">
                 {{- site.first_name -}}
@@ -32,9 +39,9 @@
         data-target="#navbarNav"
         aria-controls="navbarNav"
         aria-expanded="false"
-        aria-label="Toggle navigation"
+        aria-label="{{ 'ui.menu' | t }}"
       >
-        <span class="sr-only">Toggle navigation</span>
+        <span class="sr-only">{{ 'ui.menu' | t }}</span>
         <span class="icon-bar top-bar"></span>
         <span class="icon-bar middle-bar"></span>
         <span class="icon-bar bottom-bar"></span>
@@ -42,24 +49,21 @@
 
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
-          {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
-          {% endfor %}
-
-          <!-- About -->
-          <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/' | relative_url }}">
-              {{- about_title }}
-              {% if page.permalink == '/' %}
+          <!-- About / home, rendered in the current language -->
+          <li class="nav-item {% if page.lang_ref == 'about' %}active{% endif %}">
+            <a class="nav-link" href="{{ home_url | relative_url }}">
+              {{- page_i18n.nav.about | default: 'about' }}
+              {% if page.lang_ref == 'about' %}
                 <span class="sr-only">(current)</span>
               {% endif %}
             </a>
           </li>
 
-          <!-- Other pages -->
-          {% assign sorted_pages = site.pages | sort: 'nav_order' %}
+          <!-- Other pages: only those written in (or generated for) this language -->
+          {% assign sorted_pages = site.pages | where: "lang", page_lang | sort: 'nav_order' %}
           {% for p in sorted_pages %}
-            {% if p.nav and p.autogen == null %}
+            {% if p.nav and p.autogen == null and p.lang_ref != 'about' %}
+              {% assign nav_label = page_i18n.nav[p.lang_ref] | default: p.title %}
               {% if p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}
@@ -67,7 +71,7 @@
                     {% assign has_active_child = true %}
                   {% endif %}
                 {% endfor %}
-                <li class="nav-item dropdown {% if page.title == p.title or has_active_child %}active{% endif %}">
+                <li class="nav-item dropdown {% if page.lang_ref == p.lang_ref or has_active_child %}active{% endif %}">
                   <a
                     class="nav-link dropdown-toggle"
                     href="#"
@@ -77,8 +81,8 @@
                     aria-haspopup="true"
                     aria-expanded="false"
                   >
-                    {{- p.title }}
-                    {% if page.title == p.title or has_active_child %}
+                    {{- nav_label }}
+                    {% if page.lang_ref == p.lang_ref or has_active_child %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
                   </a>
@@ -87,29 +91,27 @@
                       {% if child.title == 'divider' %}
                         <div class="dropdown-divider"></div>
                       {% else %}
+                        {% assign child_label = page_i18n.nav[child.title] | default: child.title %}
                         <a
                           class="dropdown-item {% if page.title == child.title %}active{% endif %}"
-                          href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | relative_url }}{% endif %}"
+                          href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | lang_url | relative_url }}{% endif %}"
                         >
-                          {{- child.title -}}
+                          {{- child_label -}}
                         </a>
                       {% endif %}
                     {% endfor %}
                   </div>
                 </li>
               {% else %}
-                {% assign parent_link = p.permalink | remove: 'index.html' %}
-                <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
+                <li class="nav-item {% if page.lang_ref == p.lang_ref %}active{% endif %}">
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
-                  {%- elsif p.permalink contains '/blog/' -%}
-                    {%- assign url = '/blog/' -%}
                   {%- else -%}
                     {%- assign url = p.url -%}
                   {%- endif %}
                   <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
-                    {% if page.url contains p.url %}
+                    {{- nav_label }}
+                    {% if page.lang_ref == p.lang_ref %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
                   </a>
@@ -117,10 +119,14 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+
+          <!-- Language switcher: one click, keeps you on the same page -->
+          <li class="nav-item i18n-switch-item">{% include i18n/switcher.liquid %}</li>
+
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
-              <button id="search-toggle" title="Search" onclick="openSearchModal()">
+              <button id="search-toggle" title="{{ 'ui.search' | t }}" onclick="openSearchModal()">
                 <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
               </button>
             </li>
@@ -128,7 +134,7 @@
           {% if site.enable_darkmode %}
             <!-- Toogle theme mode -->
             <li class="toggle-container">
-              <button id="light-toggle" title="Change theme">
+              <button id="light-toggle" title="{{ 'ui.theme' | t }}">
                 <i class="ti ti-sun-moon" id="light-toggle-system"></i>
                 <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
                 <i class="ti ti-sun-filled" id="light-toggle-light"></i>

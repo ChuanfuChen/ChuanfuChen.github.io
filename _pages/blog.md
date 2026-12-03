@@ -1,5 +1,7 @@
 ---
 layout: default
+lang: en
+lang_ref: blog
 permalink: /blog/
 title: blog
 nav: true
@@ -17,6 +19,8 @@ pagination:
 ---
 
 <div class="post">
+{% assign page_lang_key = page.lang | default: site.lang %}
+{% assign page_date_format = site.data.i18n[page_lang_key].format.date | default: '%B %-d, %Y' %}
 
 {% assign blog_name_size = site.blog_name | size %}
 {% assign blog_description_size = site.blog_description | size %}
@@ -24,8 +28,8 @@ pagination:
 {% if blog_name_size > 0 or blog_description_size > 0 %}
 
   <div class="header-bar">
-    <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
+    <h1>{{ page.blog_name | default: site.blog_name }}</h1>
+    <h2>{{ page.blog_description | default: site.blog_description }}</h2>
   </div>
   {% endif %}
 
@@ -84,7 +88,7 @@ pagination:
                     {% assign year = post.date | date: "%Y" %}
     
                     <p class="post-meta">
-                      {{ read_time }} min read &nbsp; &middot; &nbsp;
+                      {{ read_time }} {{ 'ui.min_read' | t }} &nbsp; &middot; &nbsp;
                       <a href="{{ year | prepend: '/blog/' | relative_url }}">
                         <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
                     </p>
@@ -141,8 +145,8 @@ pagination:
       </h3>
       <p>{{ post.description }}</p>
       <p class="post-meta">
-        {{ read_time }} min read &nbsp; &middot; &nbsp;
-        {{ post.date | date: '%B %d, %Y' }}
+        {{ read_time }} {{ 'ui.min_read' | t }} &nbsp; &middot; &nbsp;
+        {{ post.date | date: page_date_format }}
         {% if post.external_source %}
         &nbsp; &middot; &nbsp; {{ post.external_source }}
         {% endif %}

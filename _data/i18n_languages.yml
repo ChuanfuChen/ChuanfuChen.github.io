@@ -1,0 +1,38 @@
+# -----------------------------------------------------------------------------
+# Languages offered on this site — the single source of truth for the switcher,
+# the hreflang tags and the fallback-page generator.
+#
+# To add a language: add an entry here, create `_data/i18n/<code>.yml`, and add
+# `_pages/<code>/` translations as you go. Nothing else hard-codes a language.
+#
+#   code      directory prefix / value of `lang:` in front matter
+#   name      label shown in the switcher (endonym, never translated)
+#   short     compact label used in the navbar pill
+#   hreflang  value for <link rel="alternate" hreflang="…">
+#   home      where the switcher goes when the current page has no translation
+#   dir       text direction
+# -----------------------------------------------------------------------------
+
+- code: en
+  name: English
+  short: EN
+  hreflang: en
+  og_locale: en_US
+  home: /
+  dir: ltr
+
+- code: zh
+  name: 中文
+  short: 中文
+  hreflang: zh-Hans
+  og_locale: zh_CN
+  home: /zh/
+  dir: ltr
+
+- code: ru
+  name: Русский
+  short: РУ
+  hreflang: ru
+  og_locale: ru_RU
+  home: /ru/
+  dir: ltr

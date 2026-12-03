@@ -1,5 +1,7 @@
 ---
 layout: book-shelf
+lang: en
+lang_ref: bookshelf
 title: bookshelf
 permalink: /books/
 nav: false

@@ -1423,3 +1423,159 @@ figure.cover {
     color: #23212d !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Language switcher — segmented pill in the navbar, plus the notice shown on
+   pages that are still served in the fallback language.
+   -------------------------------------------------------------------------- */
+
+.i18n-switch-item {
+  display: flex;
+  align-items: center;
+}
+
+.i18n-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 0.85rem;
+  padding: 2px;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  line-height: 1;
+
+  .i18n-option {
+    display: inline-block;
+    padding: 0.3rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--global-text-color-light) !important;
+    text-decoration: none !important;
+    transition:
+      color 0.15s ease,
+      background-color 0.15s ease;
+
+    &:hover {
+      color: var(--global-theme-color) !important;
+      text-decoration: none;
+    }
+
+    &.is-active {
+      background-color: var(--global-theme-color);
+      color: var(--global-bg-color) !important;
+      font-weight: 600;
+    }
+
+    /* language exists, but not for this page: still clickable, dimmed */
+    &.is-fallback {
+      opacity: 0.55;
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .i18n-switch-item {
+    justify-content: flex-end;
+    padding: 0.5rem 0;
+  }
+
+  .i18n-switch {
+    margin-left: 0;
+  }
+}
+
+.i18n-notice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  align-items: baseline;
+  margin-bottom: 1.75rem;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--global-text-color);
+  background-color: rgba(127, 127, 127, 0.07);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 0 4px 4px 0;
+
+  i {
+    color: var(--global-theme-color);
+  }
+
+  .i18n-notice-link {
+    white-space: nowrap;
+    font-weight: 500;
+  }
+}
+
+.i18n-notice-draft {
+  border-left-style: dashed;
+}
+
+/* Russian and Chinese labels are 1.2–1.6× wider than English. A slightly wider
+   bar, a touch tighter type and a fixed-width switcher keep all of it on one
+   line down to 992px; below that the nav wraps onto a second line. */
+.navbar-nav .nav-item .nav-link {
+  white-space: nowrap;
+}
+
+.i18n-switch {
+  flex: none;
+
+  .i18n-option {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) {
+  #navbar .navbar-nav {
+    align-items: center;
+  }
+
+  #navbar .navbar-nav .nav-item .nav-link {
+    font-size: 0.9rem;
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+  }
+}
+
+/* Roomy screens: give the bar enough width for the long Russian labels. */
+@media (min-width: 1200px) {
+  #navbar .container {
+    max-width: 1320px;
+  }
+}
+
+/* Laptops: keep one line by dropping the site name and tightening the type.
+   The name is still the home link in the menu and in the footer. */
+@media (min-width: 1100px) and (max-width: 1199.98px) {
+  #navbar .navbar-brand {
+    display: none;
+  }
+
+  #navbar .navbar-nav .nav-item .nav-link {
+    font-size: 0.84rem;
+    padding-right: 0.4rem;
+    padding-left: 0.4rem;
+  }
+}
+
+/* Tablets and small laptops: let the nav wrap instead of clipping. */
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  #navbar .navbar-brand {
+    display: none;
+  }
+
+  #navbar .navbar-nav {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  #navbar .navbar-nav .nav-item .nav-link {
+    font-size: 0.84rem;
+    padding-right: 0.4rem;
+    padding-left: 0.4rem;
+  }
+}

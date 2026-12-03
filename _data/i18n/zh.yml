@@ -1,0 +1,61 @@
+# 中文界面文案。只放“界面语言”，不放正文内容（正文放在 _pages/zh/ 里）。
+# 未翻译的键会自动回退到 en.yml。
+
+meta:
+  brand: 陈川福
+  language: 语言
+  switch_language: 切换语言
+
+nav:
+  about: 关于
+  publications: 论文
+  projects: 项目
+  repositories: 开源
+  teaching: 教学
+  cv: 简历
+  blog: 博客
+  news: 动态
+  people: 团队
+  submenus: 更多
+  bookshelf: 书架
+
+ui:
+  search: 搜索
+  theme: 切换主题
+  menu: 展开导航
+  toc: 目录
+  back_to_top: 回到顶部
+  selected_publications: 代表性论文
+  latest_posts: 近期文章
+  news: 动态
+  no_news: 暂无动态
+  references: 参考文献
+  abstract: 摘要
+  code: 代码
+  bibtex: BibTeX
+  cite: 引用
+  copy: 复制
+  copied: 已复制
+  older: 更早
+  newer: 更新
+  page: 页码
+  read_more: 阅读全文
+  comments: 评论
+  pdf: PDF
+  created_on: 发表于
+  min_read: 分钟阅读
+  last_updated: 最后更新
+
+notice:
+  fallback: 此页尚未翻译成中文，以下为英文原文。
+  unavailable: 该页暂无中文版本
+  fallback_short: 英文原文
+  draft: 译文初稿，尚待母语者复核。
+
+translation:
+  status: 翻译进度
+
+format:
+  date: "%Y年%-m月%-d日"
+footer:
+  text: '由 <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> 与 <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> 主题驱动，托管于 <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>。'

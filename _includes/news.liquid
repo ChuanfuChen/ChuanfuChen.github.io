@@ -14,14 +14,22 @@
         {% else %}
           {% assign news_limit = news_size %}
         {% endif %}
+        {% assign page_lang = page.lang | default: site.lang | default: 'en' %}
+        {% assign page_date_format = site.data.i18n[page_lang].format.date | default: '%b %-d, %Y' %}
         {% for item in news limit: news_limit %}
+          {% assign item_tr = site.data.translations.news[item.slug] %}
+          {% assign item_l10n = item_tr[page_lang] %}
           <tr>
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            <th scope="row" style="width: 20%">{{ item.date | date: page_date_format }}</th>
             <td>
               {% if item.inline %}
-                {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+                {% if item_l10n.text %}
+                  {{ item_l10n.text | markdownify | remove: '<p>' | remove: '</p>' | emojify }}
+                {% else %}
+                  {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+                {% endif %}
               {% else %}
-                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+                <a class="news-title" href="{{ item.url | relative_url }}">{{ item_l10n.title | default: item.title }}</a>
               {% endif %}
             </td>
           </tr>
@@ -29,6 +37,6 @@
       </table>
     </div>
   {% else %}
-    <p>No news so far...</p>
+    <p>{{ 'ui.no_news' | t }}</p>
   {% endif %}
 </div>

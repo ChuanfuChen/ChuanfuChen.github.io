@@ -1,5 +1,7 @@
 ---
 layout: profiles
+lang: en
+lang_ref: people
 permalink: /people/
 title: people
 description: members of the lab or group

@@ -1,0 +1,61 @@
+# Русские строки интерфейса. Отсутствующие ключи берутся из en.yml.
+# Здесь только интерфейс; содержательный текст — в _pages/ru/.
+
+meta:
+  brand: Чэнь Чуаньфу
+  language: Язык
+  switch_language: Сменить язык
+
+nav:
+  about: О себе
+  publications: Публикации
+  projects: Проекты
+  repositories: Репозитории
+  teaching: Преподавание
+  cv: Резюме
+  blog: Блог
+  news: Новости
+  people: Коллектив
+  submenus: Ещё
+  bookshelf: Книжная полка
+
+ui:
+  search: Поиск
+  theme: Сменить тему
+  menu: Навигация
+  toc: Содержание
+  back_to_top: Наверх
+  selected_publications: Избранные публикации
+  latest_posts: Последние записи
+  news: Новости
+  no_news: Пока новостей нет…
+  references: Литература
+  abstract: Аннотация
+  code: Код
+  bibtex: BibTeX
+  cite: Цитировать
+  copy: Копировать
+  copied: Скопировано
+  older: Раньше
+  newer: Новее
+  page: Страница
+  read_more: Читать далее
+  comments: Комментарии
+  pdf: PDF
+  created_on: Опубликовано
+  min_read: мин чтения
+  last_updated: Обновлено
+
+notice:
+  fallback: Эта страница пока не переведена — ниже приведён оригинальный текст на английском.
+  unavailable: Эта страница пока не переведена
+  fallback_short: Английский оригинал
+  draft: Черновой перевод — ожидается проверка носителем языка.
+
+translation:
+  status: Состояние перевода
+
+format:
+  date: "%-d.%m.%Y"
+footer:
+  text: 'Работает на <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> и теме <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>. Размещено на <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.'

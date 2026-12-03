@@ -1,13 +1,13 @@
 ---
 layout: page
+lang: en
+lang_ref: repositories
 permalink: /repositories/
 title: repositories
 description: Local-first tools I write for my own research vault — Obsidian plugins that open the file types Obsidian cannot.
 nav: true
 nav_order: 4
 ---
-
-[简体中文](/zh/repositories/)
 
 Every tool below started as a file I needed to read inside my own vault and could not: a photo shot on a phone, an application icon, a document exported from Pages. Each plugin does its parsing on the local machine — no network requests, no uploads, no telemetry, no external binary. The source is public, the issue trackers are open, and the licences are permissive.
 

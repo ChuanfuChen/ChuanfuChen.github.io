@@ -1,5 +1,7 @@
 ---
 layout: page
+lang: en
+lang_ref: projects
 title: projects
 permalink: /projects/
 description: A growing collection of cool projects.

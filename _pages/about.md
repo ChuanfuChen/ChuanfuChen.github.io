@@ -1,5 +1,7 @@
 ---
 layout: about
+lang: en
+lang_ref: about
 title: about
 permalink: /
 subtitle: <a href="https://dissovet.msu.ru/dissertation/3411">Ph.D. in Physics and Mathematics</a>, Lomonosov Moscow State University

@@ -1,0 +1,23 @@
+# -----------------------------------------------------------------------------
+# Per-item translations for the `news` collection.
+# Key = the file name without extension (Jekyll's `doc.slug`).
+# Only translate what exists; any missing language falls back to the original
+# English item. Keep dates and links in the source file — they are not repeated
+# here on purpose, so there is exactly one place to update them.
+#
+# `text` is used for inline items, `title` for items with their own page.
+# -----------------------------------------------------------------------------
+
+announcement_1:
+  zh:
+    text: 获批大连市科技项目
+  ru:
+    text: Получен грант на научно-технический проект города Далянь
+
+announcement_2:
+  zh:
+    title: 入职大连海事大学，任副教授
+    text: 入职大连海事大学，任副教授 ✨😊
+  ru:
+    title: Принят в Далянский морской университет на должность доцента
+    text: Принят в Далянский морской университет на должность доцента ✨😊

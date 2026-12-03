@@ -12,8 +12,11 @@
         %}
       {% endif %}
       <div class="card-body">
-        <h2 class="card-title">{{ project.title }}</h2>
-        <p class="card-text">{{ project.description }}</p>
+        {% assign page_lang = page.lang | default: site.lang | default: 'en' %}
+        {% assign project_tr = site.data.translations.projects[project.slug] %}
+        {% assign project_l10n = project_tr[page_lang] %}
+        <h2 class="card-title">{{ project_l10n.title | default: project.title }}</h2>
+        <p class="card-text">{{ project_l10n.description | default: project.description }}</p>
         <div class="row ml-1 mr-1 p-0">
           {% if project.github %}
             <div class="github-icon">

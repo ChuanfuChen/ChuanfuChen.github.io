@@ -1,5 +1,7 @@
 ---
 layout: page
+lang: en
+lang_ref: publications
 permalink: /publications/
 title: publications
 description: Peer-reviewed journal articles and conference papers, sorted in reverse chronological order.

@@ -1,0 +1,60 @@
+# English UI strings — the reference version.
+# Any key missing from zh.yml / ru.yml falls back to the value here.
+# Keys are addressed with a dot path: {{ 'ui.search' | t }}.
+
+meta:
+  language: Language
+  switch_language: Switch language
+
+nav:
+  # Keyed by the page's `lang_ref`, not by file name.
+  about: about
+  publications: publications
+  projects: projects
+  repositories: repositories
+  teaching: teaching
+  cv: cv
+  blog: blog
+  news: news
+  people: people
+  submenus: more
+  bookshelf: bookshelf
+
+ui:
+  search: Search
+  theme: Change theme
+  menu: Toggle navigation
+  toc: Table of contents
+  back_to_top: Back to top
+  selected_publications: selected publications
+  latest_posts: latest posts
+  news: news
+  no_news: No news so far...
+  references: References
+  abstract: Abstract
+  code: Code
+  bibtex: BibTeX
+  cite: Cite
+  copy: Copy
+  copied: Copied
+  older: Older
+  newer: Newer
+  page: Page
+  read_more: Read more
+  comments: Comments
+  pdf: PDF
+  created_on: Created on
+  min_read: min read
+  last_updated: Last updated
+
+notice:
+  fallback: This page has not been translated into this language yet — the original English text is shown below.
+  unavailable: Not available in this language yet
+  fallback_short: English original
+  draft: Translation draft — a native-speaker review is still pending.
+
+translation:
+  status: Translation status
+
+format:
+  date: "%b %-d, %Y"

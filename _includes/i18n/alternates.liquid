@@ -1,0 +1,18 @@
+{%- comment -%}
+  hreflang cluster for search engines + an x-default pointing at English.
+  Only pages that declare `lang_ref` participate, so posts and generated
+  archive pages are left alone.
+{%- endcomment -%}
+{%- if page.lang_ref -%}
+  {%- assign i18n_alts = site.pages | where: "lang_ref", page.lang_ref -%}
+  {%- for l in site.data.i18n_languages -%}
+    {%- assign alt = i18n_alts | where: "lang", l.code | first -%}
+    {%- if alt %}
+<link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ alt.url | absolute_url }}">
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign alt_default = i18n_alts | where: "lang", site.lang | first -%}
+  {%- if alt_default %}
+<link rel="alternate" hreflang="x-default" href="{{ alt_default.url | absolute_url }}">
+  {%- endif -%}
+{%- endif -%}

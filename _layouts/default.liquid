@@ -1,5 +1,7 @@
 <!doctype html>
-<html lang="{{ site.lang }}">
+{%- assign page_lang = page.lang | default: site.lang | default: 'en' -%}
+{%- assign page_lang_meta = site.data.i18n_languages | where: "code", page_lang | first -%}
+<html lang="{{ page_lang }}" dir="{{ page_lang_meta.dir | default: 'ltr' }}">
   <!-- Head -->
   <head>
     {% if page.redirect %}
@@ -22,6 +24,7 @@
 
     <!-- Content -->
     <div class="container mt-5" role="main">
+      {% if page.fallback_from or page.translation_status == 'draft' %}{% include i18n/fallback-notice.liquid %}{% endif %}
       {% if page.toc and page.toc.sidebar %}
         {% if page.toc.sidebar == 'right' %}
           <div class="row">

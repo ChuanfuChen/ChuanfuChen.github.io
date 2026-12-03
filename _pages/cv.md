@@ -1,5 +1,7 @@
 ---
 layout: cv
+lang: en
+lang_ref: cv
 permalink: /cv/
 title: cv
 nav: true

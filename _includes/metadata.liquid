@@ -61,7 +61,9 @@
   {% if page.og_image or site.og_image %}
     <meta property="og:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
   {% endif %}
-  <meta property="og:locale" content="{{ site.lang }}">
+  {% assign meta_lang = page.lang | default: site.lang %}
+  {% assign meta_lang_meta = site.data.i18n_languages | where: "code", meta_lang | first %}
+  <meta property="og:locale" content="{{ meta_lang_meta.og_locale | default: site.lang }}">
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary">

@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Translation coverage report for the al-folio i18n layer.
+
+Usage:
+    bin/i18n-status            # human-readable table
+    bin/i18n-status --check    # exit 1 if anything is untranslated (CI friendly)
+
+Counts three separate things, because they are translated at different speeds:
+
+  1. Pages   — _pages/*.md paired through `lang_ref`
+  2. Items   — _data/translations/<collection>.yml vs the collection itself
+  3. UI keys — _data/i18n/<lang>.yml vs _data/i18n/en.yml
+"""
+
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+try:
+    import yaml
+except ImportError:  # pragma: no cover
+    sys.exit("PyYAML is required: pip install pyyaml")
+
+
+def front_matter(path):
+    with open(path, encoding="utf-8") as handle:
+        text = handle.read()
+    if not text.startswith("---"):
+        return {}
+    end = text.find("\n---", 3)
+    if end == -1:
+        return {}
+    try:
+        return yaml.safe_load(text[3:end]) or {}
+    except yaml.YAMLError:
+        return {}
+
+
+def languages():
+    data = yaml.safe_load(open(os.path.join(ROOT, "_data/i18n_languages.yml"), encoding="utf-8"))
+    return [entry["code"] for entry in data]
+
+
+def default_lang():
+    config = yaml.safe_load(open(os.path.join(ROOT, "_config.yml"), encoding="utf-8"))
+    return str(config.get("lang", "en"))
+
+
+def page_rows(langs, default):
+    rows = {}
+    pages_dir = os.path.join(ROOT, "_pages")
+    for dirpath, _dirs, files in os.walk(pages_dir):
+        for name in files:
+            if not name.endswith(".md"):
+                continue
+            path = os.path.join(dirpath, name)
+            data = front_matter(path)
+            ref = data.get("lang_ref")
+            if not ref:
+                continue
+            lang = str(data.get("lang", default))
+            rows.setdefault(ref, {"zh_path": None, "langs": {}})
+            rows[ref]["langs"][lang] = os.path.relpath(path, ROOT)
+    return rows
+
+
+def translation_items(langs):
+    """{collection: {"total": n, "langs": {lang: set(keys)}}}"""
+    report = {}
+    data_dir = os.path.join(ROOT, "_data/translations")
+    if not os.path.isdir(data_dir):
+        return report
+    for name in sorted(os.listdir(data_dir)):
+        if not name.endswith(".yml"):
+            continue
+        collection = name[:-4]
+        entries = yaml.safe_load(open(os.path.join(data_dir, name), encoding="utf-8")) or {}
+        collection_dir = os.path.join(ROOT, "_" + collection)
+        total = 0
+        if os.path.isdir(collection_dir):
+            total = len([f for f in os.listdir(collection_dir) if f.endswith(".md")])
+        covered = {lang: set() for lang in langs}
+        for key, value in entries.items():
+            for lang in langs:
+                if isinstance(value, dict) and value.get(lang):
+                    covered[lang].add(key)
+        report[collection] = {"total": total, "covered": covered}
+    return report
+
+
+def flatten(data, prefix=""):
+    keys = set()
+    if isinstance(data, dict):
+        for key, value in data.items():
+            path = f"{prefix}.{key}" if prefix else str(key)
+            if isinstance(value, dict):
+                keys |= flatten(value, path)
+            else:
+                keys.add(path)
+    return keys
+
+
+def ui_rows(langs):
+    base = os.path.join(ROOT, "_data/i18n")
+    en = flatten(yaml.safe_load(open(os.path.join(base, "en.yml"), encoding="utf-8")) or {})
+    out = {}
+    for lang in langs:
+        path = os.path.join(base, f"{lang}.yml")
+        if not os.path.exists(path):
+            out[lang] = en
+            continue
+        data = flatten(yaml.safe_load(open(path, encoding="utf-8")) or {})
+        out[lang] = en - data
+    return en, out
+
+
+def main():
+    langs = languages()
+    default = default_lang()
+    others = [lang for lang in langs if lang != default]
+    missing = 0
+
+    print(f"Pages  (lang_ref → {', '.join(langs)})")
+    print("-" * 64)
+    for ref, info in sorted(page_rows(langs, default).items()):
+        cells = []
+        for lang in langs:
+            present = lang in info["langs"]
+            cells.append(lang if present else "–")
+            if not present and lang == default:
+                missing += 1
+        gaps = [lang for lang in others if lang not in info["langs"]]
+        missing += len(gaps)
+        flag = "" if not gaps else "  (fallback: " + ", ".join(gaps) + ")"
+        print(f"{ref:<18} " + "  ".join(f"{cell:>3}" for cell in cells) + flag)
+
+    print()
+    print("Items  (_data/translations/*.yml)")
+    print("-" * 64)
+    for collection, info in translation_items(langs).items():
+        total = info["total"]
+        for lang in others:
+            done = len(info["covered"].get(lang, ()))
+            if total:
+                missing += max(0, total - done)
+            print(f"{collection:<18} {lang}: {done}/{total}")
+
+    print()
+    print("UI keys  (_data/i18n/*.yml)")
+    print("-" * 64)
+    en, gaps = ui_rows(langs)
+    print(f"en: {len(en)} keys")
+    for lang in others:
+        missing_keys = gaps[lang]
+        missing += len(missing_keys)
+        print(f"{lang}: {len(en) - len(missing_keys)}/{len(en)} keys" + (f"  missing: {', '.join(sorted(missing_keys))}" if missing_keys else ""))
+
+    print()
+    print(f"Total outstanding translations: {missing}")
+
+    if "--check" in sys.argv and missing:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

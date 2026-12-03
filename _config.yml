@@ -23,6 +23,17 @@ impressum_path: # set to path to include impressum link in the footer, use the s
 back_to_top: true # set to false to disable the back to top button
 
 # -----------------------------------------------------------------------------
+# Languages
+# -----------------------------------------------------------------------------
+# The list of languages lives in _data/i18n_languages.yml, UI strings in
+# _data/i18n/<code>.yml, translated pages in _pages/<code>/. Pages that declare
+# `lang_ref` get an automatic English-content fallback under /<code>/ until a
+# real translation exists (see _plugins/i18n.rb).
+i18n:
+  enabled: true # adds the switcher styles/scripts and the language bar
+  auto_redirect: false # true = returning readers are sent to their stored language
+
+# -----------------------------------------------------------------------------
 # Theme
 # -----------------------------------------------------------------------------
 
@@ -220,6 +231,12 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # Every page/document is English unless its front matter says otherwise.
+  # Translated pages set `lang: zh` / `lang: ru` plus the same `lang_ref`.
+  - scope:
+      path: ""
+    values:
+      lang: en
 
 sass:
   style: compressed
