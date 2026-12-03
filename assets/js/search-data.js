@@ -9,12 +9,40 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
+  },{id: "nav-блог",
+          title: "Блог",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-博客",
+          title: "博客",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-blog",
           title: "blog",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
+          },
+        },{id: "nav-публикации",
+          title: "Публикации",
+          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/publications/";
+          },
+        },{id: "nav-论文",
+          title: "论文",
+          description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/publications/";
           },
         },{id: "nav-publications",
           title: "publications",
@@ -23,12 +51,33 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-проекты",
+          title: "Проекты",
+          description: "Пополняющаяся коллекция проектов.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/projects/";
+          },
+        },{id: "nav-项目",
+          title: "项目",
+          description: "持续更新的项目集合。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/projects/";
+          },
         },{id: "nav-projects",
           title: "projects",
           description: "A growing collection of cool projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
+          },
+        },{id: "nav-开源仓库",
+          title: "开源仓库",
+          description: "为我自己科研笔记库写的本地优先工具——把 Obsidian 打不开的文件类型接进来。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/repositories/";
           },
         },{id: "nav-repositories",
           title: "repositories",
@@ -37,12 +86,47 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "Local-first tools I write for my own research vault — Obsidian plugins that open the file types Obsidian cannot.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/repositories/";
+          },
+        },{id: "nav-резюме",
+          title: "Резюме",
+          description: "Полную версию резюме можно скачать по кнопке PDF вверху страницы.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/cv/";
+          },
+        },{id: "nav-简历",
+          title: "简历",
+          description: "点击顶部的 PDF 按钮即可下载完整简历。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/cv/";
+          },
         },{id: "nav-cv",
           title: "cv",
           description: "You can click the top pdf download button.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
+          },
+        },{id: "nav-преподавание",
+          title: "Преподавание",
+          description: "Физика",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/teaching/";
+          },
+        },{id: "nav-教学",
+          title: "教学",
+          description: "物理学",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/teaching/";
           },
         },{id: "nav-teaching",
           title: "teaching",
@@ -58,7 +142,35 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/people/";
           },
+        },{id: "nav-people",
+          title: "people",
+          description: "members of the lab or group",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/people/";
+          },
+        },{id: "nav-people",
+          title: "people",
+          description: "members of the lab or group",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/people/";
+          },
         },{id: "dropdown-bookshelf",
+              title: "bookshelf",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/books/";
+              },
+            },{id: "dropdown-bookshelf",
+              title: "bookshelf",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/books/";
+              },
+            },{id: "dropdown-bookshelf",
               title: "bookshelf",
               description: "",
               section: "Dropdown",
