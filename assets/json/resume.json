@@ -24,6 +24,7 @@
   "work": [
     {
       "name": "Dalian Maritime University, Dalian, China",
+      "logo": "assets/img/logos/dlmu.png",
       "position": "Associate Professor",
       "url": "https://ist.dlmu.edu.cn/info/1099/1131.htm",
       "startDate": "2026-09-09",
@@ -33,12 +34,14 @@
     },
     {
       "name": "Lomonosov Moscow State University, Moscow, Russia",
+      "logo": "assets/img/logos/msu.png",
       "position": "Junior Researcher",
       "startDate": "2025",
       "endDate": "Present"
     },
     {
       "name": "Huawei Russia Research Center, Moscow, Russia",
+      "logo": "assets/img/logos/huawei.svg",
       "position": "Expert Consultant",
       "startDate": "2023-05-15",
       "endDate": "2024-10-07"
@@ -57,6 +60,7 @@
   "education": [
     {
       "institution": "Lomonosov Moscow State University, Moscow, Russia",
+      "logo": "assets/img/logos/msu.png",
       "location": "Moscow, Russia",
       "url": "https://msu.ru",
       "area": "Physics and Mathematics (Atmospheric & Climate Sciences)",
@@ -69,6 +73,7 @@
     },
     {
       "institution": "Lomonosov Moscow State University, Moscow, Russia",
+      "logo": "assets/img/logos/msu.png",
       "location": "Moscow, Russia",
       "url": "https://msu.ru",
       "area": "Physics",
@@ -79,6 +84,7 @@
     },
     {
       "institution": "Lomonosov Moscow State University, Moscow, Russia",
+      "logo": "assets/img/logos/msu.png",
       "location": "Moscow, Russia",
       "url": "https://msu.ru",
       "area": "Physics and Russian Language",
@@ -89,6 +95,7 @@
     },
     {
       "institution": "Shanghai Maritime University, Shanghai, China",
+      "logo": "assets/img/logos/shmtu.png",
       "location": "Shanghai, China",
       "url": "https://www.shmtu.edu.cn",
       "area": "Marine Engineering",
