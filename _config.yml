@@ -96,7 +96,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Research Notes # blog_name will be displayed in your blog page
-blog_description: On ionosphere, GNSS signal processing, TEC/GEC modeling and space weather
+blog_description: Focused notes on ionosphere, GNSS signal processing, TEC/GEC modeling, research training and local-first research tools
 permalink: /blog/:year/:title/ # ✅ 保留，友好的URL
 future: true # 允许构建时区/日期跨日后的最新文章，避免按 UTC 构建时被 Jekyll 排除
 lsi: false # produce an index for related posts (关联文章索引，false 足够，不用开)
@@ -183,6 +183,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts", ".nojekyll"]
 exclude:
+  - "blog template/"
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -273,8 +274,8 @@ jekyll-archives:
   books:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
-display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+display_tags: ["BDGIM", "GNSS", "TEC", "GEC", "AltBOC", "space-weather"] # these tags will be displayed on the front page of your blog
+display_categories: ["research-notes", "education", "career-notes", "tooling"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
