@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "From BDGIM Tests to Local-First Tools: A Timeline of Papers and GitHub Projects"
-date: 2026-12-29 00:30:00 +0800
+date: 2026-12-29 12:00:00 +0800
 description: "A chronological research note connecting the 2019–2026 ionosphere, GNSS and space-physics papers with the public GitHub releases — and the questions that moved from observations to reproducible tools."
 tags: [research-notes, GNSS, ionosphere, open-source, timeline]
 categories: [research-notes]
@@ -20,6 +20,8 @@ The two tracks are easier to read together:
 Dates below use publication metadata, conference proceedings or public GitHub repository metadata. When only the year is available in the bibliography, no month is inferred.
 
 ## Timeline at a glance
+
+<div class="table-responsive" markdown="1">
 
 | Date | Track | Milestone | Thread it continues |
 | --- | --- | --- | --- |
@@ -41,6 +43,8 @@ Dates below use publication metadata, conference proceedings or public GitHub re
 | 2026-12-07 | GitHub project | [Code Studio](/projects/code-studio/) | A broader code/preview/execution workspace for files that Obsidian otherwise treats as attachments. |
 | 2026-12-08 | GitHub project | [HEIC Image Preview](/projects/obsidian-heic-preview/) | Local offline decoding of HEIC/HEIF images through a bundled WebAssembly decoder. |
 | 2026-12-15 | GitHub project | [ionogim](/projects/ionogim/) | The tool track returns to GNSS research: an independent single-shell global ionospheric TEC mapping implementation. |
+
+</div>
 
 ## 1. 2019–2022: from a single receiver to regional model tests
 
