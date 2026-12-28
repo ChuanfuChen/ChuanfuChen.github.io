@@ -4,10 +4,10 @@ title: 项目
 permalink: /zh/projects/
 lang: zh
 lang_ref: projects
-description: 持续更新的项目集合。
+description: 我自己写并维护的工具：科研代码与每天在用的插件。
 nav: true
 nav_order: 3
-display_categories: [research, obsidian, work, fun]
+display_categories: [research, obsidian]
 horizontal: false
 ---
 

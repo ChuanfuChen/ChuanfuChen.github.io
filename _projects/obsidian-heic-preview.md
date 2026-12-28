@@ -3,7 +3,7 @@ layout: page
 title: HEIC Image Preview
 description: Decode .heic and .heif photos inside Obsidian — libheif compiled to WebAssembly, bundled in a single main.js, fully offline.
 img: assets/img/heic-preview-cover.png
-importance: 1
+importance: 2
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-heic-preview
 ---

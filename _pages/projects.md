@@ -4,10 +4,10 @@ lang: en
 lang_ref: projects
 title: projects
 permalink: /projects/
-description: A growing collection of cool projects.
+description: Tools I build and maintain — research code and the plugins I use every day.
 nav: true
 nav_order: 3
-display_categories: [research, obsidian, work, fun]
+display_categories: [research, obsidian]
 horizontal: false
 ---
 

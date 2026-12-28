@@ -3,7 +3,7 @@ layout: page
 title: ICNS Preview
 description: Preview Apple .icns icon files inside Obsidian — tab, modal or inline — with a pure-JavaScript parser and zero dependencies.
 img: assets/img/icns-preview-cover.png
-importance: 2
+importance: 3
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-icns-preview
 ---

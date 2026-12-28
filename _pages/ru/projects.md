@@ -4,10 +4,10 @@ title: Проекты
 permalink: /ru/projects/
 lang: ru
 lang_ref: projects
-description: Пополняющаяся коллекция проектов.
+description: Инструменты, которые я пишу и поддерживаю: научный код и плагины, которыми пользуюсь каждый день.
 nav: true
 nav_order: 3
-display_categories: [research, obsidian, work, fun]
+display_categories: [research, obsidian]
 horizontal: false
 ---
 

@@ -3,6 +3,19 @@
 # 描述分中英两份，两个页面各自取用，改这里一处即可。
 
 repositories:
+  - name: Code Studio
+    repo: ChuanfuChen/obsidian-code-studio
+    files: ".py .js .ts .go .ipynb .bib .eml .webarchive …"
+    min_app: "1.5.0"
+    platform_en: "Desktop + mobile preview"
+    platform_zh: "桌面版 + 移动端预览"
+    license: "MIT"
+    desc_en: >-
+      Edit 30+ code file types in a real CodeMirror 6 editor with autosave, read
+      HTML, JSON, CSV and BibTeX side by side, open notebooks, mail, saved pages
+      and RIS/EndNote lists, and run scripts in place — one main.js, no network.
+    desc_zh: 30+ 种代码文件在真正的 CodeMirror 6 编辑器里打开，自动保存；HTML / JSON / CSV / BibTeX 侧边预览，笔记本、邮件、存下来的网页和 RIS/EndNote 文献都能读，脚本可就地运行——单个 main.js，不联网。
+
   - name: HEIC Image Preview
     repo: ChuanfuChen/obsidian-heic-preview
     files: ".heic .heif .hif"

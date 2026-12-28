@@ -3,7 +3,7 @@ layout: page
 title: iWork Preview
 description: Preview Pages, Numbers and Keynote documents inside Obsidian — cover rendering, zoom, embedded media and one-click export, fully local.
 img: assets/img/iwork-preview-cover.png
-importance: 3
+importance: 4
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-iwork-preview
 ---

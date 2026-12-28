@@ -9,7 +9,7 @@ nav: true
 nav_order: 4
 ---
 
-Every tool below started as a file I needed to read inside my own vault and could not: a photo shot on a phone, an application icon, a document exported from Pages. Each plugin does its parsing on the local machine — no network requests, no uploads, no telemetry, no external binary. The source is public, the issue trackers are open, and the licences are permissive.
+Every tool below started as a file I needed to read inside my own vault and could not: a photo shot on a phone, an application icon, a document exported from Pages, a Python script that opened as an empty tab. Each plugin does its parsing on the local machine — no network requests, no uploads, no telemetry, no external binary. The source is public, the issue trackers are open, and the licences are permissive.
 
 ## Plugins
 
@@ -30,16 +30,17 @@ Every tool below started as a file I needed to read inside my own vault and coul
   {% endfor %}
 </div>
 
-*Platform note: the iWork manifest does not set `isDesktopOnly`, but the plugin is designed and tested against the desktop app.*
+*Platform notes: the iWork and Code Studio manifests do not set `isDesktopOnly`, but both are designed and tested against the desktop app — and running a script is desktop-only by nature.*
 
 ### Install
 
-All three are ordinary community plugins; use whichever route fits your vault.
+All four are ordinary community plugins; use whichever route fits your vault.
 
 1. **Community directory** — once listed: *Settings → Community plugins → Browse*, then search the plugin name.
 2. **BRAT** (the fastest way to receive updates): install [BRAT](https://github.com/TfTHacker/obsidian42-brat), run *BRAT: Add a beta plugin*, and paste one repository at a time:
 
 ```
+ChuanfuChen/obsidian-code-studio
 ChuanfuChen/obsidian-heic-preview
 ChuanfuChen/obsidian-icns-preview
 ChuanfuChen/obsidian-iwork-preview
@@ -47,12 +48,13 @@ ChuanfuChen/obsidian-iwork-preview
 
 3. **Manual** — copy `main.js`, `manifest.json` and `styles.css` (`versions.json` as well for ICNS) from the latest release into `<vault>/.obsidian/plugins/<plugin-id>/`, then reload Obsidian.
 
-The folder name must equal the plugin id: `heic-image-preview`, `icns-preview`, `iwork-preview`. If two plugins claim the same extension, whichever loads last wins — do not run two preview plugins for the same file type.
+The folder name must equal the plugin id: `code-studio`, `heic-image-preview`, `icns-preview`, `iwork-preview`. If two plugins claim the same extension, whichever loads last wins — do not run two preview plugins for the same file type.
 
 ### What these tools deliberately do not do
 
 - **HEIC** decodes 8-bit sRGB through libheif compiled to WebAssembly. HDR and 10-bit files are tone-mapped down; the first decode of a 12 MP photo costs roughly 80–150 ms (48 MP: 0.4–1 s), after which it comes from a 192 MB memory cache plus a 512 MB disk cache.
 - **ICNS** reads PNG representations only. Icons that store just JPEG 2000 or raw ARGB return an explicit error instead of a wrong picture, and the plugin never writes, extracts or converts files.
+- **Code Studio** runs a script only on desktop, after showing you the exact command; it detects no virtualenv, so point the interpreter override at `.venv/bin/python` when one is needed. Its preview pane is read-only by design, and notebooks render the outputs they already contain — no cell is executed.
 - **iWork** shows the cover bitmap Apple stores inside the container — usually 724 × 1024, which is the format's ceiling rather than a rendering defect. The plugin resamples up to 3× and sharpens, and switches to vector rendering automatically when a same-named PDF sits next to the document. Body text, formulas and slide pages are private IWA data: not parsed, not editable.
 
 ## GitHub
