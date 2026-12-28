@@ -177,18 +177,7 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/books/";
               },
-            },{id: "post-from-bdgim-tests-to-local-first-tools-a-timeline-of-papers-and-github-projects",
-        
-          title: "From BDGIM Tests to Local-First Tools: A Timeline of Papers and GitHub Projects...",
-        
-        description: "A chronological research note connecting the 2019–2026 ionosphere, GNSS and space-physics papers with the public GitHub releases — and the questions that moved from observations to reproducible tools.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/research-and-github-timeline/";
-          
-        },
-      },{id: "post-a-post-with-plotly-js",
+            },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         
