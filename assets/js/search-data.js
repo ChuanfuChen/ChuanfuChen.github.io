@@ -51,26 +51,26 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-проекты",
-          title: "Проекты",
-          description: "Пополняющаяся коллекция проектов.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/projects/";
-          },
         },{id: "nav-项目",
           title: "项目",
-          description: "持续更新的项目集合。",
+          description: "我自己写并维护的工具：科研代码与每天在用的插件。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/projects/";
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of cool projects.",
+          description: "Tools I build and maintain — research code and the plugins I use every day.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
+          },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Tools I build and maintain — research code and the plugins I use every day.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/projects/";
           },
         },{id: "nav-开源仓库",
           title: "开源仓库",
@@ -542,51 +542,16 @@ ninja.data = [{
             },},{id: "news-awarded-dalian-city-science-and-technology-project",
           title: 'Awarded Dalian City Science and Technology Project',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "News",},{id: "projects-code-studio",
+          title: 'Code Studio',
+          description: "Edit code files in a real CodeMirror editor inside Obsidian, with live HTML/JSON/CSV/BibTeX preview, notebook, mail, saved-page and reference-list viewers, and in-app execution.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
+              window.location.href = "/projects/code-studio/";
+            },},{id: "projects-ionogim",
+          title: 'ionogim',
+          description: "Independent Python toolkit for GNSS-based global ionospheric TEC mapping — thin-shell geometry, broadcast orbits and spherical-harmonic inversion in one pipeline.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
+              window.location.href = "/projects/ionogim/";
             },},{id: "projects-heic-image-preview",
           title: 'HEIC Image Preview',
           description: "Decode .heic and .heif photos inside Obsidian — libheif compiled to WebAssembly, bundled in a single main.js, fully offline.",
