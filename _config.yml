@@ -98,6 +98,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 blog_name: Research Notes # blog_name will be displayed in your blog page
 blog_description: On ionosphere, GNSS signal processing, TEC/GEC modeling and space weather
 permalink: /blog/:year/:title/ # ✅ 保留，友好的URL
+future: true # 允许构建时区/日期跨日后的最新文章，避免按 UTC 构建时被 Jekyll 排除
 lsi: false # produce an index for related posts (关联文章索引，false 足够，不用开)
 
 # Pagination
