@@ -41,9 +41,17 @@
               <img
                 src="{{ content.logo | relative_url }}"
                 alt="{{ content.name }} logo"
-                class="cv-logo"
+                class="cv-logo cv-logo-light"
                 loading="lazy"
               >
+              {% if content.logo_dark %}
+                <img
+                  src="{{ content.logo_dark | relative_url }}"
+                  alt="{{ content.name }} logo"
+                  class="cv-logo cv-logo-dark"
+                  loading="lazy"
+                >
+              {% endif %}
             {% endif %}
             {{ content.name }}
           </h6>

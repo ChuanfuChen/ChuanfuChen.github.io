@@ -24,7 +24,8 @@
   "work": [
     {
       "name": "Dalian Maritime University, Dalian, China",
-      "logo": "assets/img/logos/dlmu.png",
+      "logo": "assets/img/logos/dlmu-blue.svg",
+      "logo_dark": "assets/img/logos/dlmu-white.svg",
       "position": "Associate Professor",
       "url": "https://ist.dlmu.edu.cn/info/1099/1131.htm",
       "startDate": "2026-09-09",
@@ -34,14 +35,16 @@
     },
     {
       "name": "Lomonosov Moscow State University, Moscow, Russia",
-      "logo": "assets/img/logos/msu.png",
+      "logo": "assets/img/logos/msu-blue.svg",
+      "logo_dark": "assets/img/logos/msu-white.svg",
       "position": "Junior Researcher",
       "startDate": "2025",
       "endDate": "Present"
     },
     {
       "name": "Huawei Russia Research Center, Moscow, Russia",
-      "logo": "assets/img/logos/huawei.svg",
+      "logo": "assets/img/logos/huawei-red.svg",
+      "logo_dark": "assets/img/logos/huawei-white.svg",
       "position": "Expert Consultant",
       "startDate": "2023-05-15",
       "endDate": "2024-10-07"
@@ -60,7 +63,8 @@
   "education": [
     {
       "institution": "Lomonosov Moscow State University, Moscow, Russia",
-      "logo": "assets/img/logos/msu.png",
+      "logo": "assets/img/logos/msu-blue.svg",
+      "logo_dark": "assets/img/logos/msu-white.svg",
       "location": "Moscow, Russia",
       "url": "https://msu.ru",
       "area": "Physics and Mathematics (Atmospheric & Climate Sciences)",
@@ -73,7 +77,8 @@
     },
     {
       "institution": "Lomonosov Moscow State University, Moscow, Russia",
-      "logo": "assets/img/logos/msu.png",
+      "logo": "assets/img/logos/msu-blue.svg",
+      "logo_dark": "assets/img/logos/msu-white.svg",
       "location": "Moscow, Russia",
       "url": "https://msu.ru",
       "area": "Physics",
@@ -84,7 +89,8 @@
     },
     {
       "institution": "Lomonosov Moscow State University, Moscow, Russia",
-      "logo": "assets/img/logos/msu.png",
+      "logo": "assets/img/logos/msu-irlc-blue.svg",
+      "logo_dark": "assets/img/logos/msu-irlc-white.svg",
       "location": "Moscow, Russia",
       "url": "https://msu.ru",
       "area": "Physics and Russian Language",
@@ -95,7 +101,8 @@
     },
     {
       "institution": "Shanghai Maritime University, Shanghai, China",
-      "logo": "assets/img/logos/shmtu.png",
+      "logo": "assets/img/logos/shmtu-blue.svg",
+      "logo_dark": "assets/img/logos/shmtu-white.svg",
       "location": "Shanghai, China",
       "url": "https://www.shmtu.edu.cn",
       "area": "Marine Engineering",
