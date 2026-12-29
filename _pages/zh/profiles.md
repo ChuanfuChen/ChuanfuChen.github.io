@@ -25,7 +25,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p style="display:block;margin:2px 0"><strong>阿尔乔姆·帕多欣</strong></p>
-      <p style="display:block;margin:2px 0">高级研究员，物理数学副博士</p>
+      <p style="display:block;margin:2px 0">高级研究员，物理数学博士</p>
       <p style="display:block;margin:2px 0">莫斯科国立大学 · 日地物理研究所</p>
       <p style="display:block;margin:4px 0 0"><a href="https://orcid.org/0000-0002-0190-2140" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?user=NdyH440AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="http://atmosphere.phys.msu.ru/employee/3457" target="_blank" rel="noopener">莫大主页</a></p>
   - align: right
@@ -35,7 +35,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p style="display:block;margin:2px 0"><strong>叶莲娜·安德烈耶娃</strong></p>
-      <p style="display:block;margin:2px 0">副教授，物理数学副博士</p>
+      <p style="display:block;margin:2px 0">副教授，物理数学博士</p>
       <p style="display:block;margin:2px 0">莫斯科国立大学物理系</p>
       <p style="display:block;margin:4px 0 0"><a href="https://istina.msu.ru/workers/494942/" target="_blank" rel="noopener">ISTINA</a> · <a href="http://atmosphere.phys.msu.ru/employee/3961" target="_blank" rel="noopener">莫大主页</a> · <a href="mailto:es_andreeva@physics.msu.ru">邮件</a></p>
   - align: left
@@ -45,7 +45,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p style="display:block;margin:2px 0"><strong>维克多·扎哈罗夫</strong></p>
-      <p style="display:block;margin:2px 0">副教授，物理数学副博士</p>
+      <p style="display:block;margin:2px 0">副教授，物理数学博士</p>
       <p style="display:block;margin:2px 0">莫斯科国立大学 · 奥布霍夫大气物理所</p>
       <p style="display:block;margin:4px 0 0"><a href="https://ifaran.ru/ru/persons/72008" target="_blank" rel="noopener">大气物理所</a> · <a href="https://istina.msu.ru/workers/458301/all/" target="_blank" rel="noopener">ISTINA</a> · <a href="https://orcid.org/0000-0002-2214-2195" target="_blank" rel="noopener">ORCID</a></p>
   - align: right
