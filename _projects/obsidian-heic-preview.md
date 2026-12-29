@@ -6,9 +6,10 @@ img: assets/img/heic-preview-cover.png
 importance: 2
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-heic-preview
+hide_description: true
 ---
 
-<p style="text-align:right"><a href="#chinese">中文版 ↓</a></p>
+<p style="text-align:right" class="proj-lang-nav"><a href="#top">English</a> · <a href="#chinese">中文</a> · <a href="#russian">Русский</a></p>
 
 **HEIC Image Preview** is an Obsidian plugin that makes `.heic` and `.heif` photos behave like ordinary images in a vault: open them in a tab, zoom and pan, embed them in notes, and convert them to PNG when a portable format is needed. Decoding happens locally, by libheif compiled to WebAssembly and shipped inside the plugin's single `main.js`.
 
@@ -167,4 +168,88 @@ TypeScript + esbuild；运行时唯一依赖是 `libheif-js`（LGPL-3.0）；官
 - [最新版本](https://github.com/ChuanfuChen/obsidian-heic-preview/releases/latest)
 - [英文 README](https://github.com/ChuanfuChen/obsidian-heic-preview)
 
-<p style="text-align:right"><a href="#top">↑ English</a></p>
+---
+
+## Русский {#russian}
+
+**HEIC Image Preview** — плагин для Obsidian, благодаря которому фотографии `.heic` и `.heif` в хранилище ведут себя как обычные изображения: открываются во вкладке, масштабируются и панорамируются, встраиваются в заметки, а при необходимости конвертируются в PNG. Декодирование выполняется локально — libheif, скомпилированный в WebAssembly и встроенный в единственный файл плагина `main.js`.
+
+<div class="row justify-content-sm-center">
+    <div class="col-sm-11 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/heic-preview-cover.png" title="HEIC Image Preview" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Конвейер декодирования: байты HEVC проходят через встроенный WebAssembly libheif и превращаются в обычный элемент изображения, который Chromium уже умеет рисовать.
+</div>
+
+### Зачем это нужно
+
+iPhone и большинство современных камер по умолчанию пишут HEIC/HEIF. Obsidian рисует изображения через Chromium, а в Chromium **нет декодера HEVC/HEIF** — кодек патентован, поэтому он не поставляется в комплекте. Знакомые симптомы легко узнать:
+
+- щелчок по файлу `.heic` в файловом обозревателе открывает пустую вкладку;
+- `![[photo.heic]]` выглядит как мёртвая карточка файла, а не как изображение;
+- `![](photo.heic)` показывает битую картинку;
+- обычный обходной путь — выйти из Obsidian и сначала конвертировать файл через macOS `sips`, программу «Просмотр» или ImageMagick.
+
+Плагин убирает этот крюк, не требуя внешних бинарников, QuickLook или сети.
+
+### Что умеет
+
+| Возможность | Подробности |
+| --- | --- |
+| **Открытие как обычное изображение** | Щелчок по `.heic` / `.heif` / `.hif` открывает его в полноценном просмотрщике, а не в пустой вкладке. |
+| **Масштаб и панорамирование** | Колесо или щипок трекпада с привязкой к курсору (0.02×–40×); перетаскивание для панорамирования; двойной щелчок переключает «вписать в окно» и 100%; клавиши `+` `-` `0` `1`. |
+| **Встраивание** | <code>![[photo.heic]]</code>, <code>![[photo.heic&#124;300]]</code>, <code>![[photo.heic&#124;300x200]]</code> и <code>![](photo.heic)</code> отображаются как настоящие изображения; щелчок открывает файл. |
+| **Конвертация в PNG** | Команда палитры и контекстное меню файла конвертируют текущий HEIC в без потерь PNG рядом с оригиналом. |
+| **Быстрое повторное открытие** | Кэш LRU на 192 МБ в памяти и кэш на диске (по умолчанию 512 МБ), поэтому второе открытие мгновенно даже после перезапуска. |
+| **Всплывающие окна** | Работает в popout-окнах Obsidian, а не только в главном окне. |
+| **Аккуратная обработка сбоев** | Повреждённый файл показывает ошибку прямо внутри и не «отравляет» декодер для остальной части сессии. |
+
+### Как устроен конвейер
+
+```
+байты .heic
+  → libheif (WebAssembly, встроен)  → пиксели RGBA
+  → canvas                          → PNG / JPEG
+  → Blob                            → object URL
+  → <img>                           → для Chromium неотличимо от настоящего PNG
+```
+
+Четыре решения стоит проговорить отдельно — именно ими плагин отличается от очевидных костылей:
+
+1. **`libheif-js/wasm-bundle`, а не `heic2any`.** `heic2any` декодирует в Web Worker, что хрупко под правилами CSP и сборки Obsidian; `heic-decode` требует Node-модуль `fs`. wasm-бандл встраивает `.wasm` в base64, поэтому результат сборки остаётся одним `main.js` — ровно то, что Obsidian разрешает поставлять плагину.
+2. **Декодирование сериализовано.** WebAssembly-декодер блокирует поток рендеринга. Очередь не даёт заметке с десятью встроенными HEIC заморозить интерфейс, а параллельные запросы одного файла делят один Promise.
+3. **Представление рисует себя само.** Встроенный просмотрщик изображений Obsidian привязывает масштаб и панорамирование к собственному пути загрузки `<img>`, который HEIC не может удовлетворить. Плагин использует `FileView` плюс CSS `transform` и воспроизводит нативные взаимодействия.
+4. **Два пути встраивания.** `![[a.heic]]` Obsidian отображает как карточку файла (расширения нет в списке изображений), а `![](a.heic)` даёт битый `<img>`. Пост-процессор Markdown плюс `MutationObserver` закрывают оба пути, включая Live Preview.
+
+### Производительность и ограничения
+
+| Сценарий | Стоимость |
+| --- | --- |
+| Первое декодирование, фото 12 МП | 80–150 мс |
+| Первое декодирование, фото 48 МП | 0.4–1 с |
+| Повторное открытие, в т.ч. после перезапуска | мгновенно (дисковый кэш) |
+| Бюджет кэша | 192 МБ в памяти, 512 МБ на диске по умолчанию |
+
+- **Только рабочий стол.** Бандл сохраняет Node-ветку libheif (`require('fs')`), поэтому в манифесте стоит `isDesktopOnly: true`.
+- **Вывод 8-бит sRGB.** HDR, 10-битные и широкоцветные HEIC тонмапятся вниз — этого достаточно для просмотра, но не для цветокорректной работы.
+- **Последовательности.** Декодируется только главное изображение HEIC-последовательности, а не анимация.
+- **Конфликты расширений.** Если другой плагин тоже регистрирует `heic`, побеждает тот, что загрузился последним.
+
+### Установка
+
+1. **Каталог сообщества** — после одобрения публикации: *Settings → Community plugins → Browse*, найти **HEIC Image Preview**.
+2. **Вручную** — скачать `main.js`, `manifest.json` и `styles.css` из последнего релиза в `<vault>/.obsidian/plugins/heic-image-preview/`, затем перезагрузить Obsidian и включить плагин.
+3. **BRAT** — добавить `ChuanfuChen/obsidian-heic-preview` как beta-плагин.
+
+### Технологии
+
+TypeScript и esbuild; единственная рантайм-зависимость — `libheif-js` (LGPL-3.0); набор правил `eslint-plugin-obsidianmd` поддерживается с нулевыми ошибками; сквозной тестовый набор запускает собранный плагин в настоящем Chromium поверх минимальной заглушки Obsidian API — декодирование, сравнение пикселей, отрисовка представления, масштаб, замена встраиваний, экспорт PNG, дисковый кэш и восстановление после повреждённых файлов.
+
+Код плагина лицензирован MIT; встроенный WebAssembly-декодер — LGPL-3.0, условия перераспространения и соответствующие исходники перечислены в `THIRD-PARTY-NOTICES.md`.
+
+- [Исходный код](https://github.com/ChuanfuChen/obsidian-heic-preview)
+- [Последний релиз](https://github.com/ChuanfuChen/obsidian-heic-preview/releases/latest)
+
+<p style="text-align:right" class="proj-lang-nav"><a href="#top">English</a> · <a href="#chinese">中文</a> · <a href="#russian">Русский</a></p>

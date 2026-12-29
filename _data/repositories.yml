@@ -1,6 +1,6 @@
 # repositories 页面用的清单。纯 HTML 卡片，不依赖任何第三方图片服务。
 # 每张卡片渲染成：名称 + 描述 + 元信息行 + Source / Releases 两个按钮。
-# 描述分中英两份，两个页面各自取用，改这里一处即可。
+# 描述分中英俄三份，三个页面各自取用，改这里一处即可。
 
 repositories:
   - name: Code Studio
@@ -9,12 +9,18 @@ repositories:
     min_app: "1.5.0"
     platform_en: "Desktop + mobile preview"
     platform_zh: "桌面版 + 移动端预览"
+    platform_ru: "Десктоп + предпросмотр на мобильном"
     license: "MIT"
     desc_en: >-
       Edit 30+ code file types in a real CodeMirror 6 editor with autosave, read
       HTML, JSON, CSV and BibTeX side by side, open notebooks, mail, saved pages
       and RIS/EndNote lists, and run scripts in place — one main.js, no network.
     desc_zh: 30+ 种代码文件在真正的 CodeMirror 6 编辑器里打开，自动保存；HTML / JSON / CSV / BibTeX 侧边预览，笔记本、邮件、存下来的网页和 RIS/EndNote 文献都能读，脚本可就地运行——单个 main.js，不联网。
+    desc_ru: >-
+      Открывайте 30+ типов файлов кода в настоящем редакторе CodeMirror 6 с
+      автосохранением; рядом просматривайте HTML, JSON, CSV и BibTeX, открывайте
+      ноутбуки, почту, сохранённые веб-страницы и списки RIS/EndNote и запускайте
+      скрипты на месте — один main.js, без сети.
 
   - name: HEIC Image Preview
     repo: ChuanfuChen/obsidian-heic-preview
@@ -22,11 +28,16 @@ repositories:
     min_app: "1.4.0"
     platform_en: "Desktop only"
     platform_zh: "仅桌面版"
+    platform_ru: "Только десктоп"
     license: "MIT"
     desc_en: >-
       Decode .heic and .heif photos inside Obsidian — libheif compiled to
       WebAssembly, bundled in a single main.js, fully offline.
     desc_zh: 在 Obsidian 里直接打开 iPhone 拍的 .heic / .heif 照片：libheif 编译成 WebAssembly 打包进单个 main.js，缩放、平移、嵌进笔记，全程离线。
+    desc_ru: >-
+      Фото .heic / .heif с iPhone открываются прямо в Obsidian: libheif скомпилирован
+      в WebAssembly и упакован в один main.js; масштабирование, панорамирование и
+      встраивание в заметки — полностью офлайн.
 
   - name: ICNS Preview
     repo: ChuanfuChen/obsidian-icns-preview
@@ -34,11 +45,16 @@ repositories:
     min_app: "1.5.0"
     platform_en: "Desktop only"
     platform_zh: "仅桌面版"
+    platform_ru: "Только десктоп"
     license: "MIT"
     desc_en: >-
       Preview Apple .icns icon files inside Obsidian — tab, modal or inline —
       with a pure-JavaScript parser and zero dependencies.
     desc_zh: 在标签页、弹窗或笔记正文里看 macOS 的 .icns 图标：纯 JavaScript 解析容器，取内部分辨率最高的那张 PNG，零依赖，Windows / Linux 也能用。
+    desc_ru: >-
+      Просмотр иконок macOS .icns в Obsidian — во вкладке, в модальном окне или
+      прямо в заметке: чистый JavaScript-парсер контейнера выбирает PNG
+      максимального разрешения, без зависимостей; работает на Windows и Linux.
 
   - name: iWork Preview
     repo: ChuanfuChen/obsidian-iwork-preview
@@ -46,8 +62,12 @@ repositories:
     min_app: "1.4.0"
     platform_en: "Desktop"
     platform_zh: "桌面版"
+    platform_ru: "Десктоп"
     license: "MIT"
     desc_en: >-
       Preview Pages, Numbers and Keynote documents inside Obsidian — cover
       rendering, zoom, embedded media and one-click export, fully local.
     desc_zh: 预览 Pages / Numbers / Keynote 文档的封面：缩放、内嵌图片浏览、一键导出，同名 PDF 在场时自动切到矢量渲染，全本地解析。
+    desc_ru: >-
+      Предпросмотр документов Pages, Numbers и Keynote в Obsidian: обложка,
+      масштабирование, вложенные медиа и экспорт в один клик — полностью локально.

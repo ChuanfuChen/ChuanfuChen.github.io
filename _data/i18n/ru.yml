@@ -48,6 +48,18 @@ ui:
   related_heading: Вам понравилась эта статья?
   related_intro: "Вот ещё несколько материалов, которые могут быть интересны:"
 
+repo:
+  col:
+    name: Репозиторий
+    summary: Кратко
+    meta: Платформа / требования
+    links: Ссылки
+  source: Код
+  releases: Релизы
+  details: Обзор проекта
+  kind_plugin: Плагин Obsidian
+  kind_research: Научный код
+
 notice:
   fallback: Эта страница пока не переведена — ниже приведён оригинальный текст на английском.
   unavailable: Эта страница пока не переведена

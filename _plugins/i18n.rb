@@ -155,7 +155,15 @@ module Jekyll
       # public URL comes from `permalink`, not from this path.
       source_dir = File.dirname(original.path.to_s)
       source_dir = source_dir == "." ? "/" : "/#{source_dir.delete_prefix("/")}"
-      page = Jekyll::PageWithoutAFile.new(site, site.source, source_dir, "index-#{lang}.html")
+
+      # The virtual file name MUST be unique per (language, page). Jekyll caches
+      # parsed Liquid templates by `document.path` (see LiquidRenderer::File#parse),
+      # and `Page#path` falls back to `relative_path`. Reusing one generic name
+      # like `index-<lang>.html` for every fallback page made all of them share a
+      # cache key: the first fallback that contained Liquid leaked its template
+      # into every later one (e.g. /ru/repositories/ rendered the projects grid).
+      page_name = "index-#{lang}-#{original.data["lang_ref"]}.html"
+      page = Jekyll::PageWithoutAFile.new(site, site.source, source_dir, page_name)
       page.data = original.data.dup
       page.data["lang"] = lang
       page.data["permalink"] = target

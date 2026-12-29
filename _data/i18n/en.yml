@@ -49,6 +49,18 @@ ui:
   related_heading: Enjoy Reading This Article?
   related_intro: "Here are some more articles you might like to read next:"
 
+repo:
+  col:
+    name: Repository
+    summary: Summary
+    meta: Platform / requirements
+    links: Links
+  source: Source
+  releases: Releases
+  details: Case study
+  kind_plugin: Obsidian plugin
+  kind_research: Research code
+
 notice:
   fallback: This page has not been translated into this language yet — the original English text is shown below.
   unavailable: Not available in this language yet

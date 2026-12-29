@@ -689,12 +689,56 @@ footer.sticky-bottom {
   }
 
   h2.category {
-    color: var(--global-divider-color);
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: var(--global-text-color);
     border-bottom: 1px solid var(--global-divider-color);
     padding-top: 0.5rem;
-    margin-top: 2rem;
+    padding-bottom: 0.45rem;
+    margin-top: 2.25rem;
     margin-bottom: 1rem;
-    text-align: right;
+    text-align: left;
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.35;
+
+    &::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 4px;
+      height: 1.05em;
+      border-radius: 2px;
+      background-color: var(--global-theme-color);
+    }
+  }
+}
+
+// Mobile: keep wide markdown tables inside the viewport with internal scroll
+@media (max-width: 767.98px) {
+  .post article table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .post article table {
+    font-size: 0.92rem;
+  }
+
+  .post article table th,
+  .post article table td {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  // Keep the label column on one line; the value column wraps.
+  .post article table th:first-child,
+  .post article table td:first-child {
+    white-space: nowrap;
+    width: 1%;
   }
 }
 
@@ -1764,5 +1808,35 @@ figure.cover {
 
   html[lang^='ru'] #navbar .navbar-nav .nav-item .nav-link {
     font-size: 0.8rem;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Long project case-study pages (English / 中文 / Русский).
+   Wide translated tables are wrapped in .table-responsive by
+   assets/js/no_defer.js so they scroll inside their own column on
+   phones instead of widening the whole page and pushing the fixed
+   navbar / hamburger off-screen. This guarantees the wrapper itself
+   scrolls even if a theme stylesheet only defines the breakpoint
+   variants. Long URLs / identifiers in prose also wrap. Fenced code
+   blocks already scroll via pre.highlight and are excluded.
+   ------------------------------------------------------------------ */
+article .table-responsive,
+.post-content .table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767.98px) {
+  article a,
+  .post-content a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  article :not(pre) > code,
+  .post-content :not(pre) > code {
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 }

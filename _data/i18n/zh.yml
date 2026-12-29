@@ -48,6 +48,18 @@ ui:
   related_heading: 喜欢这篇文章吗？
   related_intro: 以下是几篇可能值得继续阅读的文章：
 
+repo:
+  col:
+    name: 仓库
+    summary: 一句话说明
+    meta: 平台 / 要求
+    links: 链接
+  source: 源码
+  releases: 发布
+  details: 项目详情
+  kind_plugin: Obsidian 插件
+  kind_research: 科研代码
+
 notice:
   fallback: 此页尚未翻译成中文，以下为英文原文。
   unavailable: 该页暂无中文版本

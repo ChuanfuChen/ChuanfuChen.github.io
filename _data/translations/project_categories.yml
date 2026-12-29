@@ -1,0 +1,42 @@
+# Visible labels for the category headings on /projects/ (and its zh/ru
+# mirrors). The anchor ids stay the raw keys; only the <h2> text is
+# localized by the three projects list pages.
+#
+# Display order is controlled by `display_categories` in each
+# _pages/{,zh/,ru/}projects.md. The legacy `research` key is kept for
+# backwards compatibility but is no longer listed on the gallery.
+
+grants:
+  en: Research projects & grants
+  zh: 科研项目与基金
+  ru: Научные проекты и гранты
+
+fellowships:
+  en: Fellowships & scholarships
+  zh: 奖学金与公派资助
+  ru: Стипендии и программы поддержки
+
+industry:
+  en: Industry collaboration
+  zh: 产业合作
+  ru: Индустриальное сотрудничество
+
+facilities:
+  en: Research infrastructure
+  zh: 科研平台与设备
+  ru: Научная инфраструктура
+
+software:
+  en: Open-source research software
+  zh: 开源科研软件
+  ru: Научное ПО с открытым кодом
+
+obsidian:
+  en: Obsidian plugins
+  zh: Obsidian 插件
+  ru: Плагины Obsidian
+
+research:
+  en: Research
+  zh: 科研
+  ru: Исследования
