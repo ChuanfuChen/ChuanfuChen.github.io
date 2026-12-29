@@ -1,10 +1,13 @@
 # repositories 页面用的清单。纯 HTML 卡片，不依赖任何第三方图片服务。
 # 每张卡片渲染成：名称 + 描述 + 元信息行 + Source / Releases 两个按钮。
 # 描述分中英俄三份，三个页面各自取用，改这里一处即可。
+# case_slug 指向 Projects 展厅里对应的案例详情页，用于“代码货架 ↔ 案例橱窗”双向互链；
+# 留空则不显示案例入口。三语页面会自动补上 #chinese / #russian 锚点。
 
 repositories:
   - name: Code Studio
     repo: ChuanfuChen/obsidian-code-studio
+    case_slug: code-studio
     files: ".py .js .ts .go .ipynb .bib .eml .webarchive …"
     min_app: "1.5.0"
     platform_en: "Desktop + mobile preview"
@@ -24,6 +27,7 @@ repositories:
 
   - name: HEIC Image Preview
     repo: ChuanfuChen/obsidian-heic-preview
+    case_slug: obsidian-heic-preview
     files: ".heic .heif .hif"
     min_app: "1.4.0"
     platform_en: "Desktop only"
@@ -41,6 +45,7 @@ repositories:
 
   - name: ICNS Preview
     repo: ChuanfuChen/obsidian-icns-preview
+    case_slug: obsidian-icns-preview
     files: ".icns"
     min_app: "1.5.0"
     platform_en: "Desktop only"
@@ -58,6 +63,7 @@ repositories:
 
   - name: iWork Preview
     repo: ChuanfuChen/obsidian-iwork-preview
+    case_slug: obsidian-iwork-preview
     files: ".pages .numbers .key .keynote"
     min_app: "1.4.0"
     platform_en: "Desktop"

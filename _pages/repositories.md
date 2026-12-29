@@ -24,6 +24,10 @@ Every tool below started as a file I needed to read inside my own vault and coul
         <a href="https://github.com/{{ repo.repo }}" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">Source</a>
         <span style="color:var(--global-divider-color, #ddd);margin:0 .5rem;">|</span>
         <a href="https://github.com/{{ repo.repo }}/releases" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">Releases</a>
+        {% if repo.case_slug %}
+        <span style="color:var(--global-divider-color, #ddd);margin:0 .5rem;">|</span>
+        <a href="/projects/{{ repo.case_slug }}/" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">Case study</a>
+        {% endif %}
       </p>
     </div>
   </div>

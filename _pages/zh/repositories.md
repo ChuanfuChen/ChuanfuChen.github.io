@@ -24,6 +24,10 @@ nav_order: 4
         <a href="https://github.com/{{ repo.repo }}" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">源码</a>
         <span style="color:var(--global-divider-color, #ddd);margin:0 .5rem;">|</span>
         <a href="https://github.com/{{ repo.repo }}/releases" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">下载</a>
+        {% if repo.case_slug %}
+        <span style="color:var(--global-divider-color, #ddd);margin:0 .5rem;">|</span>
+        <a href="/projects/{{ repo.case_slug }}/#chinese" style="color:var(--global-theme-color, #2b6cb0);text-decoration:none;">案例故事</a>
+        {% endif %}
       </p>
     </div>
   </div>
