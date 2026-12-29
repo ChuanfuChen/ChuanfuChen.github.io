@@ -936,6 +936,44 @@ html.transition *:after {
       }
     }
   }
+
+  .post-featured-image {
+    margin: 1.25rem auto 2rem;
+    text-align: center;
+
+    a {
+      display: block;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: 680px;
+      height: auto;
+      margin: 0 auto;
+      background-color: #fff;
+      object-fit: contain;
+    }
+
+    figcaption {
+      margin-top: 0.75rem;
+      color: var(--global-text-color-light);
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .post .post-featured-image {
+    margin: 1rem 0 1.5rem;
+
+    img {
+      max-height: 420px;
+    }
+  }
 }
 
 progress {
