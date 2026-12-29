@@ -95,21 +95,21 @@ ninja.data = [{
           },
         },{id: "nav-резюме",
           title: "Резюме",
-          description: "Полную версию резюме можно скачать по кнопке PDF вверху страницы.",
+          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/ru/cv/";
           },
         },{id: "nav-简历",
           title: "简历",
-          description: "点击顶部的 PDF 按钮即可下载完整简历。",
+          description: "2027 年完整版简历，共六页；点击顶部 PDF 按钮可下载排版版本。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/cv/";
           },
-        },{id: "nav-cv",
-          title: "cv",
-          description: "You can click the top pdf download button.",
+        },{id: "nav-curriculum-vitae",
+          title: "Curriculum Vitae",
+          description: "Full CV, updated for 2027. The PDF button opens the print layout.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
