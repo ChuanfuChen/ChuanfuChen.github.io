@@ -116,21 +116,21 @@ ninja.data = [{
           },
         },{id: "nav-преподавание",
           title: "Преподавание",
-          description: "Физика",
+          description: "Преподавание Чэнь Чуаньфу — курсы на физическом факультете МГУ, руководство выпускными работами и подготовка магистрантов и аспирантов в Даляньском морском университете.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/ru/teaching/";
           },
         },{id: "nav-教学",
           title: "教学",
-          description: "物理学",
+          description: "陈川福的教学页面：莫斯科国立大学物理系的《环境遥感物理基础》《力学实验》，大连海事大学本科毕业设计与研究生培养。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/teaching/";
           },
         },{id: "nav-teaching",
-          title: "teaching",
-          description: "Physics",
+          title: "Teaching",
+          description: "Teaching by Chuanfu Chen — courses at the MSU Faculty of Physics, capstone supervision and graduate training at Dalian Maritime University.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
