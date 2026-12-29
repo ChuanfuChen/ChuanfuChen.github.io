@@ -469,12 +469,18 @@ div.cv-item-logo img.cv-logo {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    width: auto;
+    justify-content: space-between;
+    width: 100%;
     column-gap: 0.6rem;
     row-gap: 0.15rem;
   }
 
   .cv-item-date > span.cv-badge.badge {
-    width: auto;
+    flex: 0 0 7.2rem;
+    width: 7.2rem;
+  }
+
+  div.cv-item-logo {
+    margin-left: auto;
   }
 }
