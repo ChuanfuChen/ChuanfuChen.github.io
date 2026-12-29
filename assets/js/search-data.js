@@ -9,15 +9,15 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-блог",
-          title: "Блог",
+  },{id: "nav-博客",
+          title: "博客",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-博客",
-          title: "博客",
+        },{id: "nav-блог",
+          title: "Блог",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -30,19 +30,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-публикации",
-          title: "Публикации",
-          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/publications/";
-          },
         },{id: "nav-论文",
           title: "论文",
           description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/publications/";
+          },
+        },{id: "nav-публикации",
+          title: "Публикации",
+          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/publications/";
           },
         },{id: "nav-publications",
           title: "publications",
@@ -51,23 +51,23 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-проекты",
-          title: "Проекты",
-          description: "Инструменты, которые я пишу и поддерживаю: научный код и плагины, которыми пользуюсь каждый день.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/projects/";
-          },
         },{id: "nav-项目",
           title: "项目",
-          description: "我自己写并维护的工具：科研代码与每天在用的插件。",
+          description: "陈川福的三语项目展厅：RSF/RFBR/莫斯科大学科研项目与基金、CSC 公派奖学金、华为俄罗斯研究院合作、电离层科研平台、开源软件与 Obsidian 插件。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/projects/";
           },
+        },{id: "nav-проекты",
+          title: "Проекты",
+          description: "Трёхъязычная галерея проектов: гранты РНФ/РФФИ и программы МГУ, стипендия CSC, сотрудничество с Huawei RRI, инфраструктура радиотомографии ионосферы МГУ, открытое научное ПО и плагины Obsidian.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/projects/";
+          },
         },{id: "nav-projects",
           title: "projects",
-          description: "Tools I build and maintain — research code and the plugins I use every day.",
+          description: "Trilingual gallery of Chuanfu Chen&#39;s research grants and projects (RSF/RFBR/MSU), CSC scholarship, Huawei RRI collaboration, MSU ionosphere facilities, open-source software and Obsidian plugins.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -79,26 +79,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/zh/repositories/";
           },
+        },{id: "nav-репозитории",
+          title: "Репозитории",
+          description: "Локальные инструменты, которые я пишу для своего научного хранилища — плагины Obsidian, открывающие форматы, которые Obsidian не поддерживает.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/repositories/";
+          },
         },{id: "nav-repositories",
           title: "repositories",
           description: "Local-first tools I write for my own research vault — Obsidian plugins that open the file types Obsidian cannot.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
-          },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Local-first tools I write for my own research vault — Obsidian plugins that open the file types Obsidian cannot.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/repositories/";
-          },
-        },{id: "nav-резюме",
-          title: "Резюме",
-          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/cv/";
           },
         },{id: "nav-简历",
           title: "简历",
@@ -107,19 +100,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/zh/cv/";
           },
+        },{id: "nav-резюме",
+          title: "Резюме",
+          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/cv/";
+          },
         },{id: "nav-curriculum-vitae",
           title: "Curriculum Vitae",
           description: "Full CV, updated for 2027. The PDF button opens the print layout.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
-          },
-        },{id: "nav-преподавание",
-          title: "Преподавание",
-          description: "Физика",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/teaching/";
           },
         },{id: "nav-教学",
           title: "教学",
@@ -128,6 +121,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/zh/teaching/";
           },
+        },{id: "nav-преподавание",
+          title: "Преподавание",
+          description: "Физика",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/teaching/";
+          },
         },{id: "nav-teaching",
           title: "teaching",
           description: "Physics",
@@ -135,19 +135,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-коллектив",
-          title: "Коллектив",
-          description: "Наставники, коллеги и члены исследовательской команды Чэнь Чуаньфу в области физики ионосферы, ГНСС и космической погоды в МГУ, ИСЗФ СО РАН и других институтах.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/people/";
-          },
         },{id: "nav-团队",
           title: "团队",
           description: "陈川福在电离层物理、GNSS 与空间天气方向的导师、合作者及研究团队成员，来自莫斯科国立大学、俄罗斯科学院太阳—地球物理研究所等机构。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/people/";
+          },
+        },{id: "nav-коллектив",
+          title: "Коллектив",
+          description: "Наставники, коллеги и члены исследовательской команды Чэнь Чуаньфу в области физики ионосферы, ГНСС и космической погоды в МГУ, ИСЗФ СО РАН и других институтах.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/people/";
           },
         },{id: "nav-people",
           title: "people",
@@ -1185,11 +1185,36 @@ ninja.data = [{
           description: "Edit code files in a real CodeMirror editor inside Obsidian, with live HTML/JSON/CSV/BibTeX preview, notebook, mail, saved-page and reference-list viewers, and in-app execution.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/code-studio/";
+            },},{id: "projects-csc-doctoral-scholarship-russia-program",
+          title: 'CSC Doctoral Scholarship — Russia Program',
+          description: "China Scholarship Council (CSC) doctoral scholarship under the professional-talent training program for Russia, Ukraine and Belarus (2021–2024), supporting the PhD in Physics and Mathematics at Lomonosov Moscow State University.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/csc-phd-scholarship/";
+            },},{id: "projects-dmu-xinghai-associate-professor-start-up-fund",
+          title: 'DMU Xinghai Associate Professor Start-up Fund',
+          description: "Principal investigator of the Xinghai Associate Professor research start-up fund at Dalian Maritime University (2026–2029), advancing GNSS/ionospheric correction for maritime navigation and supervising undergraduate capstone projects.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/dmu-startup-fund/";
+            },},{id: "projects-huawei-russia-research-institute-s-amp-s-collaboration",
+          title: 'Huawei Russia Research Institute — S&amp;amp;S Collaboration',
+          description: "Expert Consultant at Huawei&#39;s Russia Research Institute (2023–2024), applying mathematics and physics to complex engineering problems in advanced-equipment R&amp;D and technology insight; recipient of the Extreme Insight Award.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/huawei-rri-collaboration/";
             },},{id: "projects-ionogim",
           title: 'ionogim',
           description: "Independent Python toolkit for GNSS-based global ionospheric TEC mapping — thin-shell geometry, broadcast orbits and spherical-harmonic inversion in one pipeline.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ionogim/";
+            },},{id: "projects-msu-ionospheric-radio-tomography-facilities",
+          title: 'MSU Ionospheric Radio-Tomography Facilities',
+          description: "Shared research infrastructure of the MSU Chair of Atmospheric Physics used during the PhD: the coherent three-frequency satellite-signal reception complex (ISTINA 791391860) and the radio-tomographic complex for ionosphere and near-Earth space research (ISTINA 791393980).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/msu-ionosphere-facilities/";
+            },},{id: "projects-msu-state-task-122052000072-5-atmospheric-tomography",
+          title: 'MSU State Task 122052000072-5 — Atmospheric Tomography',
+          description: "Researcher in the long-running Russian state-assignment program at the MSU Chair of Atmospheric Physics (2004–2028) on satellite tomography and remote sensing of the atmosphere and ionosphere, TEC mapping and wave processes.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/msu-tomography-state-task/";
             },},{id: "projects-heic-image-preview",
           title: 'HEIC Image Preview',
           description: "Decode .heic and .heif photos inside Obsidian — libheif compiled to WebAssembly, bundled in a single main.js, fully offline.",
@@ -1205,6 +1230,21 @@ ninja.data = [{
           description: "Preview Pages, Numbers and Keynote documents inside Obsidian — cover rendering, zoom, embedded media and one-click export, fully local.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/obsidian-iwork-preview/";
+            },},{id: "projects-rfbr-19-05-00941-satellite-radio-probing-of-the-ionosphere",
+          title: 'RFBR 19-05-00941 — Satellite Radio Probing of the Ionosphere',
+          description: "Researcher in the RFBR project led by E. S. Andreeva (2019–2021) on the structure and variations of high- and middle-latitude ionospheric parameters from satellite radio probing and radio-occultation data.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rfbr-19-05-00941/";
+            },},{id: "projects-rsf-22-27-00396-adaptive-ionospheric-modelling",
+          title: 'RSF 22-27-00396 — Adaptive Ionospheric Modelling',
+          description: "Researcher in the Russian Science Foundation project led by A. M. Padokhin (MSU, 2022–2023) on adaptive ionospheric modelling from heterogeneous remote-sensing data, radio tomography and inverse problems.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rsf-22-27-00396/";
+            },},{id: "projects-rsf-23-17-00157-ai-for-ionosphere-amp-navigation-quality",
+          title: 'RSF 23-17-00157 — AI for Ionosphere &amp;amp; Navigation Quality',
+          description: "Participant in the RSF project led by Yu. V. Yasyukevich (ISTP SB RAS, 2023–2026) on intelligent-data-analysis methods for monitoring and forecasting ionospheric conditions and high-precision navigation quality.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rsf-23-17-00157/";
             },},{
         id: 'social-email',
         title: 'email',
