@@ -429,3 +429,32 @@ i.cv-contact-icon {
   text-align: center;
   margin-right: 0.1rem;
 }
+
+/*****************************
+ * CV logo under the date badge (date column)
+ *****************************/
+
+div.cv-item-logo {
+  margin-top: 0.45rem;
+  line-height: 1;
+}
+
+div.cv-item-logo img.cv-logo {
+  height: 1.75em;
+  max-width: 3.2em;
+  margin-right: 0;
+  vertical-align: middle;
+}
+
+@media (max-width: 575.98px) {
+  .cv-item-date {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.6rem;
+  }
+
+  div.cv-item-logo {
+    margin-top: 0;
+  }
+}

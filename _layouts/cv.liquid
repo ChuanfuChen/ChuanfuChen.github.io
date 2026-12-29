@@ -72,6 +72,22 @@ layout: default
                   <li class="cv-item">
                     <div class="cv-item-date">
                       <span class="badge cv-badge">{{ item.period }}</span>
+                      {% if item.logo %}
+                        <div class="cv-item-logo">
+                          <img
+                            src="{{ '/assets/img/logos/' | append: item.logo | append: '-blue.svg' | relative_url }}"
+                            alt="{{ item.org }} logo"
+                            class="cv-logo cv-logo-light"
+                            loading="lazy"
+                          >
+                          <img
+                            src="{{ '/assets/img/logos/' | append: item.logo | append: '-white.svg' | relative_url }}"
+                            alt="{{ item.org }} logo"
+                            class="cv-logo cv-logo-dark"
+                            loading="lazy"
+                          >
+                        </div>
+                      {% endif %}
                       {% if item.location %}
                         <div class="cv-location"><i class="fa-solid fa-location-dot"></i> {{ item.location }}</div>
                       {% endif %}
@@ -81,23 +97,7 @@ layout: default
                         <div class="cv-item-role">{{ item.role }}</div>
                       {% endif %}
                       {% if item.org %}
-                        <div class="cv-item-org">
-                          {% if item.logo %}
-                            <img
-                              src="{{ '/assets/img/logos/' | append: item.logo | append: '-blue.svg' | relative_url }}"
-                              alt="{{ item.org }} logo"
-                              class="cv-logo cv-logo-light"
-                              loading="lazy"
-                            >
-                            <img
-                              src="{{ '/assets/img/logos/' | append: item.logo | append: '-white.svg' | relative_url }}"
-                              alt="{{ item.org }} logo"
-                              class="cv-logo cv-logo-dark"
-                              loading="lazy"
-                            >
-                          {% endif %}
-                          {{ item.org }}
-                        </div>
+                        <div class="cv-item-org">{{ item.org }}</div>
                       {% endif %}
                       {% if item.note %}
                         <div class="cv-item-note">{{ item.note }}</div>
