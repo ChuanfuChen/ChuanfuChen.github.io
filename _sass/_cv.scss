@@ -434,6 +434,22 @@ i.cv-contact-icon {
  * CV logo under the date badge (date column)
  *****************************/
 
+.cv-item-date {
+  display: grid;
+  align-content: start;
+  justify-items: stretch;
+  row-gap: 0.4rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.cv-item-date > span.cv-badge.badge {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
 div.cv-item-logo {
   display: flex;
   justify-content: center;
@@ -447,14 +463,6 @@ div.cv-item-logo img.cv-logo {
   vertical-align: middle;
 }
 
-/* The date block shrink-wraps the badge, so the logo centres under the badge itself */
-.cv-item-date {
-  display: grid;
-  justify-items: center;
-  row-gap: 0.4rem;
-  width: min-content;
-  max-width: 100%;
-}
 
 @media (max-width: 575.98px) {
   .cv-item-date {
@@ -464,5 +472,9 @@ div.cv-item-logo img.cv-logo {
     width: auto;
     column-gap: 0.6rem;
     row-gap: 0.15rem;
+  }
+
+  .cv-item-date > span.cv-badge.badge {
+    width: auto;
   }
 }
