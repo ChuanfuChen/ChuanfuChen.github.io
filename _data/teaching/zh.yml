@@ -1,0 +1,219 @@
+# 教学页内容（中文）。结构与 en.yml / ru.yml 完全一致，改一处请同步三语。
+
+hero:
+  eyebrow: "教学 · Teaching"
+  title: "让物理原理，跑成真实的数据"
+  lead: >-
+    在莫斯科国立大学物理系的两年讲台上，我讲《环境遥感物理基础》和《力学实验》；
+    在大连海事大学，我带本科毕业设计。我的课堂只做一件事——从一条真实的观测曲线出发，
+    把公式、代码和误差一起讲清楚。
+  image: teaching/msu-lecture-hall.jpg
+  image_alt: "莫斯科国立大学物理系阶梯教室中的本科新生"
+  image_caption: "莫斯科国立大学物理系阶梯教室（摄影：Tripalina，Wikimedia Commons，CC BY-SA 4.0）"
+  stats:
+    - value: "2"
+      label: "门莫大物理系全学分课程"
+    - value: "6"
+      label: "名 2027 届本科毕设学生"
+    - value: "6"
+      label: "项已实验验证的毕设课题"
+    - value: "2027"
+      label: "年起招收硕士研究生"
+
+sections:
+  - kind: principles
+    id: philosophy
+    label: "教学主张"
+    title: "先讲清现象，再谈公式"
+    intro: >-
+      物理课最容易变成公式的搬运。我的做法是把每节课锚定在一个可观测的量上：
+      一条 TEC 曲线、一段伪距残差、一次周跳。让学生先“看见”，再“推导”，最后“复现”。
+    cards:
+      - icon: "fa-solid fa-binoculars"
+        title: "从现象出发"
+        text: >-
+          先给一组真实观测——测站的 VTEC、卫星的伪距残差——再让公式出现在学生想问
+          “为什么”的那一刻。
+      - icon: "fa-solid fa-code"
+        title: "亲手复现"
+        text: >-
+          每个课题都要在 8 周内被学生独立复现：自己下载数据、自己写处理链、自己解释误差量级。
+          交的不是“跑出来的图”，是“说得清的结果”。
+      - icon: "fa-solid fa-compass-drafting"
+        title: "按工程交付"
+        text: >-
+          结论要落到指标上：定位精度多少、可用性如何、误差在什么量级。
+          物理系出身，但按工程师的标准验收。
+    flow:
+      - icon: "fa-solid fa-satellite-dish"
+        title: "观测"
+        text: "真实数据先行"
+      - icon: "fa-solid fa-square-root-variable"
+        title: "建模"
+        text: "从物理到公式"
+      - icon: "fa-solid fa-clipboard-check"
+        title: "验证"
+        text: "独立复现与误差"
+      - icon: "fa-solid fa-file-lines"
+        title: "表达"
+        text: "写成报告与论文"
+
+  - kind: courses
+    id: courses
+    label: "授课经历"
+    title: "莫大物理系的两年讲台"
+    intro: >-
+      2021—2023 年，我在罗蒙诺索夫莫斯科国立大学物理系承担两门全学分课程的教学，
+      并参与课程教学方法体系（УМК）建设。
+    banner:
+      image: teaching/msu-physics-building.jpg
+      caption: "莫斯科国立大学物理系（摄影：Lesless，Wikimedia Commons，CC BY-SA 4.0）"
+    items:
+      - period: "2021.09 — 2022.06"
+        role: "助理教授"
+        title: "环境遥感物理基础"
+        org: "罗蒙诺索夫莫斯科国立大学 · 物理系"
+        logo: msu
+        bullets:
+          - >-
+            面向物理系本科生，讲授电磁波与大气的相互作用、辐射传输与遥感反演的基本物理框架。
+          - >-
+            参与课程教学方法体系（УМК）与课程材料编写；课程材料经俄罗斯科学院专家评审，
+            获“优秀”评价。
+        tags:
+          - "全学分课程"
+          - "课程建设"
+      - period: "2022.09 — 2023.06"
+        role: "讲师"
+        title: "力学实验"
+        org: "罗蒙诺索夫莫斯科国立大学 · 物理系"
+        logo: msu
+        bullets:
+          - >-
+            承担力学实验课教学：实验设计、精密测量、数据处理与不确定度评定。
+          - >-
+            教学主线是“先测量、再拟合、最后解释”，实验报告按可复现的标准写。
+        tags:
+          - "实验教学"
+          - "误差分析"
+    highlight:
+      icon: "fa-solid fa-award"
+      title: "课程材料获俄罗斯科学院专家评审“优秀”"
+      text: >-
+        与同事共同完成的《环境遥感物理基础》教学方法体系与课程材料，在俄罗斯科学院专家评审中
+        获得“优秀”评价。
+
+  - kind: topics
+    id: capstone
+    label: "本科毕业设计"
+    title: "六个课题，六个能跑通的最小系统"
+    intro: >-
+      2026 年 11 月起，我指导 6 名 2027 届本科毕业生。选题不追求“大”，追求“闭环”：
+      数据能下载、流程能跑通、误差能解释。六个课题均已完成实验验证。
+    items:
+      - no: "01"
+        fig: topic-1
+        title: "GPS 单频伪距定位"
+        text: >-
+          用广播星历与单频伪距解算测站坐标，统计水平与高程精度，并分析精度随几何构型（PDOP）的变化。
+        tags: ["RINEX 观测", "最小二乘", "精度评估"]
+      - no: "02"
+        fig: topic-2
+        title: "中国近海电离层格网插值"
+        text: >-
+          以沿岸 GNSS 测站的 VTEC 为样本，内插中国近海格网，比较不同插值核的误差与稳定性。
+        tags: ["VTEC", "空间插值", "交叉验证"]
+      - no: "03"
+        fig: topic-3
+        title: "北斗 B1I 伪距多路径"
+        text: >-
+          用码减相位组合分离多路径误差，分析它随卫星高度角与海面反射的变化。
+        tags: ["码减相位", "多路径", "海面反射"]
+      - no: "04"
+        fig: topic-4
+        title: "GPS 载波相位周跳检测"
+        text: >-
+          在相位残差序列上实现周跳探测与修复，比较阈值与探测窗口的敏感性。
+        tags: ["载波相位", "周跳", "阈值分析"]
+      - no: "05"
+        fig: topic-5
+        title: "北斗三号广播轨道评估"
+        text: >-
+          以精密星历为参考，统计 BDS-3 广播轨道在径向、切向、法向的误差。
+        tags: ["精密星历", "轨道误差", "BDS-3"]
+      - no: "06"
+        fig: topic-6
+        title: "GPS L1 C/A 信号捕获仿真"
+        text: >-
+          生成 L1 C/A 中频信号，实现并行码相位捕获，分析捕获峰与载噪比的关系。
+        tags: ["信号仿真", "捕获", "载噪比"]
+    note: "六张配图为技术要点示意图，用于说明课题方法，不代表实测结果。"
+
+  - kind: path
+    id: roadmap
+    label: "培养路径"
+    title: "2027 年带硕士，2028 年带博士"
+    intro: >-
+      从本科毕设到博士论文，我想搭一条连续的培养链：本科阶段解决“能不能跑通”，
+      硕士阶段回答“为什么这样”，博士阶段提出“别人没做过的问题”。
+    stages:
+      - when: "2026.11 起"
+        level: "本科生"
+        icon: "fa-solid fa-user-graduate"
+        points:
+          - "毕业设计 · 学科竞赛 · 大创项目"
+          - "目标：独立完成一个可复现的小系统"
+          - "现有 6 名 2027 届毕业生"
+      - when: "2027.09 起"
+        level: "硕士研究生"
+        icon: "fa-solid fa-graduation-cap"
+        points:
+          - "GNSS 电离层反演 · 空间天气与导航可靠性 · 海上 PNT"
+          - "目标：一篇第一作者论文 + 一套可复现代码"
+      - when: "2028 起"
+        level: "博士研究生"
+        icon: "fa-solid fa-flask"
+        points:
+          - "电离层建模与信号体制"
+          - "目标：独立提出并解决一个开放问题"
+    note: >-
+      招生方向依托大连海事大学信息科学技术学院与交通运输工程学科。
+      欢迎导航、测绘、电子、物理、数学背景的同学提前联系。
+
+  - kind: service
+    id: service
+    label: "教学服务"
+    title: "课堂之外"
+    items:
+      - icon: "fa-solid fa-users"
+        title: "本科生班主任"
+        text: "大连海事大学，负责学业指导与班级建设。"
+      - icon: "fa-solid fa-stamp"
+        title: "学院学位委员会秘书"
+        text: "参与开题、中期检查与毕业答辩的组织工作。"
+      - icon: "fa-solid fa-book-open"
+        title: "课程与教材建设"
+        text: "莫大《环境遥感物理基础》教学方法体系与课程材料编写（2021—2022）。"
+
+  - kind: contact
+    id: contact
+    label: "联系"
+    title: "招生与合作"
+    cta_title: "想一起做毕设、读研，或者只是聊聊电离层？"
+    text: >-
+      欢迎带着具体的问题来：想做定位、想做电离层、想写代码，都可以。
+      邮件请附成绩单与一段自我介绍。
+    email: "chuanfu.chen@dlmu.edu.cn"
+    links:
+      - label: "中文简历（PDF）"
+        url: "assets/pdf/cv_pdf_zh.pdf"
+
+credits:
+  title: "图片来源与许可"
+  items:
+    - text: "莫斯科国立大学物理系阶梯教室 · 摄影 Tripalina · CC BY-SA 4.0"
+      url: "https://commons.wikimedia.org/wiki/File:Студенты_на_лекции_-_физфак.jpg"
+    - text: "莫斯科国立大学物理系大楼 · 摄影 Lesless · CC BY-SA 4.0"
+      url: "https://commons.wikimedia.org/wiki/File:Физфак_20200831_.jpg"
+    - text: "课题示意图为本页原创绘制"
+      url: ""

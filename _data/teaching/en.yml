@@ -1,0 +1,236 @@
+# Teaching page content (English). Keep the structure identical to zh.yml / ru.yml.
+
+hero:
+  eyebrow: "Teaching"
+  title: "Turning physics into data that actually runs"
+  lead: >-
+    For two academic years I taught full-credit courses at the Faculty of Physics, Lomonosov Moscow
+    State University — "Physical Foundations of Environmental Remote Sensing" and "Mechanics
+    Laboratory". At Dalian Maritime University I now supervise undergraduate capstone projects.
+    My classroom does one thing: start from a real observed curve, then work through the formula,
+    the code and the error together.
+  image: teaching/msu-lecture-hall.jpg
+  image_alt: "First-year students in the lecture hall of the MSU Faculty of Physics"
+  image_caption: "Lecture hall of the MSU Faculty of Physics (photo: Tripalina, Wikimedia Commons, CC BY-SA 4.0)"
+  stats:
+    - value: "2"
+      label: "full-credit courses at the MSU Faculty of Physics"
+    - value: "6"
+      label: "capstone students, class of 2027"
+    - value: "6"
+      label: "capstone topics experimentally validated"
+    - value: "2027"
+      label: "first master's students"
+
+sections:
+  - kind: principles
+    id: philosophy
+    label: "Approach"
+    title: "Show the phenomenon first, derive the formula second"
+    intro: >-
+      A physics course easily turns into moving formulas around. I anchor every class to something
+      observable — a TEC curve, a pseudorange residual, a cycle slip — so that the formula arrives
+      exactly when the student starts asking "why".
+    cards:
+      - icon: "fa-solid fa-binoculars"
+        title: "Start from the observation"
+        text: >-
+          Real measurements come first: station VTEC, satellite pseudorange residuals. The derivation
+          appears when the student has a reason to want it.
+      - icon: "fa-solid fa-code"
+        title: "Reproduce it yourself"
+        text: >-
+          Every topic must be reproduced independently within eight weeks: download the data, build the
+          processing chain, explain the magnitude of the error. Not "a figure that came out", but
+          "a result you can defend".
+      - icon: "fa-solid fa-compass-drafting"
+        title: "Deliver like an engineer"
+        text: >-
+          Conclusions land on numbers: positioning accuracy, availability, the order of magnitude of the
+          error. Physics training, engineering acceptance criteria.
+    flow:
+      - icon: "fa-solid fa-satellite-dish"
+        title: "Observe"
+        text: "real data first"
+      - icon: "fa-solid fa-square-root-variable"
+        title: "Model"
+        text: "from physics to formula"
+      - icon: "fa-solid fa-clipboard-check"
+        title: "Validate"
+        text: "independent reproduction"
+      - icon: "fa-solid fa-file-lines"
+        title: "Communicate"
+        text: "reports and papers"
+
+  - kind: courses
+    id: courses
+    label: "Courses taught"
+    title: "Two years at the MSU Faculty of Physics"
+    intro: >-
+      From 2021 to 2023 I taught two full-credit courses at the Faculty of Physics, Lomonosov Moscow
+      State University, and took part in building the course's teaching-methodology complex (UMK).
+    banner:
+      image: teaching/msu-physics-building.jpg
+      caption: "Faculty of Physics, Lomonosov Moscow State University (photo: Lesless, Wikimedia Commons, CC BY-SA 4.0)"
+    items:
+      - period: "2021.09 — 2022.06"
+        role: "Assistant Professor"
+        title: "Physical Foundations of Environmental Remote Sensing"
+        org: "Lomonosov Moscow State University · Faculty of Physics"
+        logo: msu
+        bullets:
+          - >-
+            Undergraduate course on the interaction of electromagnetic waves with the atmosphere,
+            radiative transfer and the physical framework of remote sensing retrieval.
+          - >-
+            Contributed to the teaching-methodology complex (UMK) and course materials; the materials
+            were rated "excellent" by the expert review of the Russian Academy of Sciences.
+        tags:
+          - "Full-credit course"
+          - "Course development"
+      - period: "2022.09 — 2023.06"
+        role: "Lecturer"
+        title: "Mechanics Laboratory"
+        org: "Lomonosov Moscow State University · Faculty of Physics"
+        logo: msu
+        bullets:
+          - >-
+            Laboratory teaching: experiment design, precision measurement, data processing and
+            uncertainty evaluation.
+          - >-
+            The thread is "measure first, fit second, explain last"; lab reports are written to a
+            reproducibility standard.
+        tags:
+          - "Laboratory teaching"
+          - "Error analysis"
+    highlight:
+      icon: "fa-solid fa-award"
+      title: "Course materials rated \"excellent\" by the Russian Academy of Sciences"
+      text: >-
+        The teaching-methodology complex and course materials for "Physical Foundations of
+        Environmental Remote Sensing", developed with colleagues, received an "excellent" rating in the
+        expert review of the Russian Academy of Sciences.
+
+  - kind: topics
+    id: capstone
+    label: "Capstone projects"
+    title: "Six topics, six minimal systems that run"
+    intro: >-
+      Since November 2026 I have supervised six undergraduates of the class of 2027. The topics are not
+      chosen to be large but to be closed loops: data you can download, a pipeline that runs, an error
+      you can explain. All six have now been experimentally validated.
+    items:
+      - no: "01"
+        fig: topic-1
+        title: "GPS single-frequency pseudorange positioning"
+        text: >-
+          Solve station coordinates from broadcast ephemerides and single-frequency pseudoranges;
+          evaluate horizontal and vertical accuracy and how it varies with geometry (PDOP).
+        tags: ["RINEX", "Least squares", "Accuracy"]
+      - no: "02"
+        fig: topic-2
+        title: "Ionospheric grid interpolation over Chinese coastal waters"
+        text: >-
+          Interpolate a VTEC grid over Chinese coastal waters from coastal GNSS stations and compare
+          interpolation kernels by error and stability.
+        tags: ["VTEC", "Interpolation", "Cross-validation"]
+      - no: "03"
+        fig: topic-3
+        title: "BeiDou B1I pseudorange multipath"
+        text: >-
+          Isolate multipath with the code-minus-phase combination and study how it varies with
+          elevation and with reflection from the sea surface.
+        tags: ["Code minus phase", "Multipath", "Sea reflection"]
+      - no: "04"
+        fig: topic-4
+        title: "GPS carrier-phase cycle-slip detection"
+        text: >-
+          Detect and repair cycle slips on phase residuals, comparing the sensitivity to threshold and
+          detection window.
+        tags: ["Carrier phase", "Cycle slip", "Thresholds"]
+      - no: "05"
+        fig: topic-5
+        title: "BeiDou-3 broadcast orbit evaluation"
+        text: >-
+          Use precise ephemerides as reference and quantify BDS-3 broadcast orbit errors in the radial,
+          along-track and cross-track directions.
+        tags: ["Precise ephemeris", "Orbit error", "BDS-3"]
+      - no: "06"
+        fig: topic-6
+        title: "GPS L1 C/A acquisition simulation"
+        text: >-
+          Generate an L1 C/A intermediate-frequency signal, implement parallel code-phase acquisition
+          and relate the acquisition peak to the carrier-to-noise ratio.
+        tags: ["Signal simulation", "Acquisition", "C/N0"]
+    note: "The six figures are technical schematics that illustrate the method of each topic; they are not measured results."
+
+  - kind: path
+    id: roadmap
+    label: "Supervision path"
+    title: "Master's students from 2027, doctoral students from 2028"
+    intro: >-
+      From capstone project to doctoral thesis I want one continuous chain: at the bachelor level,
+      "can it run?"; at the master level, "why does it behave this way?"; at the doctoral level,
+      "what has nobody done yet?".
+    stages:
+      - when: "From 2026.11"
+        level: "Undergraduate"
+        icon: "fa-solid fa-user-graduate"
+        points:
+          - "Capstone project · student competitions · innovation projects"
+          - "Goal: one small system, reproduced independently"
+          - "Currently six students, class of 2027"
+      - when: "From 2027.09"
+        level: "Master's"
+        icon: "fa-solid fa-graduation-cap"
+        points:
+          - "GNSS ionospheric retrieval · space weather and navigation reliability · maritime PNT"
+          - "Goal: one first-author paper and one reproducible code base"
+      - when: "From 2028"
+        level: "Doctoral"
+        icon: "fa-solid fa-flask"
+        points:
+          - "Ionospheric modelling and signal design"
+          - "Goal: pose and solve an open problem independently"
+    note: >-
+      Supervision is hosted by the School of Information Science and Technology and the transportation
+      engineering discipline at Dalian Maritime University. Students from navigation, geodesy,
+      electronics, physics or mathematics are welcome to get in touch early.
+
+  - kind: service
+    id: service
+    label: "Service"
+    title: "Beyond the classroom"
+    items:
+      - icon: "fa-solid fa-users"
+        title: "Undergraduate class advisor"
+        text: "Dalian Maritime University: academic guidance and class development."
+      - icon: "fa-solid fa-stamp"
+        title: "Secretary, School Academic Degree Committee"
+        text: "Organisation of proposal, mid-term review and thesis defence sessions."
+      - icon: "fa-solid fa-book-open"
+        title: "Course and textbook development"
+        text: "Teaching-methodology complex and course materials for the MSU course on environmental remote sensing (2021–2022)."
+
+  - kind: contact
+    id: contact
+    label: "Contact"
+    title: "Supervision and collaboration"
+    cta_title: "A capstone project, a graduate position, or just ionospheric physics?"
+    text: >-
+      Come with a concrete question: positioning, the ionosphere, or code — all fine.
+      Please attach a transcript and a short self-introduction.
+    email: "chuanfu.chen@dlmu.edu.cn"
+    links:
+      - label: "CV (PDF)"
+        url: "assets/pdf/cv_pdf_en.pdf"
+
+credits:
+  title: "Image credits and licences"
+  items:
+    - text: "Lecture hall of the MSU Faculty of Physics · photo by Tripalina · CC BY-SA 4.0"
+      url: "https://commons.wikimedia.org/wiki/File:Студенты_на_лекции_-_физфак.jpg"
+    - text: "Faculty of Physics building, MSU · photo by Lesless · CC BY-SA 4.0"
+      url: "https://commons.wikimedia.org/wiki/File:Физфак_20200831_.jpg"
+    - text: "Topic schematics drawn for this page"
+      url: ""

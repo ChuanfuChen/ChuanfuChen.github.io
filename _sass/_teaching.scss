@@ -1,0 +1,777 @@
+/*****************************
+ * Teaching page
+ *****************************/
+
+.tch {
+  --tch-line: var(--global-divider-color);
+  --tch-muted: var(--global-text-color-light);
+  --tch-accent: var(--global-theme-color);
+  --tch-panel: #f7f9fc;
+  --tch-icon-bg: rgba(0, 0, 0, 0.045);
+
+  font-size: 1rem;
+}
+
+html[data-theme="dark"] .tch {
+  --tch-panel: #171b20;
+  --tch-icon-bg: rgba(255, 255, 255, 0.07);
+}
+
+.tch-section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* ---------- hero ---------- */
+
+.tch-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 2.2rem;
+  align-items: center;
+  margin-bottom: 3.2rem;
+}
+
+.tch-eyebrow {
+  margin-bottom: 0.7rem;
+  color: var(--tch-accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.tch-title {
+  margin-bottom: 1rem;
+  font-size: clamp(1.8rem, 3.2vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.tch-lead {
+  margin-bottom: 1.5rem;
+  color: var(--tch-muted);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.tch-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 1.1rem 0 0;
+  border-top: 1px solid var(--tch-line);
+  list-style: none;
+}
+
+.tch-stat-value {
+  display: block;
+  color: var(--tch-accent);
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.tch-stat-label {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--tch-muted);
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.tch-hero-figure {
+  margin: 0;
+}
+
+.tch-hero-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 0.94;
+  object-fit: cover;
+  object-position: center 32%;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.tch-hero-figure figcaption {
+  margin-top: 0.6rem;
+  color: var(--tch-muted);
+  font-size: 0.68rem;
+  line-height: 1.5;
+}
+
+/* ---------- section frame ---------- */
+
+.tch-section {
+  margin-top: 2.9rem;
+  padding-top: 2.6rem;
+  border-top: 1px solid var(--tch-line);
+}
+
+.tch-section-head {
+  margin-bottom: 1.5rem;
+}
+
+.tch-kicker {
+  margin-bottom: 0.45rem;
+  color: var(--tch-accent);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.tch-section h2 {
+  margin-bottom: 0.7rem;
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.32;
+}
+
+.tch-section-intro {
+  max-width: 44rem;
+  margin-bottom: 0;
+  color: var(--tch-muted);
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+/* ---------- principle cards ---------- */
+
+.tch-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.tch-card {
+  padding: 1.15rem 1.1rem 1.2rem;
+  border: 1px solid var(--tch-line);
+  border-radius: 12px;
+  background: var(--global-card-bg-color);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+
+  h3 {
+    margin: 0 0 0.45rem;
+    font-size: 0.94rem;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0;
+    color: var(--tch-muted);
+    font-size: 0.8rem;
+    line-height: 1.68;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.07);
+  }
+}
+
+.tch-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 8px;
+  background: var(--tch-icon-bg);
+  color: var(--tch-accent);
+  font-size: 0.9rem;
+}
+
+/* ---------- four-step flow ---------- */
+
+.tch-flow {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    right: 1.6rem;
+    left: 1.6rem;
+    height: 1px;
+    background: var(--tch-line);
+  }
+
+  > li {
+    position: relative;
+    padding-right: 1rem;
+  }
+}
+
+.tch-flow-icon {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--tch-line);
+  border-radius: 50%;
+  background: var(--global-bg-color);
+  color: var(--tch-accent);
+  font-size: 0.78rem;
+}
+
+.tch-flow-title {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.tch-flow-text {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--tch-muted);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+/* ---------- course banner & cards ---------- */
+
+.tch-banner {
+  margin: 0 0 1.5rem;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center 38%;
+    border-radius: 12px;
+  }
+
+  figcaption {
+    margin-top: 0.5rem;
+    color: var(--tch-muted);
+    font-size: 0.68rem;
+    line-height: 1.5;
+  }
+}
+
+.tch-courses {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.tch-course {
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem 1.2rem 1.2rem;
+  border: 1px solid var(--tch-line);
+  border-radius: 12px;
+  background: var(--global-card-bg-color);
+
+  h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+}
+
+.tch-course-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.tch-badge {
+  padding: 0.16rem 0.5rem;
+  border: 1px solid var(--tch-line);
+  border-radius: 4px;
+  color: var(--tch-muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.tch-logo img {
+  height: 1.7rem;
+  width: auto;
+}
+
+.tch-logo-dark {
+  display: none;
+}
+
+html[data-theme="dark"] {
+  .tch-logo-light {
+    display: none;
+  }
+
+  .tch-logo-dark {
+    display: inline-block;
+  }
+}
+
+.tch-course-role {
+  margin-bottom: 0.85rem;
+  color: var(--tch-muted);
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.tch-course-points {
+  margin: 0 0 1rem;
+  padding-left: 1.05rem;
+  color: var(--tch-muted);
+  font-size: 0.8rem;
+  line-height: 1.66;
+
+  li {
+    margin-bottom: 0.45rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+/* ---------- tags ---------- */
+
+.tch-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 0.13rem 0.48rem;
+    border: 1px solid var(--tch-line);
+    border-radius: 999px;
+    color: var(--tch-muted);
+    font-size: 0.66rem;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+}
+
+/* ---------- callout ---------- */
+
+.tch-callout {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--tch-line);
+  border-left: 3px solid var(--tch-accent);
+  border-radius: 10px;
+  background: var(--tch-panel);
+
+  strong {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0;
+    color: var(--tch-muted);
+    font-size: 0.77rem;
+    line-height: 1.62;
+  }
+}
+
+.tch-callout-icon {
+  flex: none;
+  color: var(--tch-accent);
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+/* ---------- capstone topics ---------- */
+
+.tch-topics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.tch-topic {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--tch-line);
+  border-radius: 14px;
+  background: var(--global-card-bg-color);
+
+  h3 {
+    margin: 0 0 0.45rem;
+    padding-right: 2rem;
+    font-size: 0.94rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  p {
+    margin-bottom: 0.9rem;
+    color: var(--tch-muted);
+    font-size: 0.79rem;
+    line-height: 1.66;
+  }
+}
+
+.tch-fig {
+  display: flex;
+  padding: 0.55rem 0.55rem 0;
+  border-bottom: 1px solid var(--tch-line);
+  background: var(--tch-panel);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.tch-fig-dark {
+  display: none;
+}
+
+html[data-theme="dark"] {
+  .tch-fig-light {
+    display: none;
+  }
+
+  .tch-fig-dark {
+    display: block;
+  }
+}
+
+.tch-topic-body {
+  position: relative;
+  padding: 1rem 1.15rem 1.1rem;
+}
+
+.tch-topic-no {
+  position: absolute;
+  top: 1rem;
+  right: 1.15rem;
+  color: var(--tch-muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  opacity: 0.65;
+  font-variant-numeric: tabular-nums;
+}
+
+.tch-note {
+  display: flex;
+  gap: 0.45rem;
+  margin-top: 0.9rem;
+  color: var(--tch-muted);
+  font-size: 0.7rem;
+  line-height: 1.6;
+
+  i {
+    flex: none;
+    margin-top: 0.22rem;
+    opacity: 0.75;
+  }
+}
+
+/* ---------- supervision path ---------- */
+
+.tch-path {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    position: relative;
+    padding: 1.2rem 1.1rem 1.15rem;
+    border: 1px solid var(--tch-line);
+    border-radius: 12px;
+    background: var(--global-card-bg-color);
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 1.1rem;
+      width: 2.2rem;
+      height: 2px;
+      background: var(--tch-accent);
+      opacity: 0.8;
+    }
+  }
+
+  h3 {
+    margin: 0 0 0.55rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  ul li {
+    position: relative;
+    margin-bottom: 0.38rem;
+    padding-left: 0.85rem;
+    color: var(--tch-muted);
+    font-size: 0.78rem;
+    line-height: 1.6;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0.62rem;
+      left: 0.15rem;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: var(--tch-accent);
+      opacity: 0.7;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.tch-path-when {
+  color: var(--tch-accent);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.tch-path-icon {
+  display: block;
+  margin: 0.6rem 0 0.35rem;
+  color: var(--tch-accent);
+  font-size: 1rem;
+}
+
+/* ---------- service ---------- */
+
+.tch-service {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    display: grid;
+    grid-template-columns: 2.2rem 1fr;
+    gap: 0.95rem;
+    align-items: start;
+    padding: 0.95rem 1.05rem;
+    border: 1px solid var(--tch-line);
+    border-radius: 10px;
+  }
+
+  h3 {
+    margin: 0 0 0.2rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0;
+    color: var(--tch-muted);
+    font-size: 0.77rem;
+    line-height: 1.6;
+  }
+}
+
+.tch-service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 8px;
+  background: var(--tch-icon-bg);
+  color: var(--tch-accent);
+  font-size: 0.85rem;
+}
+
+/* ---------- contact ---------- */
+
+.tch-contact {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.2rem;
+  padding: 1.5rem 1.5rem 1.4rem;
+  border: 1px solid var(--tch-line);
+  border-radius: 14px;
+  background: var(--tch-panel);
+
+  h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.12rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  p {
+    margin-bottom: 1rem;
+    color: var(--tch-muted);
+    font-size: 0.83rem;
+    line-height: 1.72;
+  }
+}
+
+.tch-contact-mark {
+  color: var(--tch-accent);
+  font-size: 1.5rem;
+}
+
+.tch-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 !important;
+}
+
+a.tch-mail,
+a.tch-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  text-decoration: none !important;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+a.tch-mail {
+  border: 1px solid var(--tch-accent);
+  background: var(--tch-accent);
+  color: #fff !important;
+
+  &:hover {
+    filter: brightness(1.1);
+    color: #fff !important;
+  }
+}
+
+a.tch-secondary {
+  border: 1px solid var(--tch-line);
+  color: var(--tch-muted) !important;
+
+  &:hover {
+    border-color: var(--tch-accent);
+    color: var(--tch-accent) !important;
+  }
+}
+
+/* ---------- credits ---------- */
+
+.tch-credits {
+  margin-top: 2.8rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--tch-line);
+  color: var(--tch-muted);
+  font-size: 0.68rem;
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.85;
+  }
+
+  a {
+    color: var(--tch-muted);
+
+    &:hover {
+      color: var(--tch-accent);
+    }
+  }
+}
+
+.tch-credits-title {
+  margin-bottom: 0.3rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 860px) {
+  .tch-hero {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .tch-hero-figure img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .tch-cards,
+  .tch-flow {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 1.2rem;
+  }
+
+  .tch-flow::before {
+    display: none;
+  }
+
+  .tch-courses,
+  .tch-topics,
+  .tch-path {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .tch-cards,
+  .tch-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .tch-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem 1rem;
+  }
+
+  .tch-contact {
+    grid-template-columns: 1fr;
+
+    .tch-contact-mark {
+      font-size: 1.2rem;
+    }
+  }
+}

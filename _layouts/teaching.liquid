@@ -1,0 +1,226 @@
+---
+layout: default
+---
+{% assign t = site.data.teaching[page.lang] | default: site.data.teaching.en %}
+<div class="tch">
+  <header class="tch-hero">
+    <div class="tch-hero-text">
+      <p class="tch-eyebrow">{{ t.hero.eyebrow }}</p>
+      <h1 class="tch-title">{{ t.hero.title }}</h1>
+      <p class="tch-lead">{{ t.hero.lead }}</p>
+      <ul class="tch-stats">
+        {% for stat in t.hero.stats %}
+          <li>
+            <span class="tch-stat-value">{{ stat.value }}</span>
+            <span class="tch-stat-label">{{ stat.label }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+    <figure class="tch-hero-figure">
+      <img
+        src="{{ '/assets/img/' | append: t.hero.image | relative_url }}"
+        alt="{{ t.hero.image_alt | escape }}"
+        loading="eager"
+      >
+      <figcaption>{{ t.hero.image_caption }}</figcaption>
+    </figure>
+  </header>
+
+  {% for section in t.sections %}
+    {% assign num = forloop.index | prepend: '0' | slice: -2, 2 %}
+    <section class="tch-section tch-section-{{ section.kind }}" id="{{ section.id }}">
+      <div class="tch-section-head">
+        {% if section.label %}
+          <p class="tch-kicker">{{ num }} · {{ section.label }}</p>
+        {% endif %}
+        <h2>{{ section.title }}</h2>
+        {% if section.intro %}
+          <p class="tch-section-intro">{{ section.intro }}</p>
+        {% endif %}
+      </div>
+
+      {% case section.kind %}
+
+        {% when 'principles' %}
+          <div class="tch-cards">
+            {% for card in section.cards %}
+              <article class="tch-card">
+                <span class="tch-icon"><i class="{{ card.icon }}"></i></span>
+                <h3>{{ card.title }}</h3>
+                <p>{{ card.text }}</p>
+              </article>
+            {% endfor %}
+          </div>
+          {% if section.flow %}
+            <ol class="tch-flow">
+              {% for step in section.flow %}
+                <li>
+                  <span class="tch-flow-icon"><i class="{{ step.icon }}"></i></span>
+                  <span class="tch-flow-title">{{ step.title }}</span>
+                  <span class="tch-flow-text">{{ step.text }}</span>
+                </li>
+              {% endfor %}
+            </ol>
+          {% endif %}
+
+        {% when 'courses' %}
+          {% if section.banner %}
+            <figure class="tch-banner">
+              <img
+                src="{{ '/assets/img/' | append: section.banner.image | relative_url }}"
+                alt="{{ section.banner.caption | escape }}"
+                loading="lazy"
+              >
+              <figcaption>{{ section.banner.caption }}</figcaption>
+            </figure>
+          {% endif %}
+          <div class="tch-courses">
+            {% for course in section.items %}
+              <article class="tch-course">
+                <div class="tch-course-meta">
+                  <span class="tch-badge">{{ course.period }}</span>
+                  {% if course.logo %}
+                    <span class="tch-logo">
+                      <img
+                        class="tch-logo-light"
+                        src="{{ '/assets/img/logos/' | append: course.logo | append: '-blue.svg' | relative_url }}"
+                        alt="{{ course.org | escape }}"
+                      >
+                      <img
+                        class="tch-logo-dark"
+                        src="{{ '/assets/img/logos/' | append: course.logo | append: '-white.svg' | relative_url }}"
+                        alt="{{ course.org | escape }}"
+                      >
+                    </span>
+                  {% endif %}
+                </div>
+                <h3>{{ course.title }}</h3>
+                <p class="tch-course-role">{{ course.role }} · {{ course.org }}</p>
+                <ul class="tch-course-points">
+                  {% for point in course.bullets %}
+                    <li>{{ point }}</li>
+                  {% endfor %}
+                </ul>
+                {% if course.tags %}
+                  <ul class="tch-tags">
+                    {% for tag in course.tags %}<li>{{ tag }}</li>{% endfor %}
+                  </ul>
+                {% endif %}
+              </article>
+            {% endfor %}
+          </div>
+          {% if section.highlight %}
+            <div class="tch-callout">
+              <span class="tch-callout-icon"><i class="{{ section.highlight.icon }}"></i></span>
+              <div>
+                <strong>{{ section.highlight.title }}</strong>
+                <p>{{ section.highlight.text }}</p>
+              </div>
+            </div>
+          {% endif %}
+
+        {% when 'topics' %}
+          <div class="tch-topics">
+            {% for topic in section.items %}
+              <article class="tch-topic">
+                <div class="tch-fig">
+                  <img
+                    class="tch-fig-light"
+                    src="{{ '/assets/img/teaching/' | append: topic.fig | append: '-light.svg' | relative_url }}"
+                    alt="{{ topic.title | escape }} — schematic"
+                    loading="lazy"
+                  >
+                  <img
+                    class="tch-fig-dark"
+                    src="{{ '/assets/img/teaching/' | append: topic.fig | append: '-dark.svg' | relative_url }}"
+                    alt="{{ topic.title | escape }} — schematic"
+                    loading="lazy"
+                  >
+                </div>
+                <div class="tch-topic-body">
+                  <span class="tch-topic-no">{{ topic.no }}</span>
+                  <h3>{{ topic.title }}</h3>
+                  <p>{{ topic.text }}</p>
+                  {% if topic.tags %}
+                    <ul class="tch-tags">
+                      {% for tag in topic.tags %}<li>{{ tag }}</li>{% endfor %}
+                    </ul>
+                  {% endif %}
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+          {% if section.note %}
+            <p class="tch-note"><i class="fa-solid fa-circle-info"></i>{{ section.note }}</p>
+          {% endif %}
+
+        {% when 'path' %}
+          <ol class="tch-path">
+            {% for stage in section.stages %}
+              <li>
+                <span class="tch-path-when">{{ stage.when }}</span>
+                <span class="tch-path-icon"><i class="{{ stage.icon }}"></i></span>
+                <h3>{{ stage.level }}</h3>
+                <ul>
+                  {% for point in stage.points %}<li>{{ point }}</li>{% endfor %}
+                </ul>
+              </li>
+            {% endfor %}
+          </ol>
+          {% if section.note %}
+            <p class="tch-note"><i class="fa-solid fa-circle-info"></i>{{ section.note }}</p>
+          {% endif %}
+
+        {% when 'service' %}
+          <ul class="tch-service">
+            {% for item in section.items %}
+              <li>
+                <span class="tch-service-icon"><i class="{{ item.icon }}"></i></span>
+                <div>
+                  <h3>{{ item.title }}</h3>
+                  <p>{{ item.text }}</p>
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+
+        {% when 'contact' %}
+          <div class="tch-contact">
+            <i class="tch-contact-mark fa-solid fa-comments"></i>
+            <div>
+              <h3>{{ section.cta_title | default: section.title }}</h3>
+              <p>{{ section.text }}</p>
+              <p class="tch-contact-actions">
+                <a class="tch-mail" href="mailto:{{ section.email }}">
+                  <i class="fa-solid fa-paper-plane"></i>{{ section.email }}
+                </a>
+                {% for link in section.links %}
+                  <a class="tch-secondary" href="{{ link.url | relative_url }}">
+                    <i class="fa-solid fa-file-pdf"></i>{{ link.label }}
+                  </a>
+                {% endfor %}
+              </p>
+            </div>
+          </div>
+      {% endcase %}
+    </section>
+  {% endfor %}
+
+  {% if t.credits %}
+    <footer class="tch-credits">
+      <p class="tch-credits-title">{{ t.credits.title }}</p>
+      <ul>
+        {% for credit in t.credits.items %}
+          <li>
+            {% if credit.url %}
+              <a href="{{ credit.url }}" target="_blank" rel="noopener">{{ credit.text }}</a>
+            {% else %}
+              {{ credit.text }}
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </footer>
+  {% endif %}
+</div>
