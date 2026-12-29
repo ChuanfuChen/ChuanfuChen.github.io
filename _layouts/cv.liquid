@@ -1,127 +1,141 @@
 ---
 layout: default
 ---
-{% unless site.data.resume %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-          >
-            <i class="fa-solid fa-file-pdf"></i>
-          </a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
-
-    <article>
-      <div class="cv">
-        {% for entry in site.data.cv %}
-          <a class="anchor" id="{{ entry.title }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
-            <div>
-              {% if entry.type == 'list' %}
-                {% include cv/list.liquid %}
-              {% elsif entry.type == 'map' %}
-                {% include cv/map.liquid %}
-              {% elsif entry.type == 'nested_list' %}
-                {% include cv/nested_list.liquid %}
-              {% elsif entry.type == 'time_table' %}
-                {% include cv/time_table.liquid %}
-              {% elsif entry.type == 'list_groups' %}
-                {% include cv/list_groups.liquid %}
-              {% else %}
-                {{ entry.contents }}
-              {% endif %}
-            </div>
-          </div>
-        {% endfor %}
-      </div>
-    </article>
-  </div>
-{% else %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-          >
-            <i class="fa-solid fa-file-pdf"></i>
-          </a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
-
-    <article>
-      <div class="cv">
-        {% for data in site.data.resume %}
-          {% if site.jsonresume and site.jsonresume.size > 0 %}
-            {% unless site.jsonresume contains data[0] %}
-              {% continue %}
-            {% endunless %}
+{% assign cv = site.data.cv[page.lang] | default: site.data.cv.en %}
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">
+      {{ page.title }}
+      {% if page.cv_pdf %}
+        <a
+          {% if page.cv_pdf contains '://' %}
+            href="{{ page.cv_pdf }}"
+          {% else %}
+            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
           {% endif %}
-          {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
-          <a class="anchor" id="{{ data[0] }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>
-            <div>
-              {% case data[0] %}
-                {% when 'basics' %}
-                  {% include resume/basics.liquid %}
-                {% when 'education' %}
-                  {% include resume/education.liquid %}
-                {% when 'work' %}
-                  {% include resume/work.liquid %}
-                {% when 'volunteer' %}
-                  {% include resume/volunteer.liquid %}
-                {% when 'projects' %}
-                  {% include resume/projects.liquid %}
-                {% when 'awards' %}
-                  {% include resume/awards.liquid %}
-                {% when 'skills' %}
-                  {% include resume/skills.liquid %}
-                {% when 'publications' %}
-                  {% include resume/publications.liquid %}
-                {% when 'languages' %}
-                  {% include resume/languages.liquid %}
-                {% when 'interests' %}
-                  {% include resume/interests.liquid %}
-                {% when 'certificates' %}
-                  {% include resume/certificates.liquid %}
-                {% when 'references' %}
-                  {% include resume/references.liquid %}
-                {% else %}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="float-right"
+          aria-label="PDF"
+        >
+          <i class="fa-solid fa-file-pdf"></i>
+        </a>
+      {% endif %}
+    </h1>
+    {% if page.description %}
+      <p class="post-description">{{ page.description }}</p>
+    {% endif %}
+  </header>
 
-              {% endcase %}
-            </div>
+  <article>
+    <div class="cv">
+      {% if cv.identity %}
+        <div class="cv-identity">
+          <div class="cv-identity-person">
+            <div class="cv-name">{{ cv.identity.name }}</div>
+            {% for role in cv.identity.roles %}
+              <div class="cv-role">{{ role }}</div>
+            {% endfor %}
+            {% if cv.identity.note %}
+              <div class="cv-meta-note">{{ cv.identity.note }}</div>
+            {% endif %}
           </div>
-        {% endfor %}
-      </div>
-    </article>
-  </div>
-{% endunless %}
+          <ul class="cv-contacts">
+            {% for contact in cv.identity.contacts %}
+              <li>
+                {% if contact.icon %}<i class="{{ contact.icon }} cv-contact-icon"></i>{% endif %}
+                <span class="cv-contact-label">{{ contact.label }}</span>
+                {% if contact.url %}
+                  <a href="{{ contact.url }}">{{ contact.value }}</a>
+                {% else %}
+                  <span>{{ contact.value }}</span>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      {% for section in cv.sections %}
+        <a class="anchor" id="{{ section.id }}"></a>
+        <div class="card mt-3 p-3">
+          <h3 class="card-title font-weight-medium">
+            {% if section.icon %}<i class="{{ section.icon }} cv-section-icon"></i>{% endif %}{{ section.title }}
+          </h3>
+          {% if section.note %}
+            <p class="cv-note">{{ section.note }}</p>
+          {% endif %}
+          {% if section.type == 'entries' %}
+            <ul class="cv-timeline">
+              {% for item in section.items %}
+                {% if item.period and item.period != '' %}
+                  <li class="cv-item">
+                    <div class="cv-item-date">
+                      <span class="badge cv-badge">{{ item.period }}</span>
+                      {% if item.location %}
+                        <div class="cv-location"><i class="fa-solid fa-location-dot"></i> {{ item.location }}</div>
+                      {% endif %}
+                    </div>
+                    <div class="cv-item-body">
+                      {% if item.role %}
+                        <div class="cv-item-role">{{ item.role }}</div>
+                      {% endif %}
+                      {% if item.org %}
+                        <div class="cv-item-org">
+                          {% if item.logo %}
+                            <img
+                              src="{{ '/assets/img/logos/' | append: item.logo | append: '-blue.svg' | relative_url }}"
+                              alt="{{ item.org }} logo"
+                              class="cv-logo cv-logo-light"
+                              loading="lazy"
+                            >
+                            <img
+                              src="{{ '/assets/img/logos/' | append: item.logo | append: '-white.svg' | relative_url }}"
+                              alt="{{ item.org }} logo"
+                              class="cv-logo cv-logo-dark"
+                              loading="lazy"
+                            >
+                          {% endif %}
+                          {{ item.org }}
+                        </div>
+                      {% endif %}
+                      {% if item.note %}
+                        <div class="cv-item-note">{{ item.note }}</div>
+                      {% endif %}
+                      {% if item.highlights %}
+                        <ul class="cv-item-list">
+                          {% for highlight in item.highlights %}
+                            <li>{{ highlight }}</li>
+                          {% endfor %}
+                        </ul>
+                      {% endif %}
+                      {% if item.text %}
+                        <div class="cv-item-text">{{ item.text }}</div>
+                      {% endif %}
+                    </div>
+                  </li>
+                {% else %}
+                  <li class="cv-item cv-item-plain">
+                    <div class="cv-item-body">{{ item.text }}</div>
+                  </li>
+                {% endif %}
+              {% endfor %}
+            </ul>
+          {% elsif section.type == 'numbered' %}
+            <ol class="cv-numbered">
+              {% for item in section.items %}
+                <li>{{ item }}</li>
+              {% endfor %}
+            </ol>
+          {% else %}
+            <ul class="cv-bullets">
+              {% for item in section.items %}
+                <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </article>
+</div>

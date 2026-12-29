@@ -1,0 +1,413 @@
+# -----------------------------------------------------------------------------
+# CV — 中文
+# 内容来源：2027 CCF CV CN - 完整版（深蓝图标）.pages（2026-12-29）
+# 章节 id 与 en.yml / ru.yml 保持一致，便于跨语言锚点跳转。
+# -----------------------------------------------------------------------------
+
+identity:
+  name: 陈川福
+  roles:
+    - 物理数学博士
+    - 副教授
+    - 大连海事大学
+  note: 莫斯科国立大学 · 俄罗斯第一 · QS 94 · 诺贝尔奖得主 13 位
+  contacts:
+    - label: 手机
+      icon: fa-solid fa-phone
+      value: "176 0211 4985"
+    - label: 邮箱
+      icon: fa-solid fa-envelope
+      value: chuanfu.chen@dlmu.edu.cn
+      url: mailto:chuanfu.chen@dlmu.edu.cn
+    - label: 邮箱
+      icon: fa-solid fa-envelope
+      value: chuanfu.chen@physics.msu.ru
+      url: mailto:chuanfu.chen@physics.msu.ru
+    - label: 微信
+      icon: fa-brands fa-weixin
+      value: OnePhysicist
+    - label: 网站
+      icon: fa-solid fa-globe
+      value: ChuanfuChen.GitHub.io
+      url: https://chuanfuchen.github.io/
+    - label: ORCID
+      icon: fa-brands fa-orcid
+      value: 0000-0002-9896-5841
+      url: https://orcid.org/0000-0002-9896-5841
+    - label: Scopus ID
+      icon: fa-solid fa-database
+      value: "58292258000"
+      url: https://www.scopus.com/authid/detail.uri?authorId=58292258000
+    - label: ResearcherID
+      icon: fa-solid fa-flask
+      value: GPX-1661-2022
+      url: https://www.webofscience.com/wos/author/record/GPX-1661-2022
+
+sections:
+  - id: profile
+    title: 个人简介
+    icon: fa-solid fa-id-card
+    type: bullets
+    items:
+      - >-
+        陈川福，男，1992-12-13，物理数学博士，大连海事大学兴海副教授，交通运输北斗卫星导航系统应用专
+        家组专家。国家留学基金委（CSC）公派赴俄，在罗蒙诺索夫莫斯科国立大学物理系硕博连读，为所在研
+        究方向近十年来首位获博士学位的毕业生，现兼任该系初级研究员。
+      - >-
+        围绕北斗与伽利略卫星导航信号开展电离层物理研究。以第一作者发表的研究表明，采用单频宽带信号测
+        量电离层总电子含量，噪声水平与传统双频组合相近。研究成果发表于 <em>Journal of Geophysical
+        Research: Space Physics</em>、<em>The Astrophysical Journal</em> 和
+        <em>Sensors</em> 等期刊。曾参与华为俄罗斯研究院光刻机项目研发，获“极限洞察奖”。
+
+  - id: education
+    title: 教育背景
+    icon: fa-solid fa-graduation-cap
+    type: entries
+    items:
+      - period: "2021.10 — 2024.09"
+        role: 物理数学博士
+        org: 罗蒙诺索夫莫斯科国立大学，物理系
+        note: 大气与气候科学
+        logo: msu
+      - period: "2019.09 — 2021.06"
+        role: 物理学硕士
+        org: 罗蒙诺索夫莫斯科国立大学，物理系
+        note: 大气与气候科学
+        logo: msu
+      - period: "2018.03 — 2019.06"
+        role: 俄语
+        org: 罗蒙诺索夫莫斯科国立大学，俄罗斯语言与文化研究所
+        logo: msu-irlc
+      - period: "2013.09 — 2017.06"
+        role: 工学学士
+        org: 上海海事大学，商船学院
+        note: 轮机工程
+        logo: shmtu
+  - id: interests
+    title: 研究领域
+    icon: fa-solid fa-atom
+    type: bullets
+    items:
+      - >-
+        <strong>卫星导航信号处理</strong>　北斗 B2 与伽利略 E5 超宽带 AltBOC 信号的单频电离层探测
+      - >-
+        <strong>数学物理与电磁理论</strong>　基于麦克斯韦方程组分析电磁波传播，运用傅里叶变换、时频分析与
+        小波分析研究电离层扰动及 GNSS 信号反演。
+      - >-
+        <strong>电离层物理与建模</strong>　电离层总电子含量（TEC）和全球电子总量（GEC）的时空变化
+      - >-
+        <strong>导航误差修正</strong>　北斗 BDGIM、伽利略 NeQuickG 和 GPS Klobuchar 广播模型的性能评估
+      - >-
+        <strong>空间天气与导航可靠性</strong>　太阳射电暴及电离层扰动对 GNSS 信号和定位的影响
+      - >-
+        <strong>早期研究：船舶自动控制</strong>　基于 ARM7 的船舶风帆控制系统设计与研究。
+
+  - id: experience
+    title: 工作经历
+    icon: fa-solid fa-briefcase
+    type: entries
+    items:
+      - period: "2026.09 — 至今"
+        role: 兴海副教授
+        org: 大连海事大学，信息科学技术学院
+        logo: dlmu
+      - period: "2026.09 — 至今"
+        role: 初级研究员（兼职）
+        org: 莫斯科国立大学，物理系
+        logo: msu
+      - period: "2025.09 — 2026.08"
+        role: 初级研究员
+        org: 莫斯科国立大学物理系
+        note: >-
+          与 Victor I. Zakharov 教授合作研究电离层物理与卫星导航应用。
+        logo: msu
+      - period: "2024.09 — 2025.06"
+        role: 科研助理（兼职）
+        org: 莫斯科国立大学物理系
+        note: >-
+          在 Artem M. Padokhin 教授指导下研究大气与电离层物理。
+        logo: msu
+      - period: "2023.05 — 2024.10"
+        role: 专家顾问
+        org: 华为俄罗斯研究院
+        note: >-
+          参与光刻机项目研发，负责复杂工程问题的数学与物理分析，获研究院“极限洞察奖”。
+        logo: huawei
+      - period: "2022.09 — 2023.06"
+        role: 讲师
+        org: 莫斯科国立大学物理系
+        note: 讲授《力学实验》。
+        logo: msu
+      - period: "2021.09 — 2022.06"
+        role: 助理教授
+        org: 莫斯科国立大学物理系
+        note: >-
+          讲授《环境遥感物理基础》。参与课程教学体系建设与教学材料编写，课程材料获俄罗斯
+          科学院专家“优秀”评价。
+        logo: msu
+  - id: appointments
+    title: 专业任职
+    icon: fa-solid fa-user-tie
+    type: entries
+    items:
+      - period: "2026.12 — 至今"
+        role: 专家（兼职）
+        org: 交通运输北斗卫星导航系统应用专家组
+        note: >-
+          专家组日常工作由中国交通通信信息中心承担。
+  - id: funding
+    title: 科研项目与经费
+    icon: fa-solid fa-coins
+    type: bullets
+    items:
+      - >-
+        <strong>主持</strong>　大连海事大学“兴海副教授”科研启动项目，2026 — 2029 年
+      - >-
+        <strong>参与</strong>　俄罗斯科学基金项目 4 项、莫斯科国立大学科研项目 2 项
+      - >-
+        <strong>参与</strong>　华为俄罗斯研究院 S&amp;S 项目 1 项
+
+  - id: teaching
+    title: 教学与人才培养
+    icon: fa-solid fa-chalkboard-user
+    type: entries
+    items:
+      - period: "2026.11 — 至今"
+        role: 本科生导师
+        org: 大连海事大学
+        note: >-
+          指导 6 名本科生；为 2027 届设计 6 项毕业设计课题，并逐项完成实验验证。
+        logo: dlmu
+      - text: >-
+          <strong>本科毕业设计实验：</strong>GPS 单频伪距定位、中国近海电离层格网插值、
+          北斗 B1I 伪距多路径、GPS 载波相位周跳检测、北斗三号广播轨道评估、GPS L1 C/A
+          信号捕获仿真。
+  - id: outreach
+    title: 学术影响
+    icon: fa-solid fa-bullhorn
+    type: bullets
+    items:
+      - >-
+        <strong>媒体报道。</strong>第一作者论文关于北斗与伽利略 AltBOC 信号的研究获俄罗斯科学媒体
+        <em>Scientific Russia</em> 和 <em>Naked Science</em> 报道。
+      - >-
+        <strong>传播关注度。</strong>该论文的 Altmetric 关注度得分为 19，在同期同刊成果中位列第 96
+        百分位。
+
+  - id: contributions
+    title: 代表性研究成果
+    icon: fa-solid fa-lightbulb
+    type: bullets
+    items:
+      - >-
+        <strong>单频宽带信号探测电离层。</strong>对比北斗 B2 与伽利略 E5 的观测数据，发现单频 AltBOC
+        码相组合估计 TEC 的噪声水平与传统双频载波相位组合接近。ACRG 测站为期两周的高采样率观测表明，
+        在卫星高度角 60°–90° 时，北斗 B2(a+b) 单频组合与 B1/B3 双频组合的 100 秒 TEC 均方根平均值均
+        为 0.09 TECU（<em>Sensors</em>，2024，第一作者）。
+      - >-
+        <strong>广播模型与全球电子总量。</strong>对比 Klobuchar、BDGIM 和 NeQuickG 三种广播模型对全球
+        电子总量变化的表征，分析不同模型描述电离层长期变化的适用性（<em>Журнал
+        радиоэлектроники</em>，2025，第一作者）。
+      - >-
+        <strong>电离层模型与定位性能。</strong>参与九种电离层模型的国际联合评估，分别从总电子含量和
+        定位误差两个方面比较模型性能（<em>Sensors</em>，2023）。
+      - >-
+        <strong>卫星观测与电离层波动。</strong>与 Victor I. Zakharov 教授合作，利用 Swarm 和 CSES 卫星
+        数据研究电离层中尺度波动。摘要收入第六届“湍流、大气动力学与气候”国际会议摘要集（莫斯科，
+        2026，第 236 页，第二作者）。
+
+  - id: honors
+    title: 荣誉与奖励（共 32 项，择列）
+    icon: fa-solid fa-trophy
+    type: entries
+    items:
+      - period: "2026.08"
+        text: 大连海事大学“兴海副教授”
+      - period: "2024.02"
+        text: 华为俄罗斯研究院“极限洞察奖”
+      - period: "2022.11"
+        text: “科学无国界”国际青年科学家论坛报告奖
+      - period: "2021 — 2024"
+        text: 国家留学基金委“赴俄乌白专业人才培养计划”博士奖学金
+      - period: "2020.11"
+        text: 莫斯科国立大学罗蒙诺索夫国际青年学者学术会议物理类优秀报告奖
+      - period: "2017.06"
+        text: 上海市优秀毕业生
+      - period: "2016"
+        text: 第 37 届世界头脑奥林匹克中国区决赛一等奖（承压两次的结构）
+      - period: "2015 — 2016"
+        text: 国家励志奖学金
+      - period: "2014 — 2015"
+        text: 中国远洋集团金锚奖学金、韩国船级社奖学金
+
+  - id: service
+    title: 学术服务 · 国际期刊审稿
+    icon: fa-solid fa-file-signature
+    type: bullets
+    items:
+      - <strong>Advances in Space Research</strong> — Elsevier
+      - <strong>Scientific Reports</strong> — Springer Nature
+      - <strong>Acta Geodaetica et Geophysica</strong> — Springer Nature
+
+  - id: memberships
+    title: 国际学术组织
+    icon: fa-solid fa-globe
+    type: bullets
+    items:
+      - 美国地球物理学会（AGU），会员
+      - 国际地磁与高空大气物理协会（IAGA），会员
+      - 空间研究委员会（COSPAR），Associate
+
+  - id: talks
+    title: 学术报告与会议交流
+    icon: fa-solid fa-microphone-lines
+    type: entries
+    note: >-
+      累计参加学术会议与研讨会 50 余场。在俄罗斯科学院空间研究所、日地物理研究所、地磁学、电离层与
+      电波传播研究所分别作报告 6 次、6 次和 2 次，在罗蒙诺索夫国际青年学者学术会议作报告 4 次。以下
+      按年月列出代表性活动。
+    items:
+      - period: "2026.11"
+        text: >-
+          哈尔滨工业大学（深圳）第十五届卓越青年学者神舟论坛，报告《电离层环境感知与可靠瞬时导航定位
+          研究》
+      - period: "2026.11"
+        text: >-
+          第六届“湍流、大气动力学与气候”国际会议，莫斯科，线上参会并合著 Swarm 与 CSES 电离层研究
+          摘要
+      - period: "2026.11"
+        text: 中国航海学会第五届船舶机电学术会议，参会
+      - period: "2026.10"
+        text: 俄罗斯科学院空间研究所“地球空间遥感问题”全俄研讨会，线上参会
+      - period: "2026.10"
+        text: 中国航海学会通信导航专业委员会年度学术研讨会，深圳，参会
+      - period: "2026.10"
+        text: >-
+          哈尔滨工程大学第十一届兴海论坛，报告《面向高精度定位导航的 GNSS 信号处理与电离层建模》
+      - period: "2025.03"
+        text: 第 48 届极光现象物理研讨会，阿帕季特，合著 GNSS AltBOC 信号与 TEC 探测论文
+      - period: "2024.06"
+        text: 华为终端算法峰会，莫斯科，合著 GNSS 电离层层析成像与遥感报告
+      - period: "2024.05"
+        text: >-
+          俄罗斯科学院地磁学、电离层与电波传播研究所，ПРОГНОЗ-2024，第一作者，BDGIM 与 NeQuickG
+          模型中的全球电子总量
+      - period: "2024.03"
+        text: >-
+          俄罗斯科学院西伯利亚分院日地物理研究所“电离层无线电探测”研讨会，合著全球电子总量研究报告
+      - period: "2022.11"
+        text: 俄罗斯科学院空间研究所第 20 届地球空间遥感会议，第一作者，中国区域 BDGIM 模型检验
+      - period: "2022.11"
+        text: 受邀参加洛巴切夫斯基大学“科学无国界”独联体青年科学家国际论坛
+      - period: "2020.11"
+        text: >-
+          莫斯科国立大学罗蒙诺索夫国际青年学者学术会议，报告单站 GNSS 观测对 BDGIM 的检验，获物理类
+          优秀报告奖
+      - period: "2019.04"
+        text: 莫斯科国立大学第 26 届罗蒙诺索夫国际学术会议，俄语口头报告《我眼中的当代中国教育》
+
+  - id: webinars
+    title: 国际线上研讨会 · 参会
+    icon: fa-solid fa-video
+    type: entries
+    note: 受邀参加国际日地物理科学委员会（SCOSTEP）系列活动 20 余次。
+    items:
+      - period: "2024.04"
+        text: 国际空间天气倡议（ISWI），第 17 期网络研讨会
+      - period: "2024.01"
+        text: ISWI 第 15 期，极地电离层等离子体不规则体的原位与地基观测
+      - period: "2023.09"
+        text: SCOSTEP 第 19 期能力建设研讨会，太阳羽状结构的地基与空间观测
+      - period: "2023.08"
+        text: >-
+          SCOSTEP/PRESTO 第 17 期，近地空间环境预报中的数据同化，美国科罗拉多大学博尔德分校学者主讲
+      - period: "2023.03"
+        text: >-
+          瑞士伯尔尼国际空间科学研究所（ISSI），Game Changers 系列，NASA 戈达德航天飞行中心学者主讲
+      - period: "2023.02"
+        text: 极地电离层原位与遥感探测，挪威奥斯陆大学 Wojciech Miloch 主讲
+      - period: "2023.02"
+        text: 瑞士伯尔尼 ISSI，空间天气对无线电波传播的影响，德国航空航天中心 Norbert Jakowski 主讲
+      - period: "2022.11"
+        text: ISWI 第 7 期网络研讨会
+      - period: "2022.10"
+        text: SCOSTEP 第 16 期，地球中层大气对太阳粒子强迫的响应
+      - period: "2022.09"
+        text: SCOSTEP 第 15 期，太阳耀斑的整体特征与全日面观测
+      - period: "2022.07"
+        text: SCOSTEP 第 14 期，空间天气对高纬电离层的影响
+      - period: "2022.04"
+        text: SCOSTEP 第 13 期，利用 SuperDARN 雷达网监测空间天气
+      - period: "2022.03"
+        text: SCOSTEP 第 12 期，空间天气的地球电磁效应，加拿大阿萨巴斯卡大学 Martin Connors 主讲
+
+  - id: publications
+    title: 论文与会议成果（13 篇）
+    icon: fa-solid fa-book-open
+    type: numbered
+    note: 期刊论文 5 篇，会议论文与摘要 8 篇，第一作者 6 篇。以下按年份倒序合列。
+    items:
+      - >-
+        Zakharov, V. I., &amp; Chen, Chuanfu (2026). Исследования мезомасштабных волн в ионосфере по
+        данным миссий Swarm и CSES. Turbulence, Atmospheric Dynamics and Climate, 6th International
+        Conference, Moscow, 17–19 November, p. 236. ISBN 978-5-89155-486-3.
+      - >-
+        Zhang, J., Xu, Z., Shen, C., Zhou, Y., Bogdanova, Y. V., E, P., Ren, N., Ma, L., Cheng, K.,
+        Chen, Chuanfu, et al. (2026). Resolving fine-scale undulations on the low-to-midlatitude
+        magnetopause. <em>Journal of Geophysical Research: Space Physics</em>, 131, e2026JA035211.
+        DOI: <a href="https://doi.org/10.1029/2026JA035211">10.1029/2026JA035211</a>.
+      - >-
+        Cheng, K., Shen, C., Liu, K., Mousavi, A., Ma, L., Zhou, Y., &amp; Chen, Chuanfu (2026).
+        Influence of Solar Wind Parameters on Pickup Ion Beam Instabilities Upstream of Mars: Linear
+        Analysis. <em>The Astrophysical Journal</em>, 1004(2), 170. DOI:
+        <a href="https://doi.org/10.3847/1538-4357/ae6a88">10.3847/1538-4357/ae6a88</a>.
+      - >-
+        Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Chen, Chuanfu, Pavlov, I., Vesnin, A.,
+        &amp; Danilchuk, E. (2025). GNSS AltBOC Signals and Their Perspectives for Ionospheric TEC
+        Studies. <em>Physics of Auroral Phenomena</em>, Apatity.
+      - >-
+        Chen, Chuanfu, Padokhin, A. M., Ivanov, A. I., &amp; Pavlov, I. A. (2025). Особенности
+        представления глобального электронного содержания в операционных ионосферных моделях
+        Клобучара, BDGIM и NeQuickG. <em>Журнал радиоэлектроники</em>, 1. DOI:
+        <a href="https://doi.org/10.30898/1684-1719.2025.1.4">10.30898/1684-1719.2025.1.4</a>.
+      - >-
+        Chen, Chuanfu, Pavlov, I., Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Danilchuk, E.,
+        &amp; Vesnin, A. (2024). Galileo and BeiDou AltBOC Signals and Their Perspectives for
+        Ionospheric TEC Studies. <em>Sensors</em>, 24(19), 6472. DOI:
+        <a href="https://doi.org/10.3390/s24196472">10.3390/s24196472</a>.
+      - >-
+        Padokhin, A. M., &amp; Chen, Chuanfu (2024). GNSS, ionospheric tomography and remote sensing,
+        natural and artificial ionospheric disturbances and their influence on GNSS and positioning.
+        <em>Huawei Device Algorithm Summit</em>, Moscow.
+      - >-
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2024). Особенности представления GEC в операционных
+        моделях BDGIM и NeQuickG. <em>ПРОГНОЗ-2024</em>, Moscow.
+      - >-
+        Padokhin, A. M., Chen, Chuanfu, Ivanov, A. I., Yasyukevich, Y. V., &amp; Vesnin, A. (2024).
+        Особенности представления GEC в моделях NeQuickG, BDGIM и глобальных ионосферных моделях.
+        <em>Ionospheric Radio Sounding</em>, Institute of Solar-Terrestrial Physics.
+      - >-
+        Yasyukevich, Y. V., Zatolokin, D., Padokhin, A. M., Yuan, Y., Yasyukevich, A., Chen, Chuanfu,
+        Wang, N., Nava, B., Li, Z., &amp; Vesnin, A. (2023). Klobuchar, NeQuickG, BDGIM, GLONASS,
+        IRI-2016, IRI-2012, IRI-Plas, NeQuick2, and GEMTEC Ionospheric Models: A Comparison in Total
+        Electron Content and Positioning Domains. <em>Sensors</em>, 23(10), 4773. DOI:
+        <a href="https://doi.org/10.3390/s23104773">10.3390/s23104773</a>.
+      - >-
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2022). Тестирование модели ионосферной задержки BDGIM в
+        регионе Китая. <em>Modern Problems of Remote Sensing of the Earth from Space</em>, Moscow.
+        DOI: <a href="https://doi.org/10.21046/20DZZconf-2022a">10.21046/20DZZconf-2022a</a>.
+      - >-
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2020). Тестирование ионосферной модели BDGIM в средних
+        широтах на основе данных одиночного GNSS-приемника. <em>Lomonosov 2020</em>, Moscow.
+      - >-
+        Chen, Chuanfu (2019). Мое видение современного китайского образования. <em>XXVI Международная
+        конференция студентов, аспирантов и молодых учёных «Ломоносов-2019»</em>, Москва, 8–12 апреля.
+
+  - id: dissertation
+    title: 博士学位论文
+    icon: fa-solid fa-book
+    type: bullets
+    items:
+      - >-
+        <strong>北斗 BDGIM 模型、伽利略 NeQuickG 模型及超宽带全球卫星导航系统信号在电离层参数估计
+        问题中的应用。</strong>罗蒙诺索夫莫斯科国立大学物理系。

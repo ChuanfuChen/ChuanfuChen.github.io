@@ -1,0 +1,494 @@
+# -----------------------------------------------------------------------------
+# CV — English
+# Source of truth: 2027 CCF CV EN - 完整版（深蓝图标）.pages (2026-12-29)
+# Rendered by _layouts/cv.liquid. Keep the section ids identical in every
+# language file so cross-language deep links keep working.
+# -----------------------------------------------------------------------------
+
+identity:
+  name: Chuanfu Chen
+  roles:
+    - PhD in Physics & Mathematics
+    - Associate Professor
+    - Dalian Maritime University
+  note: Lomonosov Moscow State University — No. 1 in Russia · QS 94 · 13 Nobel laureates
+  contacts:
+    - label: Phone
+      icon: fa-solid fa-phone
+      value: "(+86) 176 0211 4985"
+    - label: Email
+      icon: fa-solid fa-envelope
+      value: chuanfu.chen@dlmu.edu.cn
+      url: mailto:chuanfu.chen@dlmu.edu.cn
+    - label: Email
+      icon: fa-solid fa-envelope
+      value: chuanfu.chen@physics.msu.ru
+      url: mailto:chuanfu.chen@physics.msu.ru
+    - label: WeChat
+      icon: fa-brands fa-weixin
+      value: OnePhysicist
+    - label: Website
+      icon: fa-solid fa-globe
+      value: ChuanfuChen.GitHub.io
+      url: https://chuanfuchen.github.io/
+    - label: ORCID
+      icon: fa-brands fa-orcid
+      value: 0000-0002-9896-5841
+      url: https://orcid.org/0000-0002-9896-5841
+    - label: Scopus ID
+      icon: fa-solid fa-database
+      value: "58292258000"
+      url: https://www.scopus.com/authid/detail.uri?authorId=58292258000
+    - label: ResearcherID
+      icon: fa-solid fa-flask
+      value: GPX-1661-2022
+      url: https://www.webofscience.com/wos/author/record/GPX-1661-2022
+
+sections:
+  - id: profile
+    title: Profile
+    icon: fa-solid fa-id-card
+    type: bullets
+    items:
+      - >-
+        <strong>Chuanfu Chen</strong>, PhD, is an Associate Professor at Dalian
+        Maritime University, a part-time Junior Researcher at Lomonosov Moscow
+        State University and an expert on BeiDou applications in transportation.
+        A China Scholarship Council (CSC) scholar, he completed his master’s and
+        doctoral studies at Moscow State University and was the first doctoral
+        graduate in his research area there in a decade.
+      - >-
+        His first-author study showed that single-frequency BeiDou and Galileo
+        signals can yield ionospheric measurements with noise levels comparable
+        to conventional dual-frequency observations. His publications include
+        work in <em>JGR: Space Physics</em>, <em>The Astrophysical Journal</em>
+        and <em>Sensors</em>. He also received the Extreme Insight Award at
+        Huawei’s research institute in Russia.
+
+  - id: education
+    title: Education
+    icon: fa-solid fa-graduation-cap
+    type: entries
+    items:
+      - period: "2021.10 – 2024.09"
+        role: PhD in Physics and Mathematics
+        org: Lomonosov Moscow State University, Faculty of Physics
+        note: Atmospheric and Climate Sciences
+        logo: msu
+      - period: "2019.09 – 2021.06"
+        role: MSc in Physics
+        org: Lomonosov Moscow State University, Faculty of Physics
+        note: Atmospheric and Climate Sciences
+        logo: msu
+      - period: "2018.03 – 2019.06"
+        role: Russian language studies
+        org: Lomonosov Moscow State University, Institute of Russian Language and Culture
+        logo: msu-irlc
+      - period: "2013.09 – 2017.06"
+        role: BEng in Marine Engineering
+        org: Shanghai Maritime University, Merchant Marine College
+        logo: shmtu
+  - id: interests
+    title: Research Interests
+    icon: fa-solid fa-atom
+    type: bullets
+    items:
+      - >-
+        <strong>GNSS signal processing</strong> — single-frequency sensing with
+        BeiDou B2 and Galileo E5 AltBOC
+      - >-
+        <strong>Mathematical physics and electromagnetics</strong> — Maxwell’s
+        equations, electromagnetic wave propagation, Fourier and time–frequency
+        analysis, wavelets and inversion of GNSS observations
+      - >-
+        <strong>Ionospheric modeling</strong> — spatial and temporal variability
+        of total electron content (TEC) and global electron content (GEC)
+      - >-
+        <strong>Navigation errors</strong> — evaluation of the BDGIM, NeQuickG
+        and Klobuchar broadcast models
+      - >-
+        <strong>Space weather</strong> — effects of solar radio bursts and
+        ionospheric disturbances on GNSS signals and positioning
+      - >-
+        <strong>Early research in marine control systems</strong> — design of an
+        ARM7-based sail control system for ships
+
+  - id: experience
+    title: Academic and Professional Experience
+    icon: fa-solid fa-briefcase
+    type: entries
+    items:
+      - period: "2026.09 – Present"
+        role: Associate Professor
+        org: Dalian Maritime University, Information Science and Technology College (Xinghai Program)
+        logo: dlmu
+      - period: "2026.09 – Present"
+        role: Junior Researcher (part-time)
+        org: Lomonosov Moscow State University, Faculty of Physics
+        logo: msu
+      - period: "2025.09 – 2026.08"
+        role: Junior Researcher
+        org: Lomonosov Moscow State University, Faculty of Physics
+        note: >-
+          Studied ionospheric physics and GNSS applications with Prof. Victor I. Zakharov.
+        logo: msu
+      - period: "2024.09 – 2025.06"
+        role: Research Assistant (part-time)
+        org: Lomonosov Moscow State University, Faculty of Physics
+        note: >-
+          Studied atmospheric and ionospheric physics with Prof. Artem M. Padokhin.
+        logo: msu
+      - period: "2023.05 – 2024.10"
+        role: Expert Consultant
+        org: Huawei Russia Research Institute
+        note: >-
+          Analyzed mathematical and physical problems for a lithography R&amp;D team.
+          Received the Extreme Insight Award.
+        logo: huawei
+      - period: "2022.09 – 2023.06"
+        role: Lecturer
+        org: Lomonosov Moscow State University, Faculty of Physics
+        note: Taught Mechanics Laboratory.
+        logo: msu
+      - period: "2021.09 – 2022.06"
+        role: Assistant Professor
+        org: Lomonosov Moscow State University, Faculty of Physics
+        note: >-
+          Taught Physical Foundations of Environmental Remote Sensing and co-developed
+          course materials rated “Excellent” by a Russian Academy of Sciences reviewer.
+        logo: msu
+  - id: appointments
+    title: Professional Appointments
+    icon: fa-solid fa-user-tie
+    type: entries
+    items:
+      - period: "2026.12 – Present"
+        role: Expert (part-time)
+        org: Expert Group on BeiDou Navigation Satellite System Applications in Transportation, China
+        note: >-
+          Coordinated by China Transport Telecommunications &amp; Information Center (CTTIC).
+  - id: funding
+    title: Research Funding
+    icon: fa-solid fa-coins
+    type: bullets
+    items:
+      - >-
+        <strong>Principal investigator</strong>, Xinghai Associate Professor
+        Start-up Fund, Dalian Maritime University, 2026–2029
+      - >-
+        <strong>Participant</strong>, four Russian Science Foundation grants and
+        two Lomonosov Moscow State University projects
+      - >-
+        <strong>Participant</strong>, S&amp;S project, Huawei Russia Research
+        Institute
+
+  - id: teaching
+    title: Teaching and Student Supervision
+    icon: fa-solid fa-chalkboard-user
+    type: entries
+    items:
+      - period: "2026.11 – Present"
+        role: Undergraduate Mentor
+        org: Dalian Maritime University
+        note: >-
+          Advise six students. Designed and tested six capstone projects for the class of 2027.
+        logo: dlmu
+      - text: >-
+          <strong>Capstone experiments:</strong> GPS single-frequency positioning,
+          ionospheric interpolation over Chinese coastal waters, BeiDou B1I multipath,
+          GPS cycle-slip detection, BeiDou-3 broadcast orbit evaluation and GPS L1 C/A
+          acquisition.
+  - id: outreach
+    title: Research Outreach
+    icon: fa-solid fa-bullhorn
+    type: bullets
+    items:
+      - >-
+        <strong>Media coverage.</strong> <em>Scientific Russia</em> and
+        <em>Naked Science</em> covered the first-author study on Galileo and
+        BeiDou AltBOC signals for ionospheric sensing.
+      - >-
+        <strong>Altmetric attention.</strong> The article scored 19, placing it
+        in the 96th percentile among articles of the same age in the same
+        journal.
+
+  - id: contributions
+    title: Selected Research Contributions
+    icon: fa-solid fa-lightbulb
+    type: bullets
+    items:
+      - >-
+        <strong>Single-frequency ionospheric sensing.</strong> Found that
+        single-frequency AltBOC code–phase combinations on BeiDou B2 and Galileo
+        E5 yielded TEC noise levels comparable to those of conventional
+        dual-frequency carrier-phase combinations. In two weeks of high-rate
+        observations at ACRG, the mean 100-second TEC RMS at 60°–90° elevation
+        was 0.09 TECU for both BeiDou B2(a+b) and B1/B3 (<em>Sensors</em>, 2024,
+        first author).
+      - >-
+        <strong>Broadcast ionospheric models.</strong> Compared how Klobuchar,
+        BDGIM and NeQuickG represent variations in global electron content and
+        assessed their suitability for studying long-term ionospheric
+        variability (<em>Журнал радиоэлектроники</em>, 2025, first author).
+      - >-
+        <strong>Positioning performance.</strong> Contributed to an
+        international study comparing nine ionospheric models in terms of both
+        TEC and positioning error (<em>Sensors</em>, 2023).
+      - >-
+        <strong>Satellite observations.</strong> Co-authored a study of
+        mesoscale ionospheric waves using Swarm and CSES data with Victor I.
+        Zakharov. Abstract published in <em>Turbulence, Atmospheric Dynamics and
+        Climate</em> (Moscow, 2026, p. 236, second author).
+
+  - id: honors
+    title: Selected Honors and Awards (32 in total)
+    icon: fa-solid fa-trophy
+    type: entries
+    items:
+      - period: "2026.08"
+        text: Xinghai Associate Professor, Dalian Maritime University
+      - period: "2024.02"
+        text: Extreme Insight Award, Huawei Russia Research Institute
+      - period: "2022.11"
+        text: Presentation Award, Science Without Borders International Forum
+      - period: "2021–2024"
+        text: Doctoral Scholarship, China Scholarship Council (CSC)
+      - period: "2020.11"
+        text: >-
+          Outstanding Presentation Award in Physics, Lomonosov International
+          Young Scholars Conference
+      - period: "2017.06"
+        text: Shanghai Outstanding Graduate Award
+      - period: "2016"
+        text: First Prize, 37th Odyssey of the Mind China Finals, structure challenge
+      - period: "2015–2016"
+        text: National Inspirational Scholarship
+      - period: "2014–2015"
+        text: COSCO Gold Anchor Scholarship and Korean Register Scholarship
+
+  - id: service
+    title: Academic Service · Peer Review
+    icon: fa-solid fa-file-signature
+    type: bullets
+    items:
+      - <strong>Advances in Space Research</strong> — Elsevier
+      - <strong>Scientific Reports</strong> — Springer Nature
+      - <strong>Acta Geodaetica et Geophysica</strong> — Springer Nature
+
+  - id: memberships
+    title: Professional Memberships
+    icon: fa-solid fa-globe
+    type: bullets
+    items:
+      - <strong>American Geophysical Union (AGU)</strong>, Member
+      - <strong>International Association of Geomagnetism and Aeronomy (IAGA)</strong>, Member
+      - <strong>Committee on Space Research (COSPAR)</strong>, Associate
+
+  - id: talks
+    title: Talks and Conference Contributions
+    icon: fa-solid fa-microphone-lines
+    type: entries
+    note: >-
+      50 conferences and seminars. Presented six talks at the Space Research
+      Institute, six at the Institute of Solar-Terrestrial Physics and two at the
+      Institute of Terrestrial Magnetism, Ionosphere and Radio Wave Propagation
+      of the Russian Academy of Sciences. Gave four talks at the Lomonosov
+      Conference. Selected events are listed below.
+    items:
+      - period: "2026.11"
+        text: >-
+          15th Shenzhou Forum, Harbin Institute of Technology, Shenzhen. Talk on
+          ionospheric sensing and reliable instantaneous navigation and
+          positioning
+      - period: "2026.11"
+        text: >-
+          6th International Conference on Turbulence, Atmospheric Dynamics and
+          Climate, Moscow. Online participant and co-author of a Swarm and CSES
+          abstract
+      - period: "2026.11"
+        text: >-
+          China Institute of Navigation, 5th Conference on Marine Electrical and
+          Mechanical Engineering. Participant
+      - period: "2026.10"
+        text: >-
+          Space Research Institute, Russian Academy of Sciences. Online seminar
+          on remote sensing of Earth from space
+      - period: "2026.10"
+        text: >-
+          China Institute of Navigation, Annual Symposium on Communications and
+          Navigation, Shenzhen. Participant
+      - period: "2026.10"
+        text: >-
+          11th Xinghai Forum, Harbin Engineering University. Talk on GNSS signal
+          processing and ionospheric modeling for high-precision navigation and
+          positioning
+      - period: "2025.03"
+        text: >-
+          48th Seminar on the Physics of Auroral Phenomena, Apatity. Co-author,
+          GNSS AltBOC signals for TEC studies
+      - period: "2024.06"
+        text: >-
+          Huawei Device Algorithm Summit, Moscow. Co-author, GNSS ionospheric
+          tomography and remote sensing
+      - period: "2024.05"
+        text: >-
+          ПРОГНОЗ-2024, IZMIRAN, Russian Academy of Sciences. First author,
+          global electron content in BDGIM and NeQuickG
+      - period: "2024.03"
+        text: >-
+          Ionospheric Radio Sounding, Institute of Solar-Terrestrial Physics,
+          Siberian Branch of the Russian Academy of Sciences. Co-author, global
+          electron content modeling
+      - period: "2022.11"
+        text: >-
+          20th Conference on Remote Sensing of Earth from Space, Moscow. First
+          author, regional evaluation of BDGIM in China
+      - period: "2022.11"
+        text: >-
+          Science Without Borders, Lobachevsky University. Invited participant,
+          international forum for young scientists from CIS countries
+      - period: "2020.11"
+        text: >-
+          Lomonosov 2020, Moscow. Presented a single-receiver evaluation of
+          BDGIM and received an Outstanding Presentation Award in Physics
+      - period: "2019.04"
+        text: >-
+          26th Lomonosov Conference, Moscow. Oral presentation in Russian on
+          contemporary Chinese education
+
+  - id: webinars
+    title: International Webinars · Attendance
+    icon: fa-solid fa-video
+    type: entries
+    note: >-
+      Invited to more than 20 events organized by the Scientific Committee on
+      Solar-Terrestrial Physics (SCOSTEP). Selected webinars and guest speakers’
+      affiliations are listed below.
+    items:
+      - period: "2024.04"
+        text: International Space Weather Initiative (ISWI), Webinar 17
+      - period: "2024.01"
+        text: >-
+          ISWI Webinar 15, in situ and ground-based observations of polar
+          ionospheric plasma irregularities
+      - period: "2023.09"
+        text: >-
+          SCOSTEP Capacity Building Seminar 19, ground- and space-based
+          observations of solar plumes
+      - period: "2023.08"
+        text: >-
+          SCOSTEP/PRESTO Seminar 17, data assimilation for near-Earth space
+          forecasting. Speaker from the University of Colorado Boulder, USA
+      - period: "2023.03"
+        text: >-
+          International Space Science Institute (ISSI), Bern, Switzerland. Game
+          Changers webinar with a speaker from NASA Goddard Space Flight Center,
+          USA
+      - period: "2023.02"
+        text: >-
+          Probing the Polar Ionosphere In Situ and Remotely, Wojciech Miloch,
+          University of Oslo, Norway
+      - period: "2023.02"
+        text: >-
+          ISSI, Bern, Switzerland. Space Weather Impact on Radio Wave
+          Propagation, Norbert Jakowski, German Aerospace Center
+      - period: "2022.11"
+        text: ISWI Webinar 7
+      - period: "2022.10"
+        text: SCOSTEP Seminar 16, middle-atmosphere response to solar particle forcing
+      - period: "2022.09"
+        text: SCOSTEP Seminar 15, solar flares and Sun-as-a-star observations
+      - period: "2022.07"
+        text: SCOSTEP Seminar 14, space weather effects on the high-latitude ionosphere
+      - period: "2022.04"
+        text: SCOSTEP Seminar 13, space weather monitoring with SuperDARN
+      - period: "2022.03"
+        text: >-
+          SCOSTEP Seminar 12, geoelectromagnetic effects of space weather,
+          Martin Connors, Athabasca University, Canada
+
+  - id: publications
+    title: Journal Articles and Conference Contributions (13)
+    icon: fa-solid fa-book-open
+    type: numbered
+    note: 5 journal articles and 8 conference contributions, including 6 first-author works.
+    items:
+      - >-
+        Zakharov, V. I., &amp; Chen, Chuanfu (2026). Исследования мезомасштабных
+        волн в ионосфере по данным миссий Swarm и CSES. Turbulence, Atmospheric
+        Dynamics and Climate, 6th International Conference, Moscow, 17–19
+        November, p. 236. ISBN 978-5-89155-486-3.
+      - >-
+        Zhang, J., Xu, Z., Shen, C., Zhou, Y., Bogdanova, Y. V., E, P., Ren, N.,
+        Ma, L., Cheng, K., Chen, Chuanfu, et al. (2026). Resolving fine-scale
+        undulations on the low-to-midlatitude magnetopause. <em>Journal of
+        Geophysical Research: Space Physics</em>, 131, e2026JA035211. DOI:
+        <a href="https://doi.org/10.1029/2026JA035211">10.1029/2026JA035211</a>.
+      - >-
+        Cheng, K., Shen, C., Liu, K., Mousavi, A., Ma, L., Zhou, Y., &amp; Chen,
+        Chuanfu (2026). Influence of Solar Wind Parameters on Pickup Ion Beam
+        Instabilities Upstream of Mars: Linear Analysis. <em>The Astrophysical
+        Journal</em>, 1004(2), 170. DOI:
+        <a href="https://doi.org/10.3847/1538-4357/ae6a88">10.3847/1538-4357/ae6a88</a>.
+      - >-
+        Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Chen, Chuanfu,
+        Pavlov, I., Vesnin, A., &amp; Danilchuk, E. (2025). GNSS AltBOC Signals
+        and Their Perspectives for Ionospheric TEC Studies. <em>Physics of
+        Auroral Phenomena</em>, Apatity.
+      - >-
+        Chen, Chuanfu, Padokhin, A. M., Ivanov, A. I., &amp; Pavlov, I. A.
+        (2025). Особенности представления глобального электронного содержания в
+        операционных ионосферных моделях Клобучара, BDGIM и NeQuickG.
+        <em>Журнал радиоэлектроники</em>, 1. DOI:
+        <a href="https://doi.org/10.30898/1684-1719.2025.1.4">10.30898/1684-1719.2025.1.4</a>.
+      - >-
+        Chen, Chuanfu, Pavlov, I., Padokhin, A. M., Yasyukevich, Y. V., Demyanov,
+        V., Danilchuk, E., &amp; Vesnin, A. (2024). Galileo and BeiDou AltBOC
+        Signals and Their Perspectives for Ionospheric TEC Studies.
+        <em>Sensors</em>, 24(19), 6472. DOI:
+        <a href="https://doi.org/10.3390/s24196472">10.3390/s24196472</a>.
+      - >-
+        Padokhin, A. M., &amp; Chen, Chuanfu (2024). GNSS, ionospheric
+        tomography and remote sensing, natural and artificial ionospheric
+        disturbances and their influence on GNSS and positioning. <em>Huawei
+        Device Algorithm Summit</em>, Moscow.
+      - >-
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2024). Особенности представления
+        GEC в операционных моделях BDGIM и NeQuickG. <em>ПРОГНОЗ-2024</em>,
+        Moscow.
+      - >-
+        Padokhin, A. M., Chen, Chuanfu, Ivanov, A. I., Yasyukevich, Y. V.,
+        &amp; Vesnin, A. (2024). Особенности представления GEC в моделях
+        NeQuickG, BDGIM и глобальных ионосферных моделях. <em>Ionospheric Radio
+        Sounding</em>, Institute of Solar-Terrestrial Physics.
+      - >-
+        Yasyukevich, Y. V., Zatolokin, D., Padokhin, A. M., Yuan, Y.,
+        Yasyukevich, A., Chen, Chuanfu, Wang, N., Nava, B., Li, Z., &amp;
+        Vesnin, A. (2023). Klobuchar, NeQuickG, BDGIM, GLONASS, IRI-2016,
+        IRI-2012, IRI-Plas, NeQuick2, and GEMTEC Ionospheric Models: A
+        Comparison in Total Electron Content and Positioning Domains.
+        <em>Sensors</em>, 23(10), 4773. DOI:
+        <a href="https://doi.org/10.3390/s23104773">10.3390/s23104773</a>.
+      - >-
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2022). Тестирование модели
+        ионосферной задержки BDGIM в регионе Китая. <em>Modern Problems of
+        Remote Sensing of the Earth from Space</em>, Moscow. DOI:
+        <a href="https://doi.org/10.21046/20DZZconf-2022a">10.21046/20DZZconf-2022a</a>.
+      - >-
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2020). Тестирование ионосферной
+        модели BDGIM в средних широтах на основе данных одиночного
+        GNSS-приемника. <em>Lomonosov 2020</em>, Moscow.
+      - >-
+        Chen, Chuanfu (2019). Мое видение современного китайского образования.
+        <em>XXVI Международная конференция студентов, аспирантов и молодых
+        учёных «Ломоносов-2019»</em>, Москва, 8–12 апреля.
+
+  - id: dissertation
+    title: Doctoral Dissertation
+    icon: fa-solid fa-book
+    type: bullets
+    items:
+      - >-
+        <strong>BDGIM and NeQuickG Models and Ultra-Wide-Band GNSS Signals in
+        the Problem of Ionospheric Parameter Estimation.</strong> Faculty of
+        Physics, Lomonosov Moscow State University.

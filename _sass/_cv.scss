@@ -248,3 +248,184 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+/*****************************
+ * CV identity header and language-specific CV body
+ *****************************/
+
+div.cv-identity {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+div.cv-name {
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+div.cv-role {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+div.cv-meta-note {
+  font-size: 0.75rem;
+  color: var(--global-text-color-light);
+  margin-top: 0.25rem;
+}
+
+ul.cv-contacts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+ul.cv-contacts li {
+  word-break: break-word;
+}
+
+span.cv-contact-label {
+  color: var(--global-text-color-light);
+  display: inline-block;
+  min-width: 5.4em;
+  margin-right: 0.35rem;
+}
+
+p.cv-note {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.75rem;
+}
+
+ul.cv-bullets,
+ul.cv-entries {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+
+ul.cv-bullets li,
+ul.cv-entries li {
+  margin-bottom: 0.35rem;
+}
+
+span.cv-period {
+  font-weight: 600;
+  margin-right: 0.6rem;
+  white-space: nowrap;
+}
+
+ol.cv-numbered {
+  padding-left: 1.5rem;
+  font-size: 0.88rem;
+  margin-bottom: 0;
+}
+
+ol.cv-numbered li {
+  margin-bottom: 0.5rem;
+}
+
+/*****************************
+ * CV timeline entries (date badge + logo + role/org/note)
+ *****************************/
+
+ul.cv-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li.cv-item {
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  column-gap: 1.25rem;
+  padding: 0.6rem 0;
+}
+
+li.cv-item + li.cv-item {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+li.cv-item-plain {
+  display: block;
+  padding-top: 0.35rem;
+}
+
+@media (max-width: 575.98px) {
+  li.cv-item {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+}
+
+.cv-item-date {
+  text-align: left;
+}
+
+span.cv-badge.badge {
+  background-color: var(--global-theme-color);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 0.3em 0.55em;
+  border-radius: 0.125rem;
+  white-space: nowrap;
+}
+
+div.cv-location {
+  font-size: 0.7rem;
+  color: var(--global-text-color-light);
+  margin-top: 0.3rem;
+}
+
+div.cv-item-role {
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+div.cv-item-org {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+div.cv-item-note {
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--global-text-color-light);
+  line-height: 1.5;
+}
+
+ul.cv-item-list {
+  margin: 0.2rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+}
+
+div.cv-item-text {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+i.cv-section-icon {
+  color: var(--global-theme-color);
+  font-size: 0.8em;
+  margin-right: 0.5rem;
+}
+
+i.cv-contact-icon {
+  color: var(--global-theme-color);
+  font-size: 0.75rem;
+  width: 1rem;
+  text-align: center;
+  margin-right: 0.1rem;
+}
