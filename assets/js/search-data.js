@@ -9,15 +9,15 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-博客",
-          title: "博客",
+  },{id: "nav-блог",
+          title: "Блог",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-блог",
-          title: "Блог",
+        },{id: "nav-博客",
+          title: "博客",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -30,13 +30,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-论文",
-          title: "论文",
-          description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/zh/publications/";
-          },
         },{id: "nav-публикации",
           title: "Публикации",
           description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
@@ -44,12 +37,26 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ru/publications/";
           },
+        },{id: "nav-论文",
+          title: "论文",
+          description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/publications/";
+          },
         },{id: "nav-publications",
           title: "publications",
           description: "Peer-reviewed journal articles and conference papers, sorted in reverse chronological order.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
+          },
+        },{id: "nav-проекты",
+          title: "Проекты",
+          description: "Инструменты, которые я пишу и поддерживаю: научный код и плагины, которыми пользуюсь каждый день.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/projects/";
           },
         },{id: "nav-项目",
           title: "项目",
@@ -64,13 +71,6 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
-          },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "Tools I build and maintain — research code and the plugins I use every day.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/projects/";
           },
         },{id: "nav-开源仓库",
           title: "开源仓库",
@@ -93,19 +93,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ru/repositories/";
           },
-        },{id: "nav-简历",
-          title: "简历",
-          description: "点击顶部的 PDF 按钮即可下载完整简历。",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/zh/cv/";
-          },
         },{id: "nav-резюме",
           title: "Резюме",
           description: "Полную версию резюме можно скачать по кнопке PDF вверху страницы.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/ru/cv/";
+          },
+        },{id: "nav-简历",
+          title: "简历",
+          description: "点击顶部的 PDF 按钮即可下载完整简历。",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/cv/";
           },
         },{id: "nav-cv",
           title: "cv",
@@ -114,19 +114,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-教学",
-          title: "教学",
-          description: "物理学",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/zh/teaching/";
-          },
         },{id: "nav-преподавание",
           title: "Преподавание",
           description: "Физика",
           section: "Navigation",
           handler: () => {
             window.location.href = "/ru/teaching/";
+          },
+        },{id: "nav-教学",
+          title: "教学",
+          description: "物理学",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/zh/teaching/";
           },
         },{id: "nav-teaching",
           title: "teaching",
@@ -177,15 +177,26 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/books/";
               },
-            },{id: "post-restarting-the-blog-one-post-one-idea",
+            },{id: "post-ionogim-将-gim-工作流程转变为可重现的代码",
         
-          title: "Restarting the Blog: One Post, One Idea",
+          title: "ionogim：将 GIM 工作流程转变为可重现的代码",
         
-        description: "Why the blog is being rebuilt as a sequence of focused notes rather than a single research summary.",
+        description: "ionogim 项目以及为什么研究代码应该使每个处理选择都可检查。",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2026/one-post-one-idea/";
+            window.location.href = "/zh/blog/2026/ionogim-reproducible-gim/";
+          
+        },
+      },{id: "post-ionogim-превращение-рабочего-процесса-gim-в-воспроизводимый-код",
+        
+          title: "ionogim: Превращение рабочего процесса GIM в воспроизводимый код",
+        
+        description: "Проект ionogim и почему исследовательский код должен сделать каждый выбор обработки проверяемым.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2026/ionogim-reproducible-gim/";
           
         },
       },{id: "post-ionogim-turning-a-gim-workflow-into-reproducible-code",
@@ -199,6 +210,28 @@ ninja.data = [{
             window.location.href = "/blog/2026/ionogim-reproducible-gim/";
           
         },
+      },{id: "post-为什么我开始构建小型本地优先研究工具",
+        
+          title: "为什么我开始构建小型本地优先研究工具",
+        
+        description: "围绕 2026 年 12 月发布的 Obsidian 预览版和代码工具的工作流程反思。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2026/local-first-research-tools/";
+          
+        },
+      },{id: "post-почему-я-начал-создавать-небольшие-инструменты-для-локальных-исследований",
+        
+          title: "Почему я начал создавать небольшие инструменты для локальных исследований",
+        
+        description: "Обзор рабочего процесса, связанного с предварительной версией Obsidian и инструментами для написания кода, выпущенными в декабре 2026 года.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2026/local-first-research-tools/";
+          
+        },
       },{id: "post-why-i-started-building-small-local-first-research-tools",
         
           title: "Why I Started Building Small Local-First Research Tools",
@@ -208,6 +241,28 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/local-first-research-tools/";
+          
+        },
+      },{id: "post-中尺度电离层波需要多任务观测",
+        
+          title: "中尺度电离层波需要多任务观测",
+        
+        description: "Victor Zakharov 使用 Swarm 和 CSES 数据为 Obukhov 2026 会议做出的贡献。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2026/mesoscale-waves-swarm-cses/";
+          
+        },
+      },{id: "post-мезомасштабные-ионосферные-волны-требуют-многоцелевых-наблюдений",
+        
+          title: "Мезомасштабные ионосферные волны требуют многоцелевых наблюдений",
+        
+        description: "Выступление Виктора Захарова на конференции «Обухов 2026» с использованием данных Swarm и CSES.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2026/mesoscale-waves-swarm-cses/";
           
         },
       },{id: "post-mesoscale-ionospheric-waves-need-multi-mission-observations",
@@ -221,6 +276,28 @@ ninja.data = [{
             window.location.href = "/blog/2026/mesoscale-waves-swarm-cses/";
           
         },
+      },{id: "post-大连海事大学副教授",
+        
+          title: "大连海事大学副教授",
+        
+        description: "大连海事大学信息科学与技术学院新角色",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2026/dlmu-associate-professor/";
+          
+        },
+      },{id: "post-начало-работы-в-качестве-доцента-в-даляньском-морском-университете",
+        
+          title: "Начало работы в качестве доцента в Даляньском морском университете",
+        
+        description: "Новая должность в Колледже информационных наук и технологий Даляньского морского университета.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2026/dlmu-associate-professor/";
+          
+        },
       },{id: "post-starting-as-an-associate-professor-at-dalian-maritime-university",
         
           title: "Starting as an Associate Professor at Dalian Maritime University",
@@ -230,6 +307,28 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/dlmu-associate-professor/";
+          
+        },
+      },{id: "post-细尺度磁层顶波提醒我们边界是动态的",
+        
+          title: "细尺度磁层顶波提醒我们边界是动态的",
+        
+        description: "合着 JGR：关于低至中纬度磁层顶波动的空间物理学论文。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2026/magnetopause-undulations/";
+          
+        },
+      },{id: "post-мелкомасштабные-волны-магнитопаузы-напоминают-нам-что-границы-динамичны",
+        
+          title: "Мелкомасштабные волны магнитопаузы напоминают нам, что границы динамичны",
+        
+        description: "Соавтор статьи JGR: Space Physics о волнах магнитопаузы в низких и средних широтах.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2026/magnetopause-undulations/";
           
         },
       },{id: "post-fine-scale-magnetopause-waves-remind-us-that-boundaries-are-dynamic",
@@ -243,6 +342,28 @@ ninja.data = [{
             window.location.href = "/blog/2026/magnetopause-undulations/";
           
         },
+      },{id: "post-火星拾取离子教会我有关线性稳定性分析的知识",
+        
+          title: "火星拾取离子教会我有关线性稳定性分析的知识",
+        
+        description: "与人合着了关于火星上游太阳风参数和拾取离子束不稳定性的 ApJ 论文。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2026/mars-pickup-ions/";
+          
+        },
+      },{id: "post-чему-меня-научили-ионы-марса-об-анализе-линейной-стабильности",
+        
+          title: "Чему меня научили ионы Марса об анализе линейной стабильности",
+        
+        description: "Соавтор статьи ApJ о параметрах солнечного ветра и нестабильности пучка ионов вверх по течению от Марса.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2026/mars-pickup-ions/";
+          
+        },
       },{id: "post-what-mars-pickup-ions-taught-me-about-linear-stability-analysis",
         
           title: "What Mars Pickup Ions Taught Me About Linear Stability Analysis",
@@ -252,6 +373,28 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/mars-pickup-ions/";
+          
+        },
+      },{id: "post-审阅论文是了解如何检查科学的一种方式",
+        
+          title: "审阅论文是了解如何检查科学的一种方式",
+        
+        description: "成为《太空研究进展》和《施普林格自然》期刊的审稿人。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2025/reviewing-papers/";
+          
+        },
+      },{id: "post-рецензирование-статей-это-способ-узнать-как-проверяется-наука",
+        
+          title: "Рецензирование статей — это способ узнать, как проверяется наука",
+        
+        description: "Работа рецензентом журналов Advances in Space Research и Springer Nature.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2025/reviewing-papers/";
           
         },
       },{id: "post-reviewing-papers-is-a-way-to-learn-how-science-is-checked",
@@ -265,6 +408,28 @@ ninja.data = [{
             window.location.href = "/blog/2025/reviewing-papers/";
           
         },
+      },{id: "post-向极光物理社区提出-altboc-问题",
+        
+          title: "向极光物理社区提出 AltBOC 问题",
+        
+        description: "第 48 届阿帕提极光现象物理学年度研讨会。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2025/apatity-altboc-seminar/";
+          
+        },
+      },{id: "post-вопросы-по-altboc-сообществу-физиков-полярных-сияний",
+        
+          title: "Вопросы по AltBOC сообществу физиков полярных сияний",
+        
+        description: "48-й ежегодный семинар по физике авроральных явлений в Апатитах.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2025/apatity-altboc-seminar/";
+          
+        },
       },{id: "post-taking-altboc-questions-to-the-auroral-physics-community",
         
           title: "Taking AltBOC Questions to the Auroral Physics Community",
@@ -276,15 +441,59 @@ ninja.data = [{
             window.location.href = "/blog/2025/apatity-altboc-seminar/";
           
         },
-      },{id: "post-staying-connected-to-msu-as-a-junior-researcher",
+      },{id: "post-作为初级研究员与莫斯科国立大学保持联系",
         
-          title: "Staying Connected to MSU as a Junior Researcher",
+          title: "作为初级研究员与莫斯科国立大学保持联系",
+        
+        description: "从 2025 年起在莫斯科国立大学继续研究，同时在中国建立新的学术地位。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2025/junior-researcher-msu/";
+          
+        },
+      },{id: "post-оставайтесь-на-связи-с-мгу-в-качестве-младшего-научного-сотрудника",
+        
+          title: "Оставайтесь на связи с МГУ в качестве младшего научного сотрудника",
+        
+        description: "Продолжение исследований в МГУ с 2025 года при создании новой академической позиции в Китае.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2025/junior-researcher-msu/";
+          
+        },
+      },{id: "post-staying-connected-to-moscow-state-university-msu-as-a-junior-researcher",
+        
+          title: "Staying Connected to Moscow State University (MSU) as a Junior Researcher",
         
         description: "Continuing research at MSU from 2025 while building a new academic position in China.",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2025/junior-researcher-msu/";
+          
+        },
+      },{id: "post-在运营模型中代表-gec-意味着什么",
+        
+          title: "在运营模型中代表 GEC 意味着什么",
+        
+        description: "2025 年《无线电电子杂志》关于 Klobuchar、BDGIM 和 NeQuickG 中 GEC 的论文。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2025/gec-operational-models-jre/";
+          
+        },
+      },{id: "post-что-значит-представлять-gec-в-операционных-моделях",
+        
+          title: "Что значит представлять GEC в операционных моделях",
+        
+        description: "Статья журнала Radio Electronics за 2025 год о GEC в Klobuchar, BDGIM и NeQuickG.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2025/gec-operational-models-jre/";
           
         },
       },{id: "post-what-it-means-to-represent-gec-in-operational-models",
@@ -298,6 +507,28 @@ ninja.data = [{
             window.location.href = "/blog/2025/gec-operational-models-jre/";
           
         },
+      },{id: "post-altboc-不仅仅是一个信号-它改变了我们对-tec-的估计方式",
+        
+          title: "AltBOC 不仅仅是一个信号：它改变了我们对 TEC 的估计方式",
+        
+        description: "第一作者关于伽利略和北斗 AltBOC 信号用于电离层 TEC 研究的Sensors 期刊论文。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2024/altboc-tec-perspectives/";
+          
+        },
+      },{id: "post-altboc-это-не-просто-сигнал-он-меняет-способ-оценки-tec",
+        
+          title: "AltBOC — это не просто сигнал: он меняет способ оценки TEC",
+        
+        description: "Статья первого автора Sensors о сигналах Galileo и BeiDou AltBOC для исследований TEC ионосферы.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2024/altboc-tec-perspectives/";
+          
+        },
       },{id: "post-altboc-is-not-just-a-signal-it-changes-how-we-estimate-tec",
         
           title: "AltBOC Is Not Just a Signal: It Changes How We Estimate TEC",
@@ -309,15 +540,59 @@ ninja.data = [{
             window.location.href = "/blog/2024/altboc-tec-perspectives/";
           
         },
+      },{id: "post-围绕模型-信号和诊断进行论文答辩",
+        
+          title: "围绕模型、信号和诊断进行论文答辩",
+        
+        description: "完成博士学位2024 年 9 月在莫斯科国立大学获得物理和数学博士学位。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2024/phd-defense/";
+          
+        },
+      },{id: "post-защита-диссертации-построенной-на-моделях-сигналах-и-диагностике",
+        
+          title: "Защита диссертации, построенной на моделях, сигналах и диагностике",
+        
+        description: "Завершение докторской степени. на физико-математическом факультете МГУ в сентябре 2024 года.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2024/phd-defense/";
+          
+        },
       },{id: "post-defending-a-thesis-built-around-models-signals-and-diagnostics",
         
           title: "Defending a Thesis Built Around Models, Signals and Diagnostics",
         
-        description: "Completing the Ph.D. in physics and mathematics at MSU in September 2024.",
+        description: "Completing the Ph.D. in physics and mathematics at Moscow State University (MSU) in September 2024.",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2024/phd-defense/";
+          
+        },
+      },{id: "post-当电离层层析成像进入设备算法峰会时",
+        
+          title: "当电离层层析成像进入设备算法峰会时",
+        
+        description: "Artem Padokhin 在 2024 年华为设备算法峰会上就 GNSS、层析成像和干扰问题做出贡献。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2024/huawei-summit-ionosphere/";
+          
+        },
+      },{id: "post-когда-ионосферная-томография-выйдет-на-саммит-по-алгоритмам-устройств",
+        
+          title: "Когда ионосферная томография выйдет на саммит по алгоритмам устройств",
+        
+        description: "Выступление Артема Падохина на HUAWEI Device Algorithm Summit 2024 по ГНСС, томографии и возмущениям.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2024/huawei-summit-ionosphere/";
           
         },
       },{id: "post-when-ionospheric-tomography-enters-a-device-algorithm-summit",
@@ -331,6 +606,28 @@ ninja.data = [{
             window.location.href = "/blog/2024/huawei-summit-ionosphere/";
           
         },
+      },{id: "post-gec-将问题从射线路径改为全球电离层",
+        
+          title: "GEC 将问题从射线路径改为全球电离层",
+        
+        description: "PROGNOZ-2024 对 BDGIM 和 NeQuickG 中 GEC 表示的贡献。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2024/gec-bdgim-nequickg-prognoz/";
+          
+        },
+      },{id: "post-gec-меняет-вопрос-с-путей-лучей-на-глобальную-ионосферу",
+        
+          title: "GEC меняет вопрос с путей лучей на глобальную ионосферу",
+        
+        description: "Вклад ПРОГНОЗ-2024 в представление GEC в БДГИМ и NeQuickG.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2024/gec-bdgim-nequickg-prognoz/";
+          
+        },
       },{id: "post-gec-changes-the-question-from-ray-paths-to-the-global-ionosphere",
         
           title: "GEC Changes the Question from Ray Paths to the Global Ionosphere",
@@ -342,15 +639,26 @@ ninja.data = [{
             window.location.href = "/blog/2024/gec-bdgim-nequickg-prognoz/";
           
         },
-      },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
+      },{id: "post-为什么无线电探测研讨会对于模型评估很重要",
         
-          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: "为什么无线电探测研讨会对于模型评估很重要",
         
-        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
+        description: "2024 年电离层无线电探测研讨会对 NeQuickG、BDGIM 和全球模型中的 GEC 的贡献。",
         section: "Posts",
         handler: () => {
           
-            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
+            window.location.href = "/zh/blog/2024/ionospheric-radio-sounding-seminar/";
+          
+        },
+      },{id: "post-почему-семинар-по-радиозондированию-важен-для-оценки-модели",
+        
+          title: "Почему семинар по радиозондированию важен для оценки модели",
+        
+        description: "Вклад семинара по радиозондированию ионосферы 2024 года по GEC в NeQuickG, BDGIM и глобальных моделях.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2024/ionospheric-radio-sounding-seminar/";
           
         },
       },{id: "post-why-the-radio-sounding-seminar-matters-for-model-evaluation",
@@ -364,6 +672,28 @@ ninja.data = [{
             window.location.href = "/blog/2024/ionospheric-radio-sounding-seminar/";
           
         },
+      },{id: "post-极端洞察奖除了奖项之外还有什么意义",
+        
+          title: "极端洞察奖除了奖项之外还有什么意义",
+        
+        description: "2024年华为俄罗斯研究院极限洞察奖。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2024/extreme-insight-award/";
+          
+        },
+      },{id: "post-что-значила-премия-extreme-insight-помимо-самой-премии",
+        
+          title: "Что значила премия Extreme Insight помимо самой премии",
+        
+        description: "Премия российского научно-исследовательского института Huawei Extreme Insight 2024 года.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2024/extreme-insight-award/";
+          
+        },
       },{id: "post-what-the-extreme-insight-award-meant-beyond-the-prize",
         
           title: "What the Extreme Insight Award Meant Beyond the Prize",
@@ -373,6 +703,28 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2024/extreme-insight-award/";
+          
+        },
+      },{id: "post-将电离层研究与设备算法联系起来",
+        
+          title: "将电离层研究与设备算法联系起来",
+        
+        description: "2023年至2024年在华为俄罗斯研究中心担任专家顾问。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2023/huawei-consulting/";
+          
+        },
+      },{id: "post-соединение-ионосферных-исследований-с-алгоритмами-устройств",
+        
+          title: "Соединение ионосферных исследований с алгоритмами устройств",
+        
+        description: "Работа экспертом-консультантом в Российском исследовательском центре Huawei с 2023 по 2024 год.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2023/huawei-consulting/";
           
         },
       },{id: "post-connecting-ionospheric-research-to-device-algorithms",
@@ -386,6 +738,28 @@ ninja.data = [{
             window.location.href = "/blog/2023/huawei-consulting/";
           
         },
+      },{id: "post-tec协议不保证定位精度",
+        
+          title: "TEC协议不保证定位精度",
+        
+        description: "2023 Sensors 期刊对 TEC 和定位领域的九个电离层模型进行了比较。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2023/nine-models-tce-positioning/";
+          
+        },
+      },{id: "post-соглашение-tec-не-гарантирует-точность-позиционирования",
+        
+          title: "Соглашение TEC не гарантирует точность позиционирования",
+        
+        description: "Сравнение датчиков 2023 года девяти моделей ионосферы в областях TEC и позиционирования.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2023/nine-models-tce-positioning/";
+          
+        },
       },{id: "post-tec-agreement-does-not-guarantee-positioning-accuracy",
         
           title: "TEC Agreement Does Not Guarantee Positioning Accuracy",
@@ -395,6 +769,28 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2023/nine-models-tce-positioning/";
+          
+        },
+      },{id: "post-为什么-bdgim-需要中国地区测试",
+        
+          title: "为什么 BDGIM 需要中国地区测试",
+        
+        description: "2022年遥感会议关于中国地区BDGIM电离层延迟测试的论文。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2022/bdgim-china-region/";
+          
+        },
+      },{id: "post-почему-bdgim-понадобился-тест-в-китайском-регионе",
+        
+          title: "Почему BDGIM понадобился тест в китайском регионе",
+        
+        description: "Документ конференции по дистанционному зондированию 2022 года, посвященный испытаниям BDGIM на ионосферную задержку в китайском регионе.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2022/bdgim-china-region/";
           
         },
       },{id: "post-why-bdgim-needed-a-china-region-test",
@@ -408,26 +804,59 @@ ninja.data = [{
             window.location.href = "/blog/2022/bdgim-china-region/";
           
         },
-      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
+      },{id: "post-开始攻读博士学位-从使用模型到质疑模型",
         
-          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: "开始攻读博士学位：从使用模型到质疑模型",
         
-        description: "",
+        description: "莫斯科国立大学大气和气候科学博士研究的开始。",
         section: "Posts",
         handler: () => {
           
-            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
+            window.location.href = "/zh/blog/2021/phd-start/";
+          
+        },
+      },{id: "post-начинаем-докторскую-диссертацию-от-использования-моделей-к-их-допросу",
+        
+          title: "Начинаем докторскую диссертацию: от использования моделей к их допросу",
+        
+        description: "Начало докторской диссертации по наукам об атмосфере и климате в МГУ.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2021/phd-start/";
           
         },
       },{id: "post-starting-the-ph-d-from-using-models-to-questioning-them",
         
           title: "Starting the Ph.D.: From Using Models to Questioning Them",
         
-        description: "The beginning of doctoral research in atmospheric and climate sciences at MSU.",
+        description: "The beginning of doctoral research in atmospheric and climate sciences at Moscow State University (MSU).",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2021/phd-start/";
+          
+        },
+      },{id: "post-csc培训计划和跨学科的价值",
+        
+          title: "CSC培训计划和跨学科的价值",
+        
+        description: "国家留学基金委针对俄罗斯、乌克兰和白俄罗斯专业人士的培训项目。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2021/csc-training-program/";
+          
+        },
+      },{id: "post-программа-обучения-csc-и-ценность-пересечения-дисциплин",
+        
+          title: "Программа обучения CSC и ценность пересечения дисциплин",
+        
+        description: "Программа обучения Китайского стипендиального совета для специалистов из России, Украины и Беларуси.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2021/csc-training-program/";
           
         },
       },{id: "post-the-csc-training-program-and-the-value-of-crossing-disciplines",
@@ -441,15 +870,59 @@ ninja.data = [{
             window.location.href = "/blog/2021/csc-training-program/";
           
         },
+      },{id: "post-早期获奖是继续测试模型的信号",
+        
+          title: "早期获奖是继续测试模型的信号",
+        
+        description: "2020 年莫斯科国立大学国际青年科学会议杰出报告奖。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2020/lomonosov-award/";
+          
+        },
+      },{id: "post-досрочное-награждение-стало-сигналом-к-продолжению-тестирования-моделей",
+        
+          title: "Досрочное награждение стало сигналом к продолжению тестирования моделей",
+        
+        description: "Премия МГУ 2020 года за выдающийся доклад на международной молодежной научной конференции.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2020/lomonosov-award/";
+          
+        },
       },{id: "post-an-early-award-was-a-signal-to-keep-testing-models",
         
           title: "An Early Award Was a Signal to Keep Testing Models",
         
-        description: "The 2020 MSU award for an outstanding report at the international youth scientific conference.",
+        description: "The 2020 Moscow State University (MSU) award for an outstanding report at the international youth scientific conference.",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2020/lomonosov-award/";
+          
+        },
+      },{id: "post-一位接收者仍然可以提出有关-bdgim-的严肃问题",
+        
+          title: "一位接收者仍然可以提出有关 BDGIM 的严肃问题",
+        
+        description: "2020 年罗蒙诺索夫研究使用单个 GNSS 接收器在中纬度地区进行 BDGIM 测试。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2020/bdgim-single-receiver/";
+          
+        },
+      },{id: "post-один-получатель-все-еще-может-задать-серьезный-вопрос-о-bdgim",
+        
+          title: "Один получатель все еще может задать серьезный вопрос о BDGIM",
+        
+        description: "Исследование Ломоносова 2020 года по тестированию БДГИМ в средних широтах с использованием одного приемника ГНСС.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2020/bdgim-single-receiver/";
           
         },
       },{id: "post-one-receiver-can-still-ask-a-serious-question-about-bdgim",
@@ -463,15 +936,59 @@ ninja.data = [{
             window.location.href = "/blog/2020/bdgim-single-receiver/";
           
         },
-      },{id: "post-choosing-ionospheric-modeling-at-msu",
+      },{id: "post-在莫斯科国立大学选择电离层建模",
         
-          title: "Choosing Ionospheric Modeling at MSU",
+          title: "在莫斯科国立大学选择电离层建模",
+        
+        description: "开始攻读硕士学位物理课程，并从语言准备转向大气和气候科学。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2019/msu-master-program/";
+          
+        },
+      },{id: "post-выбор-ионосферного-моделирования-в-мгу",
+        
+          title: "Выбор ионосферного моделирования в МГУ",
+        
+        description: "Начало магистратуры. программа по физике и переход от языковой подготовки к наукам об атмосфере и климате.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2019/msu-master-program/";
+          
+        },
+      },{id: "post-choosing-ionospheric-modeling-at-moscow-state-university-msu",
+        
+          title: "Choosing Ionospheric Modeling at Moscow State University (MSU)",
         
         description: "Starting the M.Sc. program in physics and moving from language preparation into atmospheric and climate sciences.",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2019/msu-master-program/";
+          
+        },
+      },{id: "post-我的第一篇罗蒙诺索夫论文是关于教育的",
+        
+          title: "我的第一篇罗蒙诺索夫论文是关于教育的",
+        
+        description: "2019 年罗蒙诺索夫会议论文关于现代中国教育以及为什么早期会议论文仍然很重要。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2019/first-lomonosov-education-paper/";
+          
+        },
+      },{id: "post-моя-первая-статья-о-ломоносове-была-об-образовании",
+        
+          title: "Моя первая статья о Ломоносове была об образовании",
+        
+        description: "Доклад Ломоносовской конференции 2019 года о современном китайском образовании и почему ранний доклад конференции все еще важен.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2019/first-lomonosov-education-paper/";
           
         },
       },{id: "post-my-first-lomonosov-paper-was-about-education",
@@ -485,15 +1002,59 @@ ninja.data = [{
             window.location.href = "/blog/2019/first-lomonosov-education-paper/";
           
         },
+      },{id: "post-将俄语作为科学工具来学习",
+        
+          title: "将俄语作为科学工具来学习",
+        
+        description: "为什么莫斯科国立大学俄罗斯语言和文化研究所的俄语培训是研究路径的一部分。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2018/russian-as-a-scientific-instrument/";
+          
+        },
+      },{id: "post-изучение-русского-языка-как-научного-инструмента",
+        
+          title: "Изучение русского языка как научного инструмента",
+        
+        description: "Почему обучение русскому языку в Институте русского языка и культуры МГУ стало частью исследовательского пути.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2018/russian-as-a-scientific-instrument/";
+          
+        },
       },{id: "post-learning-russian-as-a-scientific-instrument",
         
           title: "Learning Russian as a Scientific Instrument",
         
-        description: "Why Russian-language training at MSU’s Institute of Russian Language and Culture was part of the research path.",
+        description: "Why Russian-language training at Moscow State University (MSU)’s Institute of Russian Language and Culture was part of the research path.",
         section: "Posts",
         handler: () => {
           
             window.location.href = "/blog/2018/russian-as-a-scientific-instrument/";
+          
+        },
+      },{id: "post-离开上海海事-系统视角的价值",
+        
+          title: "离开上海海事：系统视角的价值",
+        
+        description: "从上海海事大学毕业并转向物理和俄语培训。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2017/leaving-shanghai-maritime/";
+          
+        },
+      },{id: "post-уход-из-shanghai-maritime-ценность-системного-подхода",
+        
+          title: "Уход из Shanghai Maritime: ценность системного подхода",
+        
+        description: "Окончание Шанхайского морского университета и переход на физико-русское обучение.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2017/leaving-shanghai-maritime/";
           
         },
       },{id: "post-leaving-shanghai-maritime-the-value-of-a-systems-perspective",
@@ -507,6 +1068,28 @@ ninja.data = [{
             window.location.href = "/blog/2017/leaving-shanghai-maritime/";
           
         },
+      },{id: "post-奖学金是一个反馈循环-而不是终点线",
+        
+          title: "奖学金是一个反馈循环，而不是终点线",
+        
+        description: "论国家励志奖学金以及获得奖励和变得更可靠之间的区别。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2016/scholarship-as-feedback/";
+          
+        },
+      },{id: "post-стипендия-это-петля-обратной-связи-а-не-финишная-черта",
+        
+          title: "Стипендия — это петля обратной связи, а не финишная черта",
+        
+        description: "О Национальной стипендии поощрения и о разнице между вознаграждением и повышением надежности.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2016/scholarship-as-feedback/";
+          
+        },
       },{id: "post-a-scholarship-is-a-feedback-loop-not-a-finish-line",
         
           title: "A Scholarship Is a Feedback Loop, Not a Finish Line",
@@ -518,6 +1101,28 @@ ninja.data = [{
             window.location.href = "/blog/2016/scholarship-as-feedback/";
           
         },
+      },{id: "post-结构竞赛教会了我关于边界条件的知识",
+        
+          title: "结构竞赛教会了我关于边界条件的知识",
+        
+        description: "世界脑奥赛的记忆和提醒：边界条件决定模型是否有用。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2016/boundary-conditions-in-a-structures-competition/";
+          
+        },
+      },{id: "post-чему-меня-научил-конкурс-конструкций-о-граничных-условиях",
+        
+          title: "Чему меня научил конкурс конструкций о граничных условиях",
+        
+        description: "Воспоминание о Всемирной олимпиаде мозга и напоминание о том, что граничные условия решают, полезна ли модель.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2016/boundary-conditions-in-a-structures-competition/";
+          
+        },
       },{id: "post-what-a-structures-competition-taught-me-about-boundary-conditions",
         
           title: "What a Structures Competition Taught Me About Boundary Conditions",
@@ -527,6 +1132,28 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2016/boundary-conditions-in-a-structures-competition/";
+          
+        },
+      },{id: "post-海洋工程如何成为我大气物理工作的开始",
+        
+          title: "海洋工程如何成为我大气物理工作的开始",
+        
+        description: "第一篇文章讲述了为什么海事工程学位让我对导航、波浪和观察有了系统级的思考方式。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/zh/blog/2013/from-marine-engineering-to-atmospheric-physics/";
+          
+        },
+      },{id: "post-как-морская-инженерия-стала-началом-моей-работы-по-физике-атмосферы",
+        
+          title: "Как морская инженерия стала началом моей работы по физике атмосферы",
+        
+        description: "Первый пост о том, почему степень морского инженера дала мне системный подход к навигации, волнам и наблюдениям.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/ru/blog/2013/from-marine-engineering-to-atmospheric-physics/";
           
         },
       },{id: "post-how-marine-engineering-became-the-start-of-my-atmospheric-physics-work",
