@@ -16,7 +16,7 @@ This is a focused note from the research and learning archive.
 
 > **One idea:** The 2020 conference award encouraged me to continue turning model tests into clear, reproducible studies.
 
-In November 2020, I received an award from Moscow State University for an outstanding report in the physics category at an international youth scientific conference. The work behind the report was still early-stage, but it had a clear structure: a model, GNSS observations, a comparison and an interpretation of differences.
+In November 2020, I received an award from [Moscow State University](/msu/) for an outstanding report in the physics category at an international youth scientific conference. The work behind the report was still early-stage, but it had a clear structure: a model, GNSS observations, a comparison and an interpretation of differences.
 
 ## Why it matters
 

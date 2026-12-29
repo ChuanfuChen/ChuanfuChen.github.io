@@ -10,7 +10,7 @@ hide_description: true
 
 <p style="text-align:right" class="proj-lang-nav"><a href="#top">English</a> · <a href="#chinese">中文</a> · <a href="#russian">Русский</a></p>
 
-From 2021 to 2024 I was a **China Scholarship Council (CSC) scholar**, funded under the Chinese government's **Training Program for Professional Talents for Russia, Ukraine and Belarus** (the “赴俄乌白专业人才培养计划”). The scholarship supported my doctoral studies at the **Faculty of Physics of Lomonosov Moscow State University (MSU)**, where I obtained a PhD in Physics and Mathematics in Atmospheric and Climate Sciences, supervised by Artem M. Padokhin.
+From 2021 to 2024 I was a **China Scholarship Council (CSC) scholar**, funded under the Chinese government's **Training Program for Professional Talents for Russia, Ukraine and Belarus** (the “赴俄乌白专业人才培养计划”). The scholarship supported my doctoral studies at the **Faculty of Physics of [Lomonosov Moscow State University](/msu/) (MSU)**, where I obtained a PhD in Physics and Mathematics in Atmospheric and Climate Sciences, supervised by Artem M. Padokhin.
 
 The scholarship supported the doctoral stage (2021–2024), during which I worked within the chair of atmospheric physics on GNSS ionospheric sensing. It followed an earlier path at MSU: Russian-language training at the Institute of Russian Language and Culture (2018–2019) and the MSc in Physics at the Faculty of Physics (2019–2021), before I entered the doctoral program. The doctoral dissertation, *“BDGIM and NeQuickG Models and Ultra-Wide-Band GNSS Signals in the Problem of Ionospheric Parameter Estimation,”* sits at the intersection of operational ionospheric models and wideband GNSS signal processing. According to the Faculty of Physics, I was the first doctoral graduate in this research area in over a decade.
 
@@ -62,7 +62,7 @@ The scholarship supported the doctoral stage (2021–2024), during which I worke
 
 ## 中文 {#chinese}
 
-2021 至 2024 年，我是**中国国家留学基金管理委员会（CSC）公派留学生**，受国家留学基金委“**赴俄罗斯、乌克兰、白俄罗斯专业人才培养计划**”资助，在**莫斯科国立大学物理系**攻读并获得大气与气候科学方向物理与数学博士学位，导师为 Artem M. Padokhin。
+2021 至 2024 年，我是**中国国家留学基金管理委员会（CSC）公派留学生**，受国家留学基金委“**赴俄罗斯、乌克兰、白俄罗斯专业人才培养计划**”资助，在**[莫斯科国立大学](/zh/msu/)物理系**攻读并获得大气与气候科学方向物理与数学博士学位，导师为 Artem M. Padokhin。
 
 CSC 博士奖学金（2021–2024）支持了我的博士阶段，使我得以在大气物理教研室从事 GNSS 电离层探测研究。在此之前，我于 2018–2019 年在莫斯科大学俄罗斯语言与文化学院学习俄语，2019–2021 年在物理系攻读物理学硕士，随后进入博士阶段。博士论文题目为《BDGIM 与 NeQuickG 模型以及超宽频 GNSS 信号在电离层参数估计问题中的应用》，处于业务电离层模型与宽频 GNSS 信号处理的交叉方向。据莫斯科大学物理系介绍，我是该研究方向十多年来首位博士毕业生。
 
@@ -114,7 +114,7 @@ CSC 博士奖学金（2021–2024）支持了我的博士阶段，使我得以�
 
 ## Русский {#russian}
 
-В 2021–2024 гг. я был **стипендиатом Китайского совета по стипендиям (CSC)** по государственной программе Китая **подготовки профессиональных кадров для России, Украины и Беларуси** («赴俄乌白专业人才培养计划»). Стипендия поддержала моё обучение в докторантуре **физического факультета Московского государственного университета имени М. В. Ломоносова (МГУ)**, где я защитил диссертацию на соискание учёной степени кандидата физико-математических наук (PhD) по атмосферным и климатическим наукам; научный руководитель — Артём М. Падохин.
+В 2021–2024 гг. я был **стипендиатом Китайского совета по стипендиям (CSC)** по государственной программе Китая **подготовки профессиональных кадров для России, Украины и Беларуси** («赴俄乌白专业人才培养计划»). Стипендия поддержала моё обучение в докторантуре **физического факультета [Московского государственного университета имени М. В. Ломоносова](/ru/msu/) (МГУ)**, где я защитил диссертацию на соискание учёной степени кандидата физико-математических наук (PhD) по атмосферным и климатическим наукам; научный руководитель — Артём М. Падохин.
 
 Докторская стипендия CSC (2021–2024) поддержала мой докторский этап: я работал на кафедре физики атмосферы над GNSS-зондированием ионосферы. Ей предшествовали языковая подготовка в Институте русского языка и культуры МГУ (2018–2019) и магистратура физического факультета по физике (2019–2021), после чего я перешёл в докторантуру. Докторская диссертация «Модели BDGIM и NeQuickG и сверхширокополосные сигналы GNSS в задаче оценки параметров ионосферы» находится на стыке оперативных ионосферных моделей и обработки широкополосных сигналов GNSS. По данным физического факультета, я стал первым выпускником-докторантом по этому направлению за более чем десятилетие.
 

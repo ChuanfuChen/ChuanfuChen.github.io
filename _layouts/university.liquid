@@ -1,0 +1,177 @@
+---
+layout: default
+---
+{%- assign lang = page.lang | default: site.lang | default: 'en' -%}
+{%- assign d = site.data.msu[lang] -%}
+{%- unless d -%}{%- assign d = site.data.msu.en -%}{%- endunless -%}
+
+<div class="msu-page">
+  <style type="text/css">
+    .msu-page { max-width: 62rem; margin: 0 auto; }
+    .msu-page figure { margin: 0; }
+    .msu-hero { margin-bottom: 2.4rem; }
+    .msu-hero video { width: 100%; height: auto; display: block; border-radius: 12px; background: #000; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18); }
+    .msu-hero figcaption, .msu-fig figcaption, .msu-wide figcaption { font-size: 0.8rem; line-height: 1.5; color: var(--global-text-color-light); margin-top: 0.6rem; }
+    .msu-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--global-theme-color); margin-bottom: 0.55rem; }
+    .msu-page h1.msu-title { font-size: clamp(1.85rem, 4.2vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; font-weight: 700; margin: 0 0 0.7rem; }
+    .msu-desc { font-size: 1.02rem; line-height: 1.6; color: var(--global-text-color-light); max-width: 44rem; margin: 0 0 2rem; }
+    .msu-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); border: 1px solid var(--global-divider-color); border-radius: 12px; overflow: hidden; margin: 0 0 2.4rem; background: var(--global-card-bg-color); }
+    .msu-stat { padding: 1rem 1.15rem; border-right: 1px solid var(--global-divider-color); }
+    .msu-stat:last-child { border-right: 0; }
+    .msu-stat b { display: block; font-size: 1.45rem; line-height: 1.15; font-weight: 650; letter-spacing: -0.01em; }
+    .msu-stat span { display: block; font-size: 0.76rem; line-height: 1.45; color: var(--global-text-color-light); margin-top: 0.3rem; }
+    .msu-lead { font-size: 1.1rem; line-height: 1.75; margin: 0 0 3rem; padding-left: 1.15rem; border-left: 3px solid var(--global-theme-color); }
+    .msu-section { margin: 0 0 3.2rem; }
+    .msu-kicker { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--global-text-color-light); margin-bottom: 0.3rem; }
+    .msu-page h2.msu-h2 { font-size: 1.45rem; font-weight: 650; letter-spacing: -0.01em; margin: 0 0 1.1rem; padding-bottom: 0.55rem; border-bottom: 1px solid var(--global-divider-color); }
+    .msu-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.2rem; align-items: start; }
+    .msu-grid > div > p { line-height: 1.75; }
+    .msu-fig img { width: 100%; height: auto; display: block; border-radius: 10px; }
+    .msu-grid--personal { grid-template-columns: 1.3fr 0.7fr; }
+    .msu-grid--building { grid-template-columns: 0.78fr 1.22fr; }
+    .msu-facts { list-style: none; padding: 0; margin: 1.3rem 0 0; }
+    .msu-facts li { display: grid; grid-template-columns: minmax(6rem, max-content) 1fr; gap: 0.8rem; padding: 0.55rem 0; border-top: 1px solid var(--global-divider-color); font-size: 0.92rem; line-height: 1.55; }
+    .msu-facts li strong { font-weight: 600; }
+    .msu-timeline { list-style: none; margin: 1.4rem 0 0; padding: 0 0 0 1.1rem; border-left: 1px solid var(--global-divider-color); }
+    .msu-timeline li { position: relative; padding: 0 0 1.2rem 1.1rem; }
+    .msu-timeline li:last-child { padding-bottom: 0; }
+    .msu-timeline li::before { content: ""; position: absolute; left: -1.45rem; top: 0.5rem; width: 7px; height: 7px; border-radius: 50%; background: var(--global-theme-color); }
+    .msu-timeline .period { display: block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; color: var(--global-theme-color); }
+    .msu-timeline .what { display: block; font-size: 0.95rem; margin-top: 0.12rem; }
+    .msu-timeline .note { display: block; font-size: 0.85rem; line-height: 1.55; color: var(--global-text-color-light); margin-top: 0.12rem; }
+    .msu-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0.9rem; margin-top: 0.4rem; }
+    .msu-card { display: block; padding: 0.95rem 1.05rem; border: 1px solid var(--global-divider-color); border-radius: 10px; background: var(--global-card-bg-color); color: inherit; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .msu-card:hover { border-color: var(--global-theme-color); transform: translateY(-1px); text-decoration: none; color: inherit; }
+    .msu-card strong { display: block; font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .msu-card span { font-size: 0.8rem; line-height: 1.5; color: var(--global-text-color-light); }
+    .msu-wide img { width: 100%; height: auto; display: block; border-radius: 12px; }
+    .msu-note { font-size: 0.78rem; line-height: 1.65; color: var(--global-text-color-light); border-top: 1px solid var(--global-divider-color); margin-top: 2.6rem; padding-top: 0.9rem; }
+    @media (max-width: 768px) {
+      .msu-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+      .msu-stat { border-right: 0; border-bottom: 1px solid var(--global-divider-color); }
+      .msu-stat:last-child { border-bottom: 0; }
+      .msu-facts li { grid-template-columns: 1fr; gap: 0.15rem; }
+    }
+  </style>
+
+  {%- if d.hero_caption and page.hero_video != false %}
+    <figure class="msu-hero">
+      <video
+        src="{{ '/assets/video/msu-flyover-2017.mp4' | relative_url }}"
+        poster="{{ '/assets/img/msu/msu-poster.jpg' | relative_url }}"
+        width="1920"
+        height="1080"
+        controls
+        muted
+        loop
+        playsinline
+        preload="none"
+        aria-label="{{ d.title }}"
+      ></video>
+      <figcaption>{{ d.hero_caption }}</figcaption>
+    </figure>
+  {%- endif %}
+
+  <header class="msu-head">
+    <p class="msu-eyebrow">{{ d.eyebrow }}</p>
+    <h1 class="msu-title">{{ d.title }}</h1>
+    <p class="msu-desc">{{ d.description }}</p>
+  </header>
+
+  <div class="msu-stats">
+    {%- for s in d.stats %}
+      <div class="msu-stat">
+        <b>{{ s.value }}</b>
+        <span>{{ s.label }}</span>
+      </div>
+    {%- endfor %}
+  </div>
+
+  <p class="msu-lead">{{ d.lead }}</p>
+
+  <section class="msu-section" id="history">
+    <p class="msu-kicker">{{ d.history.kicker }}</p>
+    <h2 class="msu-h2">{{ d.history.title }}</h2>
+    <div class="msu-grid">
+      <div>
+        {%- for p in d.history.paragraphs %}
+          {{ p | markdownify }}
+        {%- endfor %}
+      </div>
+      <figure class="msu-fig">
+        <img src="{{ d.history.figure.src | relative_url }}" alt="{{ d.history.figure.caption }}" loading="lazy">
+        <figcaption>{{ d.history.figure.caption }}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="msu-section" id="building">
+    <p class="msu-kicker">{{ d.building.kicker }}</p>
+    <h2 class="msu-h2">{{ d.building.title }}</h2>
+    <div class="msu-grid msu-grid--building">
+      <figure class="msu-fig">
+        <img src="{{ d.building.figure.src | relative_url }}" alt="{{ d.building.figure.caption }}" loading="lazy">
+        <figcaption>{{ d.building.figure.caption }}</figcaption>
+      </figure>
+      <div>
+        {%- for p in d.building.paragraphs %}
+          {{ p | markdownify }}
+        {%- endfor %}
+        <ul class="msu-facts">
+          {%- for f in d.building.facts %}
+            <li><strong>{{ f.label }}</strong><span>{{ f.value }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="msu-section" id="personal">
+    <p class="msu-kicker">{{ d.personal.kicker }}</p>
+    <h2 class="msu-h2">{{ d.personal.title }}</h2>
+    <div class="msu-grid msu-grid--personal">
+      <div>
+        {%- for p in d.personal.paragraphs %}
+          {{ p | markdownify }}
+        {%- endfor %}
+        <ul class="msu-timeline">
+          {%- for t in d.personal.timeline %}
+            <li>
+              <span class="period">{{ t.period }}</span>
+              <span class="what">{{ t.what }}</span>
+              {%- if t.note %}<span class="note">{{ t.note }}</span>{%- endif %}
+            </li>
+          {%- endfor %}
+        </ul>
+        {%- if d.personal.links %}
+          <p class="mt-4 mb-0">{{ d.personal.links | markdownify }}</p>
+        {%- endif %}
+      </div>
+      {%- if d.personal.figure %}
+        <figure class="msu-fig">
+          <img src="{{ d.personal.figure.src | relative_url }}" alt="{{ d.personal.figure.caption }}" loading="lazy">
+          <figcaption>{{ d.personal.figure.caption }}</figcaption>
+        </figure>
+      {%- endif %}
+    </div>
+  </section>
+
+  <section class="msu-section" id="links">
+    <h2 class="msu-h2">{{ d.links.title }}</h2>
+    <div class="msu-cards">
+      {%- for l in d.links.items %}
+        <a class="msu-card" href="{{ l.url }}" target="_blank" rel="noopener noreferrer">
+          <strong>{{ l.label }}</strong>
+          <span>{{ l.note }}</span>
+        </a>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <figure class="msu-wide">
+    <img src="{{ d.closing.src | relative_url }}" alt="{{ d.closing.caption }}" loading="lazy">
+    <figcaption>{{ d.closing.caption }}</figcaption>
+  </figure>
+
+  <p class="msu-note">{{ d.disclaimer }}</p>
+</div>

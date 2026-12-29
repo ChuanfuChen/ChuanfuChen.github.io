@@ -17,7 +17,7 @@ profiles:
     more_info: >
       <p style="display:block;margin:2px 0"><strong>Dr. Chuanfu Chen</strong></p>
       <p style="display:block;margin:2px 0">Ph.D. in Physics and Mathematics</p>
-      <p style="display:block;margin:2px 0">Dalian Maritime University · Lomonosov MSU</p>
+      <p style="display:block;margin:2px 0">Dalian Maritime University · <a href="/msu/">Lomonosov MSU</a></p>
   - align: left
     image: Padokhin_A_M.png
     alt: "Artem M. Padokhin"

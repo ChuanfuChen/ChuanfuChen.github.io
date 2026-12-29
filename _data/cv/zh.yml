@@ -10,7 +10,7 @@ identity:
     - 物理数学博士
     - 副教授
     - 大连海事大学
-  note: 莫斯科国立大学 · 俄罗斯第一 · QS 94 · 诺贝尔奖得主 13 位
+  note: '<a href="/zh/msu/">莫斯科国立大学</a> · 俄罗斯排名第一 · QS 105（2026） · 诺贝尔奖得主 13 位'
   contacts:
     - label: 手机
       icon: fa-solid fa-phone
@@ -69,15 +69,18 @@ sections:
         org: 罗蒙诺索夫莫斯科国立大学，物理系
         note: 大气与气候科学
         logo: msu
+        url: /zh/msu/
       - period: "2019.09 — 2021.06"
         role: 物理学硕士
         org: 罗蒙诺索夫莫斯科国立大学，物理系
         note: 大气与气候科学
         logo: msu
+        url: /zh/msu/
       - period: "2018.03 — 2019.06"
         role: 俄语
         org: 罗蒙诺索夫莫斯科国立大学，俄罗斯语言与文化研究所
         logo: msu-irlc
+        url: /zh/msu/
       - period: "2013.09 — 2017.06"
         role: 工学学士
         org: 上海海事大学，商船学院
@@ -115,18 +118,21 @@ sections:
         role: 初级研究员（兼职）
         org: 莫斯科国立大学，物理系
         logo: msu
+        url: /zh/msu/
       - period: "2025.09 — 2026.08"
         role: 初级研究员
         org: 莫斯科国立大学物理系
         note: >-
           与 Victor I. Zakharov 教授合作研究电离层物理与卫星导航应用。
         logo: msu
+        url: /zh/msu/
       - period: "2024.09 — 2025.06"
         role: 科研助理（兼职）
         org: 莫斯科国立大学物理系
         note: >-
           在 Artem M. Padokhin 教授指导下研究大气与电离层物理。
         logo: msu
+        url: /zh/msu/
       - period: "2023.05 — 2024.10"
         role: 专家顾问
         org: 华为俄罗斯研究院
@@ -138,6 +144,7 @@ sections:
         org: 莫斯科国立大学物理系
         note: 讲授《力学实验》。
         logo: msu
+        url: /zh/msu/
       - period: "2021.09 — 2022.06"
         role: 助理教授
         org: 莫斯科国立大学物理系
@@ -145,6 +152,7 @@ sections:
           讲授《环境遥感物理基础》。参与课程教学体系建设与教学材料编写，课程材料获俄罗斯
           科学院专家“优秀”评价。
         logo: msu
+        url: /zh/msu/
   - id: appointments
     title: 专业任职
     icon: fa-solid fa-user-tie

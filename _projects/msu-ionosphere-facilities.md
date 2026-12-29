@@ -10,7 +10,7 @@ hide_description: true
 
 <p style="text-align:right" class="proj-lang-nav"><a href="#top">English</a> · <a href="#chinese">中文</a> · <a href="#russian">Русский</a></p>
 
-The ionospheric research of the Chair of Atmospheric Physics at the **Faculty of Physics, Lomonosov Moscow State University (MSU)**, relies on two shared radio-engineering complexes. Both are public records in the **ISTINA** research-information system and were used by the chair's projects — including the state-assignment program and the RSF/RFBR grants described in this gallery — and by me during my doctoral and junior-researcher years. They are departmental infrastructure: I used them as a researcher; I did not build or lead them.
+The ionospheric research of the Chair of Atmospheric Physics at the **Faculty of Physics, [Lomonosov Moscow State University](/msu/) (MSU)**, relies on two shared radio-engineering complexes. Both are public records in the **ISTINA** research-information system and were used by the chair's projects — including the state-assignment program and the RSF/RFBR grants described in this gallery — and by me during my doctoral and junior-researcher years. They are departmental infrastructure: I used them as a researcher; I did not build or lead them.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
@@ -62,7 +62,7 @@ The research programs that operate this infrastructure are documented on the [MS
 
 ## 中文 {#chinese}
 
-莫斯科国立大学（МГУ）**物理系大气物理教研室**的电离层研究依托两套共享无线电设备综合体。二者在 **ISTINA** 科研信息系统中均有公开记录，服务于教研室的国家任务以及本展厅介绍的 RSF/RFBR 基金项目，我在博士与初级研究员阶段也使用过。它们属于教研室的公共科研平台：我是使用者，而非研制者或负责人。
+[莫斯科国立大学](/zh/msu/)（МГУ）**物理系大气物理教研室**的电离层研究依托两套共享无线电设备综合体。二者在 **ISTINA** 科研信息系统中均有公开记录，服务于教研室的国家任务以及本展厅介绍的 RSF/RFBR 基金项目，我在博士与初级研究员阶段也使用过。它们属于教研室的公共科研平台：我是使用者，而非研制者或负责人。
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
@@ -114,7 +114,7 @@ The research programs that operate this infrastructure are documented on the [MS
 
 ## Русский {#russian}
 
-Ионосферные исследования **кафедры физики атмосферы физического факультета МГУ** опираются на два общих радиотехнических комплекса. Оба они есть в публичной системе **ИСТИНА** и использовались проектами кафедры — государственным заданием и грантами РНФ/РФФИ, описанными в этой галерее, — а также мной в докторантуре и на должностях младшего научного сотрудника. Это кафедральная инфраструктура: я использовал её как исследователь, а не создавал и не руководил ею.
+Ионосферные исследования **кафедры физики атмосферы физического факультета [МГУ](/ru/msu/)** опираются на два общих радиотехнических комплекса. Оба они есть в публичной системе **ИСТИНА** и использовались проектами кафедры — государственным заданием и грантами РНФ/РФФИ, описанными в этой галерее, — а также мной в докторантуре и на должностях младшего научного сотрудника. Это кафедральная инфраструктура: я использовал её как исследователь, а не создавал и не руководил ею.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">

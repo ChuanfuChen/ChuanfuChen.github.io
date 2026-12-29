@@ -16,7 +16,7 @@ This is a focused note from the research and learning archive.
 
 > **One idea:** Maritime engineering gave me a practical language for navigation systems before I began studying the ionosphere that affects them.
 
-I graduated from Shanghai Maritime University in 2017 with a bachelor’s degree in marine engineering. The university environment was closely connected to shipping, navigation and maritime technology. That context made GNSS feel like more than an abstract satellite topic: it was part of a larger navigation system involving vessels, ports, communication and safety. Soon afterward, I moved toward Moscow State University and Russian-language training.
+I graduated from Shanghai Maritime University in 2017 with a bachelor’s degree in marine engineering. The university environment was closely connected to shipping, navigation and maritime technology. That context made GNSS feel like more than an abstract satellite topic: it was part of a larger navigation system involving vessels, ports, communication and safety. Soon afterward, I moved toward [Moscow State University](/msu/) and Russian-language training.
 
 ## Why it matters
 

@@ -16,7 +16,7 @@ This is a focused note from the research and learning archive.
 
 > **One idea:** A research career can be multi-site when collaboration and shared questions remain stable.
 
-From 2025, I continued at Lomonosov Moscow State University as a junior researcher, working with Victor Zakharov on ionospheric and global satellite-navigation applications. At the same time, I was preparing for a faculty position at Dalian Maritime University. The continuity came from a shared research programme: ionospheric modeling, GNSS observations and space-weather diagnostics.
+From 2025, I continued at [Lomonosov Moscow State University](/msu/) as a junior researcher, working with Victor Zakharov on ionospheric and global satellite-navigation applications. At the same time, I was preparing for a faculty position at Dalian Maritime University. The continuity came from a shared research programme: ionospheric modeling, GNSS observations and space-weather diagnostics.
 
 ## Why it matters
 

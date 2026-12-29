@@ -16,7 +16,7 @@ This is a focused note from the research and learning archive.
 
 > **One idea:** I chose ionospheric modeling because it connects physics, data, satellite navigation and practical error correction in one problem.
 
-In September 2019, I began the M.Sc. program at the Faculty of Physics of Lomonosov Moscow State University, later continuing into the doctoral program in atmospheric and climate sciences. Ionospheric modeling was attractive because it is inherently interdisciplinary: it requires plasma physics, geomagnetism, signal propagation, statistics and computation. It also has a clear observational basis in GNSS measurements.
+In September 2019, I began the M.Sc. program at the Faculty of Physics of [Lomonosov Moscow State University](/msu/), later continuing into the doctoral program in atmospheric and climate sciences. Ionospheric modeling was attractive because it is inherently interdisciplinary: it requires plasma physics, geomagnetism, signal propagation, statistics and computation. It also has a clear observational basis in GNSS measurements.
 
 ## Why it matters
 

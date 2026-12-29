@@ -1,0 +1,131 @@
+# Moscow State University — English page content.
+# Rendered by _layouts/university.liquid; the page itself is _pages/msu.md.
+# Keep the keys identical in zh.yml and ru.yml.
+
+eyebrow: "Lomonosov Moscow State University"
+title: "Moscow State University"
+description: "Founded in 1755, the oldest university in Russia — and the place where I spent seven years of graduate study."
+hero_caption: "Flying over the Main Building and the Sparrow Hills campus, Moscow, 2017. Footage: Vecteezy."
+
+stats:
+  - value: "1755"
+    label: "Founded by imperial decree, on Tatiana Day"
+  - value: "43 + 15"
+    label: "Faculties and research institutes"
+  - value: "≈ 40,000"
+    label: "Students, plus 7,000 doctoral researchers"
+  - value: "240 m"
+    label: "Main Building, completed 1953"
+
+lead: >-
+  MSU is the oldest university in Russia: founded in January 1755 by a decree of Empress Elizabeth, on a plan
+  written by Mikhail Lomonosov and carried to the Empress by Ivan Shuvalov. It is a public research university
+  with 43 faculties, 15 research institutes and more than 300 departments, around 40,000 students and 5,000
+  academic staff — and it remains the highest-placed Russian university in the QS World University Rankings
+  (105th in the 2026 edition).
+
+history:
+  kicker: "1755"
+  title: "A university written by Lomonosov"
+  paragraphs:
+    - >-
+      On 23 January 1755 — 12 January on the old calendar, the feast of Saint Tatiana — Empress Elizabeth signed
+      the decree that created the university together with two grammar schools attached to it. The project was
+      drafted by Mikhail Lomonosov and presented by Ivan Shuvalov; the university opened with three faculties
+      (philosophy, law, medicine), ten chairs and thirty state-funded students. Classes began that April, and MSU
+      has celebrated its birthday on Tatiana Day ever since.
+    - >-
+      The first lectures were given in a building on Red Square; the university later moved to Mokhovaya Street,
+      where the humanities still work in the 18th-century building by Matvey Kazakov — journalism, psychology and
+      the Institute of Asian and African Countries.
+    - >-
+      In 1953 most of the faculties moved to Sparrow Hills in the south-west of Moscow, into a campus built for
+      the university after the war: physics, chemistry, biology, geography, geology, mechanics and mathematics.
+      The city has long since closed in around it, but the view from the hill — the Moskva River, the Luzhniki
+      stadium, the towers of Moscow City — is still the one the students saw seventy years ago.
+    - >-
+      Its alumni and staff include Anton Chekhov, Boris Pasternak and Ivan Turgenev, physicists Andrei Sakharov
+      and Vitaly Ginzburg, mathematicians Andrey Kolmogorov and Vladimir Arnold. Thirteen Nobel laureates, six
+      Fields medallists and one Turing Award winner have been affiliated with the university.
+  figure:
+    src: "/assets/img/msu/msu-monument.jpg"
+    caption: "The bronze Lomonosov in front of the Main Building — the founder's name has been part of the university's own since 1940."
+
+building:
+  kicker: "1949—1953"
+  title: "The building on the hill"
+  paragraphs:
+    - >-
+      The Main Building went up between 1949 and 1953 to a design by Lev Rudnev's team, after Boris Iofan's
+      original project was set aside; the sculpture on the façades came from Vera Mukhina's workshop. It is the
+      tallest of the seven Stalinist skyscrapers raised around Moscow after the war, and it was the tallest
+      building in Europe until 1990.
+  facts:
+    - label: "Height"
+      value: "239.5 m to the top of the spire; 32 storeys, 36 with the technical levels."
+    - label: "Volume"
+      value: "1.37 million m³ of enclosed space."
+    - label: "Inside"
+      value: "Mechanics and mathematics, geology and geography; the Museum of Earth Sciences; the university library; a 1,500-seat assembly hall."
+    - label: "Wings"
+      value: "5,754 student rooms and 184 apartments for staff."
+    - label: "Architects"
+      value: "L. Rudnev, S. Chernyshev, P. Abrosimov, A. Khryakov; engineer V. Nasonov."
+  figure:
+    src: "/assets/img/msu/msu-aerial.jpg"
+    caption: "The Main Building and the Sparrow Hills campus from the air: the central tower, the wings with their dormitories, and the park that surrounds them."
+
+personal:
+  kicker: "2018—2024"
+  title: "Seven years on the same hill"
+  paragraphs:
+    - >-
+      I arrived in 2018 for a year of Russian at the Institute of Russian Language and Culture, stayed for a
+      master's degree in physics, and defended my doctoral thesis at the Faculty of Physics in September 2024.
+      The Chair of Atmospheric Physics, where I worked under Prof. Artem M. Padokhin, sits beside the Main
+      Building; my doctoral work on ionospheric modelling and GNSS corrections was done there.
+  timeline:
+    - period: "2018.03 – 2019.06"
+      what: "Institute of Russian Language and Culture"
+      note: "A year of Russian, before the physics programme."
+    - period: "2019.09 – 2021.06"
+      what: "MSc in Physics, Faculty of Physics"
+      note: "Atmospheric and climate sciences."
+    - period: "2021.10 – 2024.09"
+      what: "PhD in Physics and Mathematics, Chair of Atmospheric Physics"
+      note: "Ionospheric modelling for GNSS; thesis defence in September 2024."
+    - period: "since 2025.09"
+      what: "Junior Researcher, Faculty of Physics"
+      note: "Part-time since 2026."
+  figure:
+    src: "/assets/img/msu/msu-obelisk.jpg"
+    caption: "The obelisk on the esplanade, a few steps from the Faculty of Physics."
+  links: "More on this site: [CV](/cv/) · [the people I worked with](/people/) · [MSU projects in the gallery](/projects/)."
+
+links:
+  title: "Where to read more"
+  items:
+    - label: "Official site"
+      url: "https://www.msu.ru/"
+      note: "msu.ru — news, admissions, structure (in Russian)."
+    - label: "Official site, English"
+      url: "https://www.msu.ru/en/"
+      note: "The same site in English."
+    - label: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Moscow_State_University"
+      note: "History, campus, notable alumni — with references."
+    - label: "Faculty of Physics"
+      url: "https://phys.msu.ru/"
+      note: "The faculty where I studied and taught."
+    - label: "Chair of Atmospheric Physics"
+      url: "http://atmosphere.phys.msu.ru/"
+      note: "My department: staff, seminars, instruments."
+
+closing:
+  src: "/assets/img/msu/msu-dusk.jpg"
+  caption: "The Main Building and its wings at dusk, seen from the south-west."
+
+disclaimer: >-
+  This is a personal introduction on my own site, not an official MSU page. Figures follow the university's
+  published material and Wikipedia; photographs are stock images and the flyover footage is licensed from
+  Vecteezy. For anything official, use msu.ru.

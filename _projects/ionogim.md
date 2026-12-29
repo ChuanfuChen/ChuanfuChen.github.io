@@ -87,7 +87,7 @@ Stage 1 is the inversion core, and it is deliberately narrow: it consumes an exi
 
 ## Lineage and citation
 
-The method follows the phase-difference GIM line of work of Artem Padokhin and co-authors at Moscow State University. `ionogim` itself is a clean-room implementation: no file, comment block, identifier scheme or code layout is copied from [MosGIM2](https://github.com/PadArt/mosgim2) (MIT) or [tec-suite](https://github.com/gnss-lab/tec-suite) (GPL v3), and no code from either is bundled or linked.
+The method follows the phase-difference GIM line of work of Artem Padokhin and co-authors at [Moscow State University](/msu/). `ionogim` itself is a clean-room implementation: no file, comment block, identifier scheme or code layout is copied from [MosGIM2](https://github.com/PadArt/mosgim2) (MIT) or [tec-suite](https://github.com/gnss-lab/tec-suite) (GPL v3), and no code from either is bundled or linked.
 
 If you use it in research, cite the underlying paper and acknowledge the reference projects:
 
@@ -179,7 +179,7 @@ result = pipe.run("examples/synthetic_demo.csv", out_dir="results/")
 
 ### 来源与引用
 
-方法沿用的是莫斯科国立大学 Artem Padokhin 及其合作者的相位差分 GIM 路线。`ionogim` 本身是净室实现：没有从 [MosGIM2](https://github.com/PadArt/mosgim2)（MIT）或 [tec-suite](https://github.com/gnss-lab/tec-suite)（GPL v3）复制任何文件、注释、命名体系或代码布局，也没有打包或链接其中任何代码。
+方法沿用的是[莫斯科国立大学](/zh/msu/) Artem Padokhin 及其合作者的相位差分 GIM 路线。`ionogim` 本身是净室实现：没有从 [MosGIM2](https://github.com/PadArt/mosgim2)（MIT）或 [tec-suite](https://github.com/gnss-lab/tec-suite)（GPL v3）复制任何文件、注释、命名体系或代码布局，也没有打包或链接其中任何代码。
 
 科研使用时请引用方法原文，并致谢上述参考项目：
 
@@ -271,7 +271,7 @@ result = pipe.run("examples/synthetic_demo.csv", out_dir="results/")
 
 ### Происхождение и ссылка
 
-Метод следует линии работ по фазовым разностям GIM Артёма Падохина и соавторов из Московского государственного университета. Сам `ionogim` — реализация с чистого листа: ни один файл, комментарий, схема идентификаторов или компоновка кода не скопированы из [MosGIM2](https://github.com/PadArt/mosgim2) (MIT) или [tec-suite](https://github.com/gnss-lab/tec-suite) (GPL v3), и код ни одного из них не включён и не подключён.
+Метод следует линии работ по фазовым разностям GIM Артёма Падохина и соавторов из [Московского государственного университета](/ru/msu/). Сам `ionogim` — реализация с чистого листа: ни один файл, комментарий, схема идентификаторов или компоновка кода не скопированы из [MosGIM2](https://github.com/PadArt/mosgim2) (MIT) или [tec-suite](https://github.com/gnss-lab/tec-suite) (GPL v3), и код ни одного из них не включён и не подключён.
 
 Если вы используете его в исследованиях, процитируйте исходную статью и поблагодарите референсные проекты:
 

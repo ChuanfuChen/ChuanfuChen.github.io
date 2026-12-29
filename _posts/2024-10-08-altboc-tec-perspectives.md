@@ -17,7 +17,7 @@ This is a focused note from the research and learning archive.
 
 > **One idea:** A wider-band signal can improve TEC estimation only if its modulation, tracking and observable combinations are understood correctly.
 
-My 2024 Sensors paper, with colleagues from Moscow State University (MSU) and ISTP SB RAS, examined Galileo E5 and BeiDou B2 AltBOC signals and their perspectives for ionospheric TEC studies. AltBOC is attractive because its wider bandwidth and specific modulation structure can affect code noise, multipath and signal combining. The paper treated the signal not as a black box but as a measurement system with its own strengths and complications.
+My 2024 Sensors paper, with colleagues from [Moscow State University](/msu/) (MSU) and ISTP SB RAS, examined Galileo E5 and BeiDou B2 AltBOC signals and their perspectives for ionospheric TEC studies. AltBOC is attractive because its wider bandwidth and specific modulation structure can affect code noise, multipath and signal combining. The paper treated the signal not as a black box but as a measurement system with its own strengths and complications.
 
 ## Why it matters
 

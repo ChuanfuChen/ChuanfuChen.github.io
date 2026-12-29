@@ -97,7 +97,13 @@ layout: default
                         <div class="cv-item-role">{{ item.role }}</div>
                       {% endif %}
                       {% if item.org %}
-                        <div class="cv-item-org">{{ item.org }}</div>
+                        <div class="cv-item-org">
+                          {%- if item.url -%}
+                            <a href="{{ item.url | relative_url }}">{{ item.org }}</a>
+                          {%- else -%}
+                            {{ item.org }}
+                          {%- endif -%}
+                        </div>
                       {% endif %}
                       {% if item.note %}
                         <div class="cv-item-note">{{ item.note }}</div>

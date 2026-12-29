@@ -11,7 +11,7 @@ identity:
     - PhD in Physics & Mathematics
     - Associate Professor
     - Dalian Maritime University
-  note: Lomonosov Moscow State University — No. 1 in Russia · QS 94 · 13 Nobel laureates
+  note: '<a href="/msu/">Lomonosov Moscow State University</a> — highest-ranked in Russia · QS 105 (2026) · 13 Nobel laureates'
   contacts:
     - label: Phone
       icon: fa-solid fa-phone
@@ -75,15 +75,18 @@ sections:
         org: Lomonosov Moscow State University, Faculty of Physics
         note: Atmospheric and Climate Sciences
         logo: msu
+        url: /msu/
       - period: "2019.09 – 2021.06"
         role: MSc in Physics
         org: Lomonosov Moscow State University, Faculty of Physics
         note: Atmospheric and Climate Sciences
         logo: msu
+        url: /msu/
       - period: "2018.03 – 2019.06"
         role: Russian language studies
         org: Lomonosov Moscow State University, Institute of Russian Language and Culture
         logo: msu-irlc
+        url: /msu/
       - period: "2013.09 – 2017.06"
         role: BEng in Marine Engineering
         org: Shanghai Maritime University, Merchant Marine College
@@ -126,18 +129,21 @@ sections:
         role: Junior Researcher (part-time)
         org: Lomonosov Moscow State University, Faculty of Physics
         logo: msu
+        url: /msu/
       - period: "2025.09 – 2026.08"
         role: Junior Researcher
         org: Lomonosov Moscow State University, Faculty of Physics
         note: >-
           Studied ionospheric physics and GNSS applications with Prof. Victor I. Zakharov.
         logo: msu
+        url: /msu/
       - period: "2024.09 – 2025.06"
         role: Research Assistant (part-time)
         org: Lomonosov Moscow State University, Faculty of Physics
         note: >-
           Studied atmospheric and ionospheric physics with Prof. Artem M. Padokhin.
         logo: msu
+        url: /msu/
       - period: "2023.05 – 2024.10"
         role: Expert Consultant
         org: Huawei Russia Research Institute
@@ -150,6 +156,7 @@ sections:
         org: Lomonosov Moscow State University, Faculty of Physics
         note: Taught Mechanics Laboratory.
         logo: msu
+        url: /msu/
       - period: "2021.09 – 2022.06"
         role: Assistant Professor
         org: Lomonosov Moscow State University, Faculty of Physics
@@ -157,6 +164,7 @@ sections:
           Taught Physical Foundations of Environmental Remote Sensing and co-developed
           course materials rated “Excellent” by a Russian Academy of Sciences reviewer.
         logo: msu
+        url: /msu/
   - id: appointments
     title: Professional Appointments
     icon: fa-solid fa-user-tie

@@ -17,7 +17,7 @@ profiles:
     more_info: >
       <p style="display:block;margin:2px 0"><strong>Чэнь Чуаньфу</strong></p>
       <p style="display:block;margin:2px 0">Кандидат физико-математических наук</p>
-      <p style="display:block;margin:2px 0">Даляньский морской университет · МГУ</p>
+      <p style="display:block;margin:2px 0">Даляньский морской университет · <a href="/ru/msu/">МГУ</a></p>
   - align: left
     image: Padokhin_A_M.png
     alt: "Артём М. Падохин"

@@ -10,7 +10,7 @@ hide_description: true
 
 <p style="text-align:right" class="proj-lang-nav"><a href="#top">English</a> · <a href="#chinese">中文</a> · <a href="#russian">Русский</a></p>
 
-**Studying the spatiotemporal structure and dynamics of the atmosphere by tomographic methods** is a long-running state-assignment research program (госзадание, no. **122052000072-5**; CITIS no. 122052000072-5) of the Ministry of Science and Higher Education of the Russian Federation, executed at the Chair of Atmospheric Physics of the Faculty of Physics, Lomonosov Moscow State University, from 1 January 2004 to 31 December 2028. It applies satellite tomography and remote sensing to the upper atmosphere and ionosphere: electron-density irregularities, the generation and dissipation of plasma structures, wave processes, global TEC/GEC mapping, and the effect of natural and artificial disturbances on GNSS and positioning.
+**Studying the spatiotemporal structure and dynamics of the atmosphere by tomographic methods** is a long-running state-assignment research program (госзадание, no. **122052000072-5**; CITIS no. 122052000072-5) of the Ministry of Science and Higher Education of the Russian Federation, executed at the Chair of Atmospheric Physics of the Faculty of Physics, [Lomonosov Moscow State University](/msu/), from 1 January 2004 to 31 December 2028. It applies satellite tomography and remote sensing to the upper atmosphere and ionosphere: electron-density irregularities, the generation and dissipation of plasma structures, wave processes, global TEC/GEC mapping, and the effect of natural and artificial disturbances on GNSS and positioning.
 
 I contributed as a researcher during my doctoral studies (2021–2024) and in the junior-researcher appointments that followed. The program is the umbrella under which the chair's radio-tomography equipment and its GNSS/radio-sounding data are operated; the two shared instrument complexes are described on the separate [Research infrastructure](/projects/msu-ionosphere-facilities/) page. I joined a program that predates my arrival by many years, so my role was a contribution to the current research cycle rather than the construction of the program or its instruments.
 
@@ -63,7 +63,7 @@ I contributed as a researcher during my doctoral studies (2021–2024) and in th
 
 ## 中文 {#chinese}
 
-**《利用断层成像方法研究大气的时空结构与动力学》**是俄罗斯科学与高等教育部的长期国家任务科研项目（госзадание，编号 **122052000072-5**；CITIS 编号相同），由莫斯科国立大学物理系大气物理教研室承担，执行期为 2004 年 1 月 1 日至 2028 年 12 月 31 日。项目用卫星层析与遥感方法研究高层大气和电离层：电子密度不均匀体、等离子体结构的产生与耗散、波动过程、全球 TEC/GEC 制图，以及自然与人工扰动对 GNSS 和定位的影响。
+**《利用断层成像方法研究大气的时空结构与动力学》**是俄罗斯科学与高等教育部的长期国家任务科研项目（госзадание，编号 **122052000072-5**；CITIS 编号相同），由[莫斯科国立大学](/zh/msu/)物理系大气物理教研室承担，执行期为 2004 年 1 月 1 日至 2028 年 12 月 31 日。项目用卫星层析与遥感方法研究高层大气和电离层：电子密度不均匀体、等离子体结构的产生与耗散、波动过程、全球 TEC/GEC 制图，以及自然与人工扰动对 GNSS 和定位的影响。
 
 我在博士阶段（2021–2024）及随后的初级研究员岗位上作为研究人员参与。该项目是教研室无线电层析设备与 GNSS/无线电探测数据运行的总框架；两台共享仪器综合体另见[科研平台](/projects/msu-ionosphere-facilities/)页面。该项目在我到任前已长期运行，因此我的工作是参与当前研究周期，而非创建项目或研制设备。
 
@@ -116,7 +116,7 @@ I contributed as a researcher during my doctoral studies (2021–2024) and in th
 
 ## Русский {#russian}
 
-**«Исследование пространственно-временной структуры и динамики атмосферы томографическими методами»** — долгосрочная научно-исследовательская программа государственного задания (госзадание, № **122052000072-5**; номер ЦИТИС 122052000072-5) Министерства науки и высшего образования РФ, выполняемая на кафедре физики атмосферы физического факультета МГУ с 1 января 2004 г. по 31 декабря 2028 г. Программа применяет спутниковую томографию и дистанционное зондирование к верхней атмосфере и ионосфере: неоднородности электронной плотности, генерация и диссипация плазменных структур, волновые процессы, глобальное картирование TEC/GEC, влияние естественных и искусственных возмущений на GNSS и позиционирование.
+**«Исследование пространственно-временной структуры и динамики атмосферы томографическими методами»** — долгосрочная научно-исследовательская программа государственного задания (госзадание, № **122052000072-5**; номер ЦИТИС 122052000072-5) Министерства науки и высшего образования РФ, выполняемая на кафедре физики атмосферы физического факультета [МГУ](/ru/msu/) с 1 января 2004 г. по 31 декабря 2028 г. Программа применяет спутниковую томографию и дистанционное зондирование к верхней атмосфере и ионосфере: неоднородности электронной плотности, генерация и диссипация плазменных структур, волновые процессы, глобальное картирование TEC/GEC, влияние естественных и искусственных возмущений на GNSS и позиционирование.
 
 Я работал исследователем в период докторантуры (2021–2024), а затем занимал должности младшего научного сотрудника. Программа является общей рамкой для радио-томографических комплексов кафедры и данных GNSS/радиозондирования; два общих приборных комплекса описаны на отдельной странице [«Научная инфраструктура»](/projects/msu-ionosphere-facilities/). Программа существовала задолго до моего прихода, поэтому мой вклад относится к текущему циклу исследований, а не к созданию программы или приборов.
 

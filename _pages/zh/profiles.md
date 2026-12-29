@@ -17,7 +17,7 @@ profiles:
     more_info: >
       <p style="display:block;margin:2px 0"><strong>陈川福 博士</strong></p>
       <p style="display:block;margin:2px 0">物理数学博士</p>
-      <p style="display:block;margin:2px 0">大连海事大学 · 莫斯科国立大学</p>
+      <p style="display:block;margin:2px 0">大连海事大学 · <a href="/zh/msu/">莫斯科国立大学</a></p>
   - align: left
     image: Padokhin_A_M.png
     alt: "阿尔乔姆·帕多欣"
