@@ -9,15 +9,15 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-блог",
-          title: "Блог",
+  },{id: "nav-博客",
+          title: "博客",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-博客",
-          title: "博客",
+        },{id: "nav-блог",
+          title: "Блог",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -30,19 +30,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-публикации",
-          title: "Публикации",
-          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/publications/";
-          },
         },{id: "nav-论文",
           title: "论文",
           description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/publications/";
+          },
+        },{id: "nav-публикации",
+          title: "Публикации",
+          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/publications/";
           },
         },{id: "nav-publications",
           title: "publications",
@@ -51,19 +51,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-проекты",
-          title: "Проекты",
-          description: "Инструменты, которые я пишу и поддерживаю: научный код и плагины, которыми пользуюсь каждый день.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/projects/";
-          },
         },{id: "nav-项目",
           title: "项目",
           description: "我自己写并维护的工具：科研代码与每天在用的插件。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/projects/";
+          },
+        },{id: "nav-проекты",
+          title: "Проекты",
+          description: "Инструменты, которые я пишу и поддерживаю: научный код и плагины, которыми пользуюсь каждый день.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/projects/";
           },
         },{id: "nav-projects",
           title: "projects",
@@ -93,19 +93,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ru/repositories/";
           },
-        },{id: "nav-резюме",
-          title: "Резюме",
-          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/cv/";
-          },
         },{id: "nav-简历",
           title: "简历",
           description: "2027 年完整版简历，共六页；点击顶部 PDF 按钮可下载排版版本。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/cv/";
+          },
+        },{id: "nav-резюме",
+          title: "Резюме",
+          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/cv/";
           },
         },{id: "nav-curriculum-vitae",
           title: "Curriculum Vitae",
@@ -114,19 +114,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-преподавание",
-          title: "Преподавание",
-          description: "Физика",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/teaching/";
-          },
         },{id: "nav-教学",
           title: "教学",
           description: "物理学",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/teaching/";
+          },
+        },{id: "nav-преподавание",
+          title: "Преподавание",
+          description: "Физика",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/teaching/";
           },
         },{id: "nav-teaching",
           title: "teaching",
