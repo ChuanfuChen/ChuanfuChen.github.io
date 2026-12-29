@@ -9,15 +9,15 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-блог",
-          title: "Блог",
+  },{id: "nav-博客",
+          title: "博客",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-博客",
-          title: "博客",
+        },{id: "nav-блог",
+          title: "Блог",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -30,19 +30,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-публикации",
-          title: "Публикации",
-          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/publications/";
-          },
         },{id: "nav-论文",
           title: "论文",
           description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/publications/";
+          },
+        },{id: "nav-публикации",
+          title: "Публикации",
+          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/publications/";
           },
         },{id: "nav-publications",
           title: "publications",
@@ -93,19 +93,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ru/repositories/";
           },
-        },{id: "nav-резюме",
-          title: "Резюме",
-          description: "Полную версию резюме можно скачать по кнопке PDF вверху страницы.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/cv/";
-          },
         },{id: "nav-简历",
           title: "简历",
           description: "点击顶部的 PDF 按钮即可下载完整简历。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/cv/";
+          },
+        },{id: "nav-резюме",
+          title: "Резюме",
+          description: "Полную версию резюме можно скачать по кнопке PDF вверху страницы.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/cv/";
           },
         },{id: "nav-cv",
           title: "cv",
@@ -114,19 +114,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-преподавание",
-          title: "Преподавание",
-          description: "Физика",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/teaching/";
-          },
         },{id: "nav-教学",
           title: "教学",
           description: "物理学",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/teaching/";
+          },
+        },{id: "nav-преподавание",
+          title: "Преподавание",
+          description: "Физика",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/teaching/";
           },
         },{id: "nav-teaching",
           title: "teaching",
@@ -177,37 +177,169 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/books/";
               },
-            },{id: "post-from-bdgim-tests-to-local-first-tools-a-timeline-of-papers-and-github-projects",
+            },{id: "post-restarting-the-blog-one-post-one-idea",
         
-          title: "From BDGIM Tests to Local-First Tools: A Timeline of Papers and GitHub Projects...",
+          title: "Restarting the Blog: One Post, One Idea",
         
-        description: "A chronological research note connecting the 2019–2026 ionosphere, GNSS and space-physics papers with the public GitHub releases — and the questions that moved from observations to reproducible tools.",
+        description: "Why the blog is being rebuilt as a sequence of focused notes rather than a single research summary.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2026/research-and-github-timeline/";
+            window.location.href = "/blog/2026/one-post-one-idea/";
           
         },
-      },{id: "post-a-post-with-plotly-js",
+      },{id: "post-ionogim-turning-a-gim-workflow-into-reproducible-code",
         
-          title: "a post with plotly.js",
+          title: "ionogim: Turning a GIM Workflow into Reproducible Code",
         
-        description: "this is what included plotly.js code could look like",
+        description: "The ionogim project and why research code should make every processing choice inspectable.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2026/plotly/";
+            window.location.href = "/blog/2026/ionogim-reproducible-gim/";
           
         },
-      },{id: "post-a-post-with-image-galleries",
+      },{id: "post-why-i-started-building-small-local-first-research-tools",
         
-          title: "a post with image galleries",
+          title: "Why I Started Building Small Local-First Research Tools",
         
-        description: "this is what included image galleries could look like",
+        description: "A workflow reflection around the Obsidian preview and code tools released in December 2026.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2025/photo-gallery/";
+            window.location.href = "/blog/2026/local-first-research-tools/";
+          
+        },
+      },{id: "post-mesoscale-ionospheric-waves-need-multi-mission-observations",
+        
+          title: "Mesoscale Ionospheric Waves Need Multi-Mission Observations",
+        
+        description: "The Obukhov 2026 conference contribution with Victor Zakharov using Swarm and CSES data.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/mesoscale-waves-swarm-cses/";
+          
+        },
+      },{id: "post-starting-as-an-associate-professor-at-dalian-maritime-university",
+        
+          title: "Starting as an Associate Professor at Dalian Maritime University",
+        
+        description: "A new role at the College of Information Science and Technology, Dalian Maritime University.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/dlmu-associate-professor/";
+          
+        },
+      },{id: "post-fine-scale-magnetopause-waves-remind-us-that-boundaries-are-dynamic",
+        
+          title: "Fine-Scale Magnetopause Waves Remind Us That Boundaries Are Dynamic",
+        
+        description: "Co-authored JGR: Space Physics paper on low-to-midlatitude magnetopause undulations.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/magnetopause-undulations/";
+          
+        },
+      },{id: "post-what-mars-pickup-ions-taught-me-about-linear-stability-analysis",
+        
+          title: "What Mars Pickup Ions Taught Me About Linear Stability Analysis",
+        
+        description: "Co-authored ApJ paper on solar-wind parameters and pickup-ion beam instabilities upstream of Mars.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/mars-pickup-ions/";
+          
+        },
+      },{id: "post-reviewing-papers-is-a-way-to-learn-how-science-is-checked",
+        
+          title: "Reviewing Papers Is a Way to Learn How Science Is Checked",
+        
+        description: "Becoming a reviewer for Advances in Space Research and Springer Nature journals.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/reviewing-papers/";
+          
+        },
+      },{id: "post-taking-altboc-questions-to-the-auroral-physics-community",
+        
+          title: "Taking AltBOC Questions to the Auroral Physics Community",
+        
+        description: "The 48th Annual Seminar on Physics of Auroral Phenomena in Apatity.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/apatity-altboc-seminar/";
+          
+        },
+      },{id: "post-staying-connected-to-msu-as-a-junior-researcher",
+        
+          title: "Staying Connected to MSU as a Junior Researcher",
+        
+        description: "Continuing research at MSU from 2025 while building a new academic position in China.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/junior-researcher-msu/";
+          
+        },
+      },{id: "post-what-it-means-to-represent-gec-in-operational-models",
+        
+          title: "What It Means to Represent GEC in Operational Models",
+        
+        description: "The 2025 Journal of Radio Electronics paper on GEC in Klobuchar, BDGIM and NeQuickG.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/gec-operational-models-jre/";
+          
+        },
+      },{id: "post-altboc-is-not-just-a-signal-it-changes-how-we-estimate-tec",
+        
+          title: "AltBOC Is Not Just a Signal: It Changes How We Estimate TEC",
+        
+        description: "The first-author Sensors paper on Galileo and BeiDou AltBOC signals for ionospheric TEC studies.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/altboc-tec-perspectives/";
+          
+        },
+      },{id: "post-defending-a-thesis-built-around-models-signals-and-diagnostics",
+        
+          title: "Defending a Thesis Built Around Models, Signals and Diagnostics",
+        
+        description: "Completing the Ph.D. in physics and mathematics at MSU in September 2024.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/phd-defense/";
+          
+        },
+      },{id: "post-when-ionospheric-tomography-enters-a-device-algorithm-summit",
+        
+          title: "When Ionospheric Tomography Enters a Device-Algorithm Summit",
+        
+        description: "The HUAWEI Device Algorithm Summit 2024 contribution with Artem Padokhin on GNSS, tomography and disturbances.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/huawei-summit-ionosphere/";
+          
+        },
+      },{id: "post-gec-changes-the-question-from-ray-paths-to-the-global-ionosphere",
+        
+          title: "GEC Changes the Question from Ray Paths to the Global Ionosphere",
+        
+        description: "The PROGNOZ-2024 contribution on GEC representation in BDGIM and NeQuickG.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2024/gec-bdgim-nequickg-prognoz/";
           
         },
       },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
@@ -221,224 +353,59 @@ ninja.data = [{
             window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
           
         },
-      },{id: "post-a-post-with-tabs",
+      },{id: "post-why-the-radio-sounding-seminar-matters-for-model-evaluation",
         
-          title: "a post with tabs",
+          title: "Why the Radio Sounding Seminar Matters for Model Evaluation",
         
-        description: "this is what included tabs in a post could look like",
+        description: "The 2024 Ionospheric Radio Sounding seminar contribution on GEC in NeQuickG, BDGIM and global models.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2024/tabs/";
+            window.location.href = "/blog/2024/ionospheric-radio-sounding-seminar/";
           
         },
-      },{id: "post-a-post-with-typograms",
+      },{id: "post-what-the-extreme-insight-award-meant-beyond-the-prize",
         
-          title: "a post with typograms",
+          title: "What the Extreme Insight Award Meant Beyond the Prize",
         
-        description: "this is what included typograms code could look like",
+        description: "The 2024 Huawei Russia Research Institute Extreme Insight Award.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2024/typograms/";
+            window.location.href = "/blog/2024/extreme-insight-award/";
           
         },
-      },{id: "post-a-post-that-can-be-cited",
+      },{id: "post-connecting-ionospheric-research-to-device-algorithms",
         
-          title: "a post that can be cited",
+          title: "Connecting Ionospheric Research to Device Algorithms",
         
-        description: "this is what a post that can be cited looks like",
+        description: "Working as an expert consultant at Huawei Russia Research Center from 2023 to 2024.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2024/post-citation/";
+            window.location.href = "/blog/2023/huawei-consulting/";
           
         },
-      },{id: "post-a-post-with-pseudo-code",
+      },{id: "post-tec-agreement-does-not-guarantee-positioning-accuracy",
         
-          title: "a post with pseudo code",
+          title: "TEC Agreement Does Not Guarantee Positioning Accuracy",
         
-        description: "this is what included pseudo code could look like",
+        description: "The 2023 Sensors comparison of nine ionospheric models in TEC and positioning domains.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2024/pseudocode/";
+            window.location.href = "/blog/2023/nine-models-tce-positioning/";
           
         },
-      },{id: "post-a-post-with-code-diff",
+      },{id: "post-why-bdgim-needed-a-china-region-test",
         
-          title: "a post with code diff",
+          title: "Why BDGIM Needed a China-Region Test",
         
-        description: "this is how you can display code diffs",
+        description: "The 2022 Remote Sensing Conference paper on BDGIM ionospheric-delay testing in the China region.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2024/code-diff/";
-          
-        },
-      },{id: "post-a-post-with-advanced-image-components",
-        
-          title: "a post with advanced image components",
-        
-        description: "this is what advanced image components could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/advanced-images/";
-          
-        },
-      },{id: "post-a-post-with-vega-lite",
-        
-          title: "a post with vega lite",
-        
-        description: "this is what included vega lite code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/vega-lite/";
-          
-        },
-      },{id: "post-a-post-with-geojson",
-        
-          title: "a post with geojson",
-        
-        description: "this is what included geojson code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/geojson-map/";
-          
-        },
-      },{id: "post-a-post-with-echarts",
-        
-          title: "a post with echarts",
-        
-        description: "this is what included echarts code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/echarts/";
-          
-        },
-      },{id: "post-a-post-with-chart-js",
-        
-          title: "a post with chart.js",
-        
-        description: "this is what included chart.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/chartjs/";
-          
-        },
-      },{id: "post-a-post-with-tikzjax",
-        
-          title: "a post with TikZJax",
-        
-        description: "this is what included TikZ code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/tikzjax/";
-          
-        },
-      },{id: "post-a-post-with-bibliography",
-        
-          title: "a post with bibliography",
-        
-        description: "an example of a blog post with bibliography",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/post-bibliography/";
-          
-        },
-      },{id: "post-a-post-with-jupyter-notebook",
-        
-          title: "a post with jupyter notebook",
-        
-        description: "an example of a blog post with jupyter notebook",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/jupyter-notebook/";
-          
-        },
-      },{id: "post-a-post-with-custom-blockquotes",
-        
-          title: "a post with custom blockquotes",
-        
-        description: "an example of a blog post with custom blockquotes",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/custom-blockquotes/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
-        
-          title: "a post with table of contents on a sidebar",
-        
-        description: "an example of a blog post with table of contents on a sidebar",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/sidebar-table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-audios",
-        
-          title: "a post with audios",
-        
-        description: "this is what included audios could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/audios/";
-          
-        },
-      },{id: "post-a-post-with-videos",
-        
-          title: "a post with videos",
-        
-        description: "this is what included videos could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/videos/";
-          
-        },
-      },{id: "post-displaying-beautiful-tables-with-bootstrap-tables",
-        
-          title: "displaying beautiful tables with Bootstrap Tables",
-        
-        description: "an example of how to use Bootstrap Tables",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/tables/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents",
-        
-          title: "a post with table of contents",
-        
-        description: "an example of a blog post with table of contents",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-giscus-comments",
-        
-          title: "a post with giscus comments",
-        
-        description: "an example of a blog post with giscus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2022/giscus-comments/";
+            window.location.href = "/blog/2022/bdgim-china-region/";
           
         },
       },{id: "post-displaying-external-posts-on-your-al-folio-blog",
@@ -452,92 +419,125 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "post-a-post-with-diagrams",
+      },{id: "post-starting-the-ph-d-from-using-models-to-questioning-them",
         
-          title: "a post with diagrams",
+          title: "Starting the Ph.D.: From Using Models to Questioning Them",
         
-        description: "an example of a blog post with diagrams",
+        description: "The beginning of doctoral research in atmospheric and climate sciences at MSU.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2021/diagrams/";
+            window.location.href = "/blog/2021/phd-start/";
           
         },
-      },{id: "post-a-distill-style-blog-post",
+      },{id: "post-the-csc-training-program-and-the-value-of-crossing-disciplines",
         
-          title: "a distill-style blog post",
+          title: "The CSC Training Program and the Value of Crossing Disciplines",
         
-        description: "an example of a distill-style blog post and main elements",
+        description: "The China Scholarship Council training program for professionals in Russia, Ukraine and Belarus.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2021/distill/";
+            window.location.href = "/blog/2021/csc-training-program/";
           
         },
-      },{id: "post-a-post-with-twitter",
+      },{id: "post-an-early-award-was-a-signal-to-keep-testing-models",
         
-          title: "a post with twitter",
+          title: "An Early Award Was a Signal to Keep Testing Models",
         
-        description: "an example of a blog post with twitter",
+        description: "The 2020 MSU award for an outstanding report at the international youth scientific conference.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2020/twitter/";
+            window.location.href = "/blog/2020/lomonosov-award/";
           
         },
-      },{id: "post-a-post-with-disqus-comments",
+      },{id: "post-one-receiver-can-still-ask-a-serious-question-about-bdgim",
         
-          title: "a post with disqus comments",
+          title: "One Receiver Can Still Ask a Serious Question About BDGIM",
         
-        description: "an example of a blog post with disqus comments",
+        description: "The 2020 Lomonosov study on BDGIM testing at mid-latitudes using a single GNSS receiver.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2015/disqus-comments/";
+            window.location.href = "/blog/2020/bdgim-single-receiver/";
           
         },
-      },{id: "post-a-post-with-math",
+      },{id: "post-choosing-ionospheric-modeling-at-msu",
         
-          title: "a post with math",
+          title: "Choosing Ionospheric Modeling at MSU",
         
-        description: "an example of a blog post with some math",
+        description: "Starting the M.Sc. program in physics and moving from language preparation into atmospheric and climate sciences.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2015/math/";
+            window.location.href = "/blog/2019/msu-master-program/";
           
         },
-      },{id: "post-a-post-with-code",
+      },{id: "post-my-first-lomonosov-paper-was-about-education",
         
-          title: "a post with code",
+          title: "My First Lomonosov Paper Was About Education",
         
-        description: "an example of a blog post with some code",
+        description: "The 2019 Lomonosov conference paper on modern Chinese education and why an early conference paper still matters.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2015/code/";
+            window.location.href = "/blog/2019/first-lomonosov-education-paper/";
           
         },
-      },{id: "post-a-post-with-images",
+      },{id: "post-learning-russian-as-a-scientific-instrument",
         
-          title: "a post with images",
+          title: "Learning Russian as a Scientific Instrument",
         
-        description: "this is what included images could look like",
+        description: "Why Russian-language training at MSU’s Institute of Russian Language and Culture was part of the research path.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2015/images/";
+            window.location.href = "/blog/2018/russian-as-a-scientific-instrument/";
           
         },
-      },{id: "post-a-post-with-formatting-and-links",
+      },{id: "post-leaving-shanghai-maritime-the-value-of-a-systems-perspective",
         
-          title: "a post with formatting and links",
+          title: "Leaving Shanghai Maritime: The Value of a Systems Perspective",
         
-        description: "march &amp; april, looking forward to summer",
+        description: "Graduation from Shanghai Maritime University and the transition toward physics and Russian-language training.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2015/formatting-and-links/";
+            window.location.href = "/blog/2017/leaving-shanghai-maritime/";
+          
+        },
+      },{id: "post-a-scholarship-is-a-feedback-loop-not-a-finish-line",
+        
+          title: "A Scholarship Is a Feedback Loop, Not a Finish Line",
+        
+        description: "On the National Encouragement Scholarship and the difference between being rewarded and becoming more reliable.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2016/scholarship-as-feedback/";
+          
+        },
+      },{id: "post-what-a-structures-competition-taught-me-about-boundary-conditions",
+        
+          title: "What a Structures Competition Taught Me About Boundary Conditions",
+        
+        description: "A memory from the World Brain Olympiad and a reminder that boundary conditions decide whether a model is useful.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2016/boundary-conditions-in-a-structures-competition/";
+          
+        },
+      },{id: "post-how-marine-engineering-became-the-start-of-my-atmospheric-physics-work",
+        
+          title: "How Marine Engineering Became the Start of My Atmospheric Physics Work",
+        
+        description: "A first post about why a maritime engineering degree gave me a systems-level way of thinking about navigation, waves and observation.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2013/from-marine-engineering-to-atmospheric-physics/";
           
         },
       },{id: "books-the-godfather",
