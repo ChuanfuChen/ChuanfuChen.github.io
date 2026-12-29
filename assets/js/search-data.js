@@ -156,12 +156,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/people/";
           },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
+        },{id: "dropdown-msu",
+              title: "msu",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/books/";
+                window.location.href = "/msu/";
               },
             },{id: "dropdown-bookshelf",
               title: "bookshelf",
@@ -169,6 +169,27 @@ ninja.data = [{
               section: "Dropdown",
               handler: () => {
                 window.location.href = "/books/";
+              },
+            },{id: "dropdown-msu",
+              title: "msu",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/msu/";
+              },
+            },{id: "dropdown-bookshelf",
+              title: "bookshelf",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/books/";
+              },
+            },{id: "dropdown-msu",
+              title: "msu",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/msu/";
               },
             },{id: "dropdown-bookshelf",
               title: "bookshelf",
