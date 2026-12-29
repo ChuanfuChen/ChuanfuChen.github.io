@@ -435,7 +435,8 @@ i.cv-contact-icon {
  *****************************/
 
 div.cv-item-logo {
-  margin-top: 0.45rem;
+  display: flex;
+  justify-content: center;
   line-height: 1;
 }
 
@@ -446,15 +447,22 @@ div.cv-item-logo img.cv-logo {
   vertical-align: middle;
 }
 
+/* The date block shrink-wraps the badge, so the logo centres under the badge itself */
+.cv-item-date {
+  display: grid;
+  justify-items: center;
+  row-gap: 0.4rem;
+  width: min-content;
+  max-width: 100%;
+}
+
 @media (max-width: 575.98px) {
   .cv-item-date {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    width: auto;
     column-gap: 0.6rem;
-  }
-
-  div.cv-item-logo {
-    margin-top: 0;
+    row-gap: 0.15rem;
   }
 }
