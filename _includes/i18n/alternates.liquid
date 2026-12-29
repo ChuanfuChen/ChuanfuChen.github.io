@@ -3,7 +3,15 @@
   Pages and posts that declare `lang_ref` participate; generated archive
   pages do not declare one and are left alone.
 {%- endcomment -%}
-{%- if page.lang_ref -%}
+{%- if paginator and paginator.page > 1 and page.url contains '/blog/page/' -%}
+  {%- for l in site.data.i18n_languages -%}
+<link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ l.home | append: 'blog/page/' | append: paginator.page | append: '/' | absolute_url }}">
+  {%- endfor -%}
+  {%- assign default_language = site.data.i18n_languages | where: "code", site.lang | first -%}
+  {%- if default_language %}
+<link rel="alternate" hreflang="x-default" href="{{ default_language.home | append: 'blog/page/' | append: paginator.page | append: '/' | absolute_url }}">
+  {%- endif -%}
+{%- elsif page.lang_ref -%}
   {%- assign i18n_alts = site.pages | where: "lang_ref", page.lang_ref -%}
   {%- if page.collection == "posts" -%}
     {%- assign post_alts = site.posts | where: "lang_ref", page.lang_ref -%}

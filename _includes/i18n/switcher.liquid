@@ -9,6 +9,10 @@
 {%- endif -%}
 {%- assign i18n_languages = site.data.i18n_languages -%}
 {%- assign i18n_current = i18n_languages | where: "code", page_lang | first -%}
+{%- assign is_blog_pagination = false -%}
+{%- if paginator and paginator.page > 1 and page.url contains '/blog/page/' -%}
+  {%- assign is_blog_pagination = true -%}
+{%- endif -%}
 
 {%- comment -%}
   Language switcher: one button showing the current language, with a menu that
@@ -33,7 +37,10 @@
   <div class="i18n-menu">
     {%- for l in i18n_languages -%}
       {%- assign i18n_target = i18n_alts | where: "lang", l.code | first -%}
-      {%- if l.code == page_lang -%}
+      {%- if is_blog_pagination -%}
+        {%- assign i18n_href = l.home | append: 'blog/page/' | append: paginator.page | append: '/' -%}
+        {%- assign i18n_available = true -%}
+      {%- elsif l.code == page_lang -%}
         {%- comment -%} Current language always points at this exact page. {%- endcomment -%}
         {%- assign i18n_href = page.url -%}
         {%- assign i18n_available = true -%}
