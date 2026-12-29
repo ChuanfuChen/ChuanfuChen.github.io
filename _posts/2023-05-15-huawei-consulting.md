@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2023-05-15-huawei-consulting
 title: "Connecting Ionospheric Research to Device Algorithms"
 date: 2023-05-15 15:00:00 +0800
 description: "Working as an expert consultant at Huawei Russia Research Center from 2023 to 2024."
@@ -18,7 +21,5 @@ From May 2023 to October 2024, I worked as an expert consultant at Huawei Russia
 ## Why it matters
 
 The academic and industrial perspectives complement each other. Research identifies mechanisms and uncertainty; engineering asks how to make the result robust, testable and useful under real operating conditions.
-
-**中文要点：** 华为俄罗斯研究院的经历让我把电离层与 GNSS 研究和设备算法中的误差预算、稳定性及可解释性联系起来。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2016-03-15-boundary-conditions-in-a-structures-competition
 title: "What a Structures Competition Taught Me About Boundary Conditions"
 date: 2016-03-15 09:00:00 +0800
 description: "A memory from the World Brain Olympiad and a reminder that boundary conditions decide whether a model is useful."
@@ -18,7 +21,5 @@ In 2016, I took part in the China Final of the 37th World Brain Olympiad in the 
 ## Why it matters
 
 In ionospheric modeling, boundary conditions are less visible than the model equations, but they are equally decisive. An ionospheric model can be mathematically consistent and still produce a poor regional correction if the input data, coordinate assumptions or external drivers do not match the problem.
-
-**中文要点：** 结构竞赛让我更早理解：边界条件和载荷路径往往比表面公式更能决定模型成败。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

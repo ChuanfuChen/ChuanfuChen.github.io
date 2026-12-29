@@ -5,8 +5,19 @@ layout: default
 {% assign page_lang_key = page.lang | default: site.lang %}
 {% assign page_date_format = site.data.i18n[page_lang_key].format.date | default: '%B %-d, %Y' %}
 {% assign tags = page.tags | join: '' %}
-{% assign categories = page.categories | join: '' %}
-{% assign url_beginning = page.url | slice: 0, 6 %}
+{% assign display_categories = page.categories | clean_blog_categories: page_lang_key %}
+{% assign categories = display_categories | join: '' %}
+{% if page_lang_key == 'zh' %}
+  {% assign blog_base = '/zh/blog/' %}
+{% elsif page_lang_key == 'ru' %}
+  {% assign blog_base = '/ru/blog/' %}
+{% else %}
+  {% assign blog_base = '/blog/' %}
+{% endif %}
+{% assign archive_links_enabled = false %}
+{% if page.collection == 'posts' and page_lang_key == 'en' %}
+  {% assign archive_links_enabled = true %}
+{% endif %}
 
 {% if page._styles %}
   <!-- Page/Post style -->
@@ -25,18 +36,20 @@ layout: default
       {% if page.meta %}• {{ page.meta }}{% endif %}
     </p>
     <p class="post-tags">
-      {% if url_beginning == '/blog/' %}
-        <a href="{{ year | prepend: '/blog/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
+      {% if archive_links_enabled %}
+        <a href="{{ blog_base | append: year | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
       {% else %}
-        <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}
+        <span><i class="fa-solid fa-calendar fa-sm"></i> {{ year }}</span>
       {% endif %}
       {% if tags != '' %}
         &nbsp; &middot; &nbsp;
         {% for tag in page.tags %}
-          {% if url_beginning == '/blog/' %}
-            <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
+          {% assign tag_slug = tag | slugify %}
+          {% assign tag_href = blog_base | append: 'tag/' | append: tag_slug | relative_url %}
+          {% if archive_links_enabled %}
+            <a href="{{ tag_href }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
           {% else %}
-            <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}
+            <span><i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</span>
           {% endif %}
           {% unless forloop.last %}
             &nbsp;
@@ -46,11 +59,14 @@ layout: default
 
       {% if categories != '' %}
         &nbsp; &middot; &nbsp;
-        {% for category in page.categories %}
-          {% if url_beginning == '/blog/' %}
-            <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category -}}</a>
+        {% for category in display_categories %}
+          {% assign category_slug = category | slugify %}
+          {% assign category_label = site.data.blog_i18n[page_lang_key].categories[category] | default: category %}
+          {% assign category_href = blog_base | append: 'category/' | append: category_slug | relative_url %}
+          {% if archive_links_enabled %}
+            <a href="{{ category_href }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category_label }}</a>
           {% else %}
-            <i class="fa-solid fa-tag fa-sm"></i> {{ category }}
+            <span><i class="fa-solid fa-tag fa-sm"></i> {{ category_label }}</span>
           {% endif %}
           {% unless forloop.last %}
             &nbsp;

@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2026-09-09-dlmu-associate-professor
 title: "Starting as an Associate Professor at Dalian Maritime University"
 date: 2026-09-09 09:00:00 +0800
 description: "A new role at the College of Information Science and Technology, Dalian Maritime University."
@@ -18,7 +21,5 @@ On September 9, 2026, I joined Dalian Maritime University as an associate profes
 ## Why it matters
 
 A new faculty position is not only a research appointment. It is an opportunity to build a group, connect courses to real navigation problems, and create a sustainable workflow for students and collaborators.
-
-**中文要点：** 加入大连海事大学后，我的工作把电离层/GNSS 研究、航海导航、教学指导和学术服务结合在一起。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

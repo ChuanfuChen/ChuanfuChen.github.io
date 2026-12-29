@@ -1,8 +1,11 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2024-09-30-phd-defense
 title: "Defending a Thesis Built Around Models, Signals and Diagnostics"
 date: 2024-09-30 09:00:00 +0800
-description: "Completing the Ph.D. in physics and mathematics at MSU in September 2024."
+description: "Completing the Ph.D. in physics and mathematics at Moscow State University (MSU) in September 2024."
 tags: [phd, defense, thesis, MSU]
 categories: [education]
 toc:
@@ -18,7 +21,5 @@ I completed the Ph.D. program at MSU in September 2024. The dissertation connect
 ## Why it matters
 
 The final story should be simpler than the collection of analyses. The thesis is not every figure; it is the argument that connects the figures.
-
-**中文要点：** 博士论文把模型、GEC、AltBOC 信号和诊断方法串成一条主线：如何更可靠地表示和测量电离层。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

@@ -1,9 +1,12 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2018-03-15-russian-as-a-scientific-instrument
 title: "Learning Russian as a Scientific Instrument"
 date: 2018-03-15 09:00:00 +0800
-description: "Why Russian-language training at MSU’s Institute of Russian Language and Culture was part of the research path."
-tags: [education, russian, msu]
+description: "Why Russian-language training at Moscow State University (MSU)’s Institute of Russian Language and Culture was part of the research path."
+tags: [education, russian, MSU]
 categories: [education]
 toc:
   beginning: false
@@ -18,7 +21,5 @@ From March 2018 to June 2019, I studied Russian language and culture at the Inst
 ## Why it matters
 
 Scientific language is also technical language. The goal is not perfect grammar in isolation, but the ability to read a model description, ask a precise question, follow a seminar argument and explain one’s own results clearly.
-
-**中文要点：** 俄语训练对我不是单纯语言学习，而是阅读电离层文献、参与莫斯科大学研讨和合作研究的工具。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

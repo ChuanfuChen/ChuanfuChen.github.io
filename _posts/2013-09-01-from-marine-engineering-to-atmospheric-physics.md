@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2013-09-01-from-marine-engineering-to-atmospheric-physics
 title: "How Marine Engineering Became the Start of My Atmospheric Physics Work"
 date: 2013-09-01 09:00:00 +0800
 description: "A first post about why a maritime engineering degree gave me a systems-level way of thinking about navigation, waves and observation."
@@ -18,7 +21,5 @@ My bachelor’s studies at Shanghai Maritime University were built around marine
 ## Why it matters
 
 The useful skill from those years was not a specific formula. It was the habit of asking how a physical system is observed, where its uncertainties enter, and what an error means for the person using the result.
-
-**中文要点：** 本科轮机工程训练让我后来研究 GNSS 与电离层时，始终重视系统约束、观测误差和实际可用性。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

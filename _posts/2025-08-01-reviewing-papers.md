@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2025-08-01-reviewing-papers
 title: "Reviewing Papers Is a Way to Learn How Science Is Checked"
 date: 2025-08-01 09:00:00 +0800
 description: "Becoming a reviewer for Advances in Space Research and Springer Nature journals."
@@ -18,7 +21,5 @@ From August 2025, I began serving as a reviewer for Elsevier’s Advances in Spa
 ## Why it matters
 
 A good review should help the authors improve the work. It should distinguish minor presentation issues from problems that affect the validity of the conclusion.
-
-**中文要点：** 审稿让我更清楚地检查数据、方法、假设和结论之间的证据链，也学习如何建设性地帮助作者改进论文。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

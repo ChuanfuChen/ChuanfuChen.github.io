@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2019-04-15-first-lomonosov-education-paper
 title: "My First Lomonosov Paper Was About Education"
 date: 2019-04-15 09:00:00 +0800
 description: "The 2019 Lomonosov conference paper on modern Chinese education and why an early conference paper still matters."
@@ -19,7 +22,5 @@ In 2019, I presented “My Vision of Modern Chinese Education” at the XXVI Int
 ## Why it matters
 
 Early conference work is valuable even when it sits outside the final research topic. It builds the habit of speaking precisely, accepting questions and revising a text until its argument is understandable.
-
-**中文要点：** 2019 年 Lomonosov 的第一篇会议论文讨论教育问题；它让我提前练习了提出观点、组织证据和面对提问。
 
 Related: [Read more on this site](https://lomonosov-msu.ru/archive/Lomonosov_2019/data/16817/92850_uid338870_report.pdf) · [Publications](/publications/) · [Projects](/projects/)

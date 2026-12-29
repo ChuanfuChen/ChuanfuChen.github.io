@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2025-03-10-apatity-altboc-seminar
 title: "Taking AltBOC Questions to the Auroral Physics Community"
 date: 2025-03-10 09:00:00 +0800
 description: "The 48th Annual Seminar on Physics of Auroral Phenomena in Apatity."
@@ -19,7 +22,5 @@ At the 48th Annual Seminar “Physics of Auroral Phenomena,” held from 10 to 1
 ## Why it matters
 
 Cross-community presentations help identify the physical conditions under which a technical method is most informative—and where it may fail.
-
-**中文要点：** 在阿帕季特极光物理研讨会上报告 AltBOC，促使我从高纬扰动和无线电传播角度重新审视信号方法。
 
 Related: [Seminar abstracts](https://seminar.pgia.ru/archive/2025/Abstracts_2025.pdf) · [Publications](/publications/) · [Projects](/projects/)

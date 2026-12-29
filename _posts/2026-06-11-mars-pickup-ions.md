@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2026-06-11-mars-pickup-ions
 title: "What Mars Pickup Ions Taught Me About Linear Stability Analysis"
 date: 2026-06-11 09:00:00 +0800
 description: "Co-authored ApJ paper on solar-wind parameters and pickup-ion beam instabilities upstream of Mars."
@@ -19,7 +22,5 @@ The June 2026 Astrophysical Journal paper, with Kun Cheng, Chao Shen and colleag
 ## Why it matters
 
 Methods travel across domains. The ionosphere and Mars upstream region are very different environments, but linear stability and parameter sensitivity provide a common language.
-
-**中文要点：** 火星上游离子束不稳定性研究让我看到：不同空间物理环境可以共享线性稳定性和参数敏感性分析方法。
 
 Related: [Read more on this site](https://doi.org/10.3847/1538-4357/ae6a88) · [Publications](/publications/) · [Projects](/projects/)

@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2026-12-15-ionogim-reproducible-gim
 title: "ionogim: Turning a GIM Workflow into Reproducible Code"
 date: 2026-12-15 09:00:00 +0800
 description: "The ionogim project and why research code should make every processing choice inspectable."
@@ -18,7 +21,5 @@ In December 2026, I published ionogim, an independent Python implementation of a
 ## Why it matters
 
 Reproducibility is a scientific feature. When the processing chain is documented and testable, other researchers can understand which choices affect the final map and can extend the method safely.
-
-**中文要点：** ionogim 把全球电离层 TEC 建模流程代码化，重点是让几何、清洗、正则化和输出选择可检查、可复现。
 
 Related: [Read more on this site](/projects/ionogim/) · [Publications](/publications/) · [Projects](/projects/)

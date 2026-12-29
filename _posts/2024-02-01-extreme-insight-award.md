@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2024-02-01-extreme-insight-award
 title: "What the Extreme Insight Award Meant Beyond the Prize"
 date: 2024-02-01 09:00:00 +0800
 description: "The 2024 Huawei Russia Research Institute Extreme Insight Award."
@@ -18,7 +21,5 @@ In February 2024, I received the Extreme Insight Award from Huawei Russia Resear
 ## Why it matters
 
 Research translation does not require abandoning rigor. It requires translating assumptions, uncertainty and limitations into language that engineers can use.
-
-**中文要点：** 极限洞察奖对我意味着：严谨的物理与数学分析可以真正支持工程技术决策。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

@@ -2,6 +2,10 @@
 {%- assign i18n_alts = "" | split: "" -%}
 {%- if page.lang_ref -%}
   {%- assign i18n_alts = site.pages | where: "lang_ref", page.lang_ref -%}
+  {%- if page.collection == "posts" -%}
+    {%- assign post_alts = site.posts | where: "lang_ref", page.lang_ref -%}
+    {%- assign i18n_alts = i18n_alts | concat: post_alts -%}
+  {%- endif -%}
 {%- endif -%}
 {%- assign i18n_languages = site.data.i18n_languages -%}
 {%- assign i18n_current = i18n_languages | where: "code", page_lang | first -%}

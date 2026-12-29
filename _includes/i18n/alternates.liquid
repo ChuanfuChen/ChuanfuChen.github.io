@@ -1,10 +1,14 @@
 {%- comment -%}
   hreflang cluster for search engines + an x-default pointing at English.
-  Only pages that declare `lang_ref` participate, so posts and generated
-  archive pages are left alone.
+  Pages and posts that declare `lang_ref` participate; generated archive
+  pages do not declare one and are left alone.
 {%- endcomment -%}
 {%- if page.lang_ref -%}
   {%- assign i18n_alts = site.pages | where: "lang_ref", page.lang_ref -%}
+  {%- if page.collection == "posts" -%}
+    {%- assign post_alts = site.posts | where: "lang_ref", page.lang_ref -%}
+    {%- assign i18n_alts = i18n_alts | concat: post_alts -%}
+  {%- endif -%}
   {%- for l in site.data.i18n_languages -%}
     {%- assign alt = i18n_alts | where: "lang", l.code | first -%}
     {%- if alt %}

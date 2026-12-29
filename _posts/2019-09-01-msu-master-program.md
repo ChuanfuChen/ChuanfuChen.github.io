@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "Choosing Ionospheric Modeling at MSU"
+lang: en
+locale: en
+lang_ref: 2019-09-01-msu-master-program
+title: "Choosing Ionospheric Modeling at Moscow State University (MSU)"
 date: 2019-09-01 09:00:00 +0800
 description: "Starting the M.Sc. program in physics and moving from language preparation into atmospheric and climate sciences."
-tags: [msu, master, ionosphere]
+tags: [MSU, master, ionosphere]
 categories: [education]
 toc:
   beginning: false
@@ -18,7 +21,5 @@ In September 2019, I began the M.Sc. program at the Faculty of Physics of Lomono
 ## Why it matters
 
 A good research problem is neither too abstract nor too narrow. The ionosphere offered both a physical system to understand and a measurement network through which models could be tested.
-
-**中文要点：** 选择电离层建模，是因为它同时连接物理机制、GNSS 观测、卫星导航和可计算模型。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

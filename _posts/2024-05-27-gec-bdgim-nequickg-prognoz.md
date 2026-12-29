@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2024-05-27-gec-bdgim-nequickg-prognoz
 title: "GEC Changes the Question from Ray Paths to the Global Ionosphere"
 date: 2024-05-27 09:00:00 +0800
 description: "The PROGNOZ-2024 contribution on GEC representation in BDGIM and NeQuickG."
@@ -19,7 +22,5 @@ At PROGNOZ-2024, I presented work with Artem Padokhin on features of global elec
 ## Why it matters
 
 Moving from TEC to GEC is not merely changing the unit. It changes the spatial scale of the question: from a local propagation correction to a global diagnostic of the ionospheric state.
-
-**中文要点：** GEC 把问题从单条信号路径上的 TEC，提升到描述全球电离层总体状态的尺度。
 
 Related: [Read more on this site](/publications/) · [Publications](/publications/) · [Projects](/projects/)

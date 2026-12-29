@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2021-07-01-csc-training-program
 title: "The CSC Training Program and the Value of Crossing Disciplines"
 date: 2021-07-01 09:00:00 +0800
 description: "The China Scholarship Council training program for professionals in Russia, Ukraine and Belarus."
@@ -18,7 +21,5 @@ In 2021, I received support from the China Scholarship Council training program 
 ## Why it matters
 
 International research is a collaboration infrastructure problem as well as a physics problem. Understanding how seminars, departments and research groups communicate makes it easier to turn individual work into shared knowledge.
-
-**中文要点：** 国家公派培养项目让我更重视跨语言、跨科研文化的协作能力。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

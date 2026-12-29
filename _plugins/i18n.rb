@@ -94,6 +94,18 @@ module Jekyll
 
   # Creates /zh/… and /ru/… copies of pages that only exist in English, so the
   # language switcher never dead-ends. Hand-written translations always win.
+  module BlogCategoryFilters
+    # Jekyll treats every directory below _posts as a category. Translated
+    # posts live in _posts/zh and _posts/ru, so remove those path-derived
+    # language categories before rendering blog metadata.
+    def clean_blog_categories(categories, lang)
+      language_codes = %w[en zh ru]
+      Array(categories).map(&:to_s).reject do |category|
+        category == lang.to_s || language_codes.include?(category)
+      end
+    end
+  end
+
   class I18nFallbackGenerator < Jekyll::Generator
     safe true
     priority :low
@@ -155,3 +167,4 @@ module Jekyll
 end
 
 Liquid::Template.register_filter(Jekyll::I18nFilters)
+Liquid::Template.register_filter(Jekyll::BlogCategoryFilters)

@@ -1,5 +1,7 @@
+{% assign related_lang = page.lang | default: site.lang | default: 'en' %}
+{% assign language_related_posts = site.related_posts | where: "lang", related_lang %}
 {% assign have_related_posts = false %}
-{% for post in site.related_posts | limit: site.related_blog_posts.max_related %}
+{% for post in language_related_posts limit: site.related_blog_posts.max_related %}
   {% unless have_related_posts %}
     {% assign have_related_posts = true %}
     {% if page.layout == 'post' %}
@@ -9,12 +11,12 @@
       <ul class="list-disc pl-8"></ul>
 
       <!-- Adds related posts to the end of an article -->
-      <h2 class="text-3xl font-semibold mb-4 mt-12">Enjoy Reading This Article?</h2>
+      <h2 class="text-3xl font-semibold mb-4 mt-12">{{ 'ui.related_heading' | t }}</h2>
     {% else %}
-      <h2 class="text-3xl font-semibold mb-4 mt-12">Enjoy Reading This Article?</h2>
+      <h2 class="text-3xl font-semibold mb-4 mt-12">{{ 'ui.related_heading' | t }}</h2>
     {% endif %}
 
-    <p class="mb-2">Here are some more articles you might like to read next:</p>
+    <p class="mb-2">{{ 'ui.related_intro' | t }}</p>
   {% endunless %}
 
   <li class="my-2">

@@ -1,8 +1,11 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2020-11-20-lomonosov-award
 title: "An Early Award Was a Signal to Keep Testing Models"
 date: 2020-11-20 09:00:00 +0800
-description: "The 2020 MSU award for an outstanding report at the international youth scientific conference."
+description: "The 2020 Moscow State University (MSU) award for an outstanding report at the international youth scientific conference."
 tags: [award, lomonosov, research]
 categories: [career-notes]
 toc:
@@ -18,7 +21,5 @@ In November 2020, I received an award from Moscow State University for an outsta
 ## Why it matters
 
 Early recognition is best treated as encouragement to improve the method, not as proof that the problem is finished. It reinforced the value of presenting results carefully and keeping the analysis traceable.
-
-**中文要点：** 2020 年会议报告获奖让我更愿意把模型比较做成可重复、可解释的研究。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2024-06-25-huawei-summit-ionosphere
 title: "When Ionospheric Tomography Enters a Device-Algorithm Summit"
 date: 2024-06-25 09:00:00 +0800
 description: "The HUAWEI Device Algorithm Summit 2024 contribution with Artem Padokhin on GNSS, tomography and disturbances."
@@ -18,7 +21,5 @@ At the HUAWEI Device Algorithm Summit 2024 on 25 June 2024 in Moscow, Artem Pado
 ## Why it matters
 
 A research result becomes more useful when it can be translated into failure modes, correction strategies and uncertainty estimates for the engineering team.
-
-**中文要点：** 华为设备算法峰会的报告把电离层层析、扰动和 GNSS 定位影响连接到真实设备算法场景。
 
 Related: [Read more on this site](/publications/) · [Publications](/publications/) · [Projects](/projects/)

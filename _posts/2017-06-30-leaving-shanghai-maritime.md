@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2017-06-30-leaving-shanghai-maritime
 title: "Leaving Shanghai Maritime: The Value of a Systems Perspective"
 date: 2017-06-30 09:00:00 +0800
 description: "Graduation from Shanghai Maritime University and the transition toward physics and Russian-language training."
@@ -18,7 +21,5 @@ I graduated from Shanghai Maritime University in 2017 with a bachelor’s degree
 ## Why it matters
 
 The transition was not a complete reset. I carried forward a systems perspective: when studying a physical phenomenon, I still ask how it reaches an operational user and what kind of measurement can reveal it.
-
-**中文要点：** 从上海海事大学毕业时，我带走的是导航与工程系统视角，后来它帮助我理解电离层如何影响 GNSS。
 
 Related: [Publications](/publications/) · [Projects](/projects/)

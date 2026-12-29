@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2020-11-10-bdgim-single-receiver
 title: "One Receiver Can Still Ask a Serious Question About BDGIM"
 date: 2020-11-10 09:00:00 +0800
 description: "The 2020 Lomonosov study on BDGIM testing at mid-latitudes using a single GNSS receiver."
@@ -18,7 +21,5 @@ At Lomonosov 2020, held from 10 to 27 November 2020, I presented work with Artem
 ## Why it matters
 
 Limited data do not imply a trivial study. The key is to ask a question that the data can answer honestly, such as whether the model captures daily and seasonal behavior at that site, rather than claiming global validation.
-
-**中文要点：** 单站数据不能完成全球验证，但可以在明确边界内检验 BDGIM 在中纬度站点的时间变化和偏差。
 
 Related: [Read more on this site](/publications/) · [Publications](/publications/) · [Projects](/projects/)

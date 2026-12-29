@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2026-08-13-magnetopause-undulations
 title: "Fine-Scale Magnetopause Waves Remind Us That Boundaries Are Dynamic"
 date: 2026-08-13 09:00:00 +0800
 description: "Co-authored JGR: Space Physics paper on low-to-midlatitude magnetopause undulations."
@@ -19,7 +22,5 @@ The August 2026 JGR: Space Physics paper resolved fine-scale undulations on the 
 ## Why it matters
 
 Multi-scale thinking is essential in space physics. Large-scale drivers set the background, while small-scale waves and structures can control local transport and energy conversion.
-
-**中文要点：** 磁层顶细尺度起伏研究提醒我：空间边界是动态的，小尺度结构可能影响能量和粒子输运。
 
 Related: [Read more on this site](https://doi.org/10.1029/2026JA035211) · [Publications](/publications/) · [Projects](/projects/)

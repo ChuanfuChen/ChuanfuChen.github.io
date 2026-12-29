@@ -1,0 +1,29 @@
+en:
+  categories:
+    research-notes: Research Notes
+    education: Education
+    career-notes: Career Notes
+    tooling: Tools & Workflows
+    meta: Meta
+  category_heading: Categories
+  tag_heading: Tags
+
+zh:
+  categories:
+    research-notes: 科研笔记
+    education: 教育经历
+    career-notes: 职业经历
+    tooling: 工具与工作流
+    meta: 说明
+  category_heading: 分类
+  tag_heading: 标签
+
+ru:
+  categories:
+    research-notes: Научные заметки
+    education: Образование
+    career-notes: Карьерные заметки
+    tooling: Инструменты и процесс
+    meta: О сайте
+  category_heading: Категории
+  tag_heading: Теги

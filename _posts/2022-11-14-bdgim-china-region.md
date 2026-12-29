@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2022-11-14-bdgim-china-region
 title: "Why BDGIM Needed a China-Region Test"
 date: 2022-11-14 09:00:00 +0800
 description: "The 2022 Remote Sensing Conference paper on BDGIM ionospheric-delay testing in the China region."
@@ -19,7 +22,5 @@ The paper presented at the 20th International Conference on Modern Problems of R
 ## Why it matters
 
 Validation should match the use case. A global score is useful, but a navigation or timing application also needs to know where and when the model may be biased.
-
-**中文要点：** BDGIM 的中国区域检验说明：全球平均精度不能替代具体区域、时段和应用场景下的误差评估。
 
 Related: [Read more on this site](https://doi.org/10.21046/20DZZconf-2022a) · [Publications](/publications/) · [Projects](/projects/)

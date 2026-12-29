@@ -1,5 +1,8 @@
 ---
 layout: post
+lang: en
+locale: en
+lang_ref: 2026-12-01-local-first-research-tools
 title: "Why I Started Building Small Local-First Research Tools"
 date: 2026-12-01 09:00:00 +0800
 description: "A workflow reflection around the Obsidian preview and code tools released in December 2026."
@@ -18,7 +21,5 @@ In December 2026, I released several small Obsidian plugins and preview tools fo
 ## Why it matters
 
 Research software does not have to be large to be useful. A narrow tool with clear boundaries, local processing and honest limitations is often more trustworthy than an overbroad system.
-
-**中文要点：** 12 月的小工具项目围绕本地优先和减少工作流摩擦；它们解决具体格式与代码预览问题，而不是追求大而全。
 
 Related: [Read more on this site](/projects/) · [Publications](/publications/) · [Projects](/projects/)

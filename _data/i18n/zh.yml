@@ -45,6 +45,8 @@ ui:
   created_on: 发表于
   min_read: 分钟阅读
   last_updated: 最后更新
+  related_heading: 喜欢这篇文章吗？
+  related_intro: 以下是几篇可能值得继续阅读的文章：
 
 notice:
   fallback: 此页尚未翻译成中文，以下为英文原文。
