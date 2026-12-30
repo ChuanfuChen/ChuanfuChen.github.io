@@ -99,7 +99,7 @@ layout: default
         {%- endfor %}
       </div>
       <figure class="msu-fig">
-        <img src="{{ d.history.figure.src | relative_url }}" alt="{{ d.history.figure.caption }}" loading="lazy">
+        {% include responsive_img.liquid path=d.history.figure.src sizes="(min-width: 1200px) 560px, 100vw" alt=d.history.figure.caption %}
         <figcaption>{{ d.history.figure.caption }}</figcaption>
       </figure>
     </div>
@@ -110,7 +110,7 @@ layout: default
     <h2 class="msu-h2">{{ d.building.title }}</h2>
     <div class="msu-grid msu-grid--building">
       <figure class="msu-fig">
-        <img src="{{ d.building.figure.src | relative_url }}" alt="{{ d.building.figure.caption }}" loading="lazy">
+        {% include responsive_img.liquid path=d.building.figure.src sizes="(min-width: 1200px) 560px, 100vw" alt=d.building.figure.caption %}
         <figcaption>{{ d.building.figure.caption }}</figcaption>
       </figure>
       <div>
@@ -149,7 +149,7 @@ layout: default
       </div>
       {%- if d.personal.figure %}
         <figure class="msu-fig">
-          <img src="{{ d.personal.figure.src | relative_url }}" alt="{{ d.personal.figure.caption }}" loading="lazy">
+          {% include responsive_img.liquid path=d.personal.figure.src sizes="(min-width: 1200px) 560px, 100vw" alt=d.personal.figure.caption %}
           <figcaption>{{ d.personal.figure.caption }}</figcaption>
         </figure>
       {%- endif %}
@@ -169,7 +169,7 @@ layout: default
   </section>
 
   <figure class="msu-wide">
-    <img src="{{ d.closing.src | relative_url }}" alt="{{ d.closing.caption }}" loading="lazy">
+    {% include responsive_img.liquid path=d.closing.src sizes="(min-width: 1200px) 1140px, 100vw" alt=d.closing.caption %}
     <figcaption>{{ d.closing.caption }}</figcaption>
   </figure>
 

@@ -189,15 +189,8 @@
         </div>
         <div class="col-sm-3 blog-post-thumb">
           <a class="blog-post-thumb-link" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-            <img
-              class="blog-post-thumbnail"
-              src="{{ post.thumbnail | relative_url }}"
-              width="{{ post.thumbnail_width | default: '' }}"
-              height="{{ post.thumbnail_height | default: '' }}"
-              alt=""
-              loading="lazy"
-              decoding="async"
-            >
+            {% assign thumb_path = post.thumbnail | relative_url %}
+            {% include responsive_img.liquid path=thumb_path sizes="(min-width: 768px) 240px, 100vw" class="blog-post-thumbnail" alt="" width=post.thumbnail_width height=post.thumbnail_height %}
           </a>
         </div>
       </div>

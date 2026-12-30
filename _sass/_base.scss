@@ -518,7 +518,10 @@ ul.task-list input[type="checkbox"] {
   background-color: rgba(0, 0, 0, 0.8);
 }
 
-.wechat-modal > img {
+// The QR code is rendered through _includes/responsive_img.liquid, so the
+// <img> may be wrapped in a <picture> element.
+.wechat-modal > img,
+.wechat-modal > picture {
   display: block;
   position: relative;
   top: 50%;
@@ -528,8 +531,15 @@ ul.task-list input[type="checkbox"] {
   transform: translate(-50%, -50%);
 }
 
+.wechat-modal > picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media only screen and (max-width: 400px) {
-  .wechat-modal > img {
+  .wechat-modal > img,
+  .wechat-modal > picture {
     width: 100%;
   }
 }
