@@ -1049,11 +1049,13 @@ footer.sticky-bottom {
 
         /* Dimensions ships a fixed 88px wide box for its small_rectangle style,
            which is narrower than its own SVG once that is scaled to the shared
-           height, so let those wrappers shrink to their content instead of
-           cropping the citation count. */
-        .__dimensions_Link,
-        .__dimensions_Badge,
-        .__dimensions_Badge_Image {
+           height, so release those wrappers to their content instead of cropping
+           the citation count. Deliberately written with element selectors: the
+           Dimensions class names only appear after its script runs, so PurgeCSS
+           would strip a class-based rule out of the deployed CSS. */
+        > span > a,
+        > span > a > div,
+        > span > a > div > div {
           width: auto !important;
           height: var(--badge-height) !important;
         }
