@@ -30,4 +30,4 @@ permalink: /zh/blog/:year/ionogim-reproducible-gim/
 
 **要点：** ionogim 把全球电离层 TEC 建模流程代码化，重点是让几何、清洗、正则化和输出选择可检查、可复现。
 
-相关：[在此网站上阅读更多内容](/projects/ionogim/) · [出版物](/publications/) · [项目](/projects/)
+相关：[在此网站上阅读更多内容](/zh/projects/ionogim/) · [出版物](/publications/) · [项目](/zh/projects/)

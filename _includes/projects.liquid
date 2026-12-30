@@ -1,10 +1,8 @@
 {%- assign page_lang = page.lang | default: site.lang | default: 'en' -%}
-{%- comment -%} Shared trilingual detail page: jump straight to the reader's section. {%- endcomment -%}
-{%- assign card_anchor = '' -%}
-{%- if page_lang == 'zh' -%}{%- assign card_anchor = '#chinese' -%}
-{%- elsif page_lang == 'ru' -%}{%- assign card_anchor = '#russian' -%}{%- endif -%}
+{%- comment -%} Cards open the detail page in the current list-page language; _plugins/project_i18n.rb builds the /zh and /ru routes. {%- endcomment -%}
+{%- assign card_href = project.url | lang_url | relative_url -%}
 <div class="col">
-  <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{{ card_anchor }}{% endif %}">
+  <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ card_href }}{% endif %}">
     <div class="card h-100 hoverable">
       {% if project.img %}
         {%

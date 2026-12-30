@@ -1,7 +1,9 @@
 {%- comment -%}
   hreflang cluster for search engines + an x-default pointing at English.
   Pages and posts that declare `lang_ref` participate; generated archive
-  pages do not declare one and are left alone.
+  pages do not declare one and are left alone. Project detail pages are
+  generated per language by _plugins/project_i18n.rb and share
+  `lang_ref: project-<slug>`, so the project collection is included as well.
 {%- endcomment -%}
 {%- if paginator and paginator.page > 1 and page.url contains '/blog/page/' -%}
   {%- for l in site.data.i18n_languages -%}
@@ -17,6 +19,8 @@
     {%- assign post_alts = site.posts | where: "lang_ref", page.lang_ref -%}
     {%- assign i18n_alts = i18n_alts | concat: post_alts -%}
   {%- endif -%}
+  {%- assign project_alts = site.projects | where: "lang_ref", page.lang_ref -%}
+  {%- assign i18n_alts = i18n_alts | concat: project_alts -%}
   {%- for l in site.data.i18n_languages -%}
     {%- assign alt = i18n_alts | where: "lang", l.code | first -%}
     {%- if alt %}

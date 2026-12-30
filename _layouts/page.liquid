@@ -30,4 +30,19 @@ layout: default
   {% if site.giscus and page.giscus_comments %}
     {% include giscus.liquid %}
   {% endif %}
+
+  {%- if page.project_detail -%}
+  <script>
+    // Old links used /projects/<slug>/#chinese or #russian before the pages were
+    // split into real per-language URLs. Send those stale hashes to the matching
+    // language route (the hreflang alternate is emitted in <head>).
+    (function () {
+      var h = window.location.hash;
+      if (h !== '#chinese' && h !== '#russian') return;
+      var want = h === '#chinese' ? 'zh-Hans' : 'ru';
+      var alt = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
+      if (alt && alt.href) window.location.replace(alt.href);
+    })();
+  </script>
+  {%- endif -%}
 </div>

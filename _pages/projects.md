@@ -13,7 +13,7 @@ horizontal: false
 
 <!-- pages/projects.md -->
 {% assign page_lang = page.lang | default: site.lang | default: 'en' %}
-<p class="lead">A case-study showroom of the research programs, grants, fellowships, industry collaboration and shared infrastructure I have worked with — alongside the open-source research software and Obsidian plugins I build. Every card opens a trilingual write-up (English · 中文 · Русский) with figures, my role and official record links. The code itself lives on the compact <a href="{{ '/repositories/' | lang_url | relative_url }}">Repositories index</a> with versions, releases and install commands: this gallery is the story and the results behind the code, while the index is the shelf and the installation manual.</p>
+<p class="lead">A case-study showroom of the research programs, grants, fellowships, industry collaboration and shared infrastructure I have worked with — alongside the open-source research software and Obsidian plugins I build. Every card opens the case study in the language of this page; use the language switcher in the top-right navigation to move between English, 中文 and Русский. Each write-up includes figures, my role and official record links. The code itself lives on the compact <a href="{{ '/repositories/' | lang_url | relative_url }}">Repositories index</a> with versions, releases and install commands: this gallery is the story and the results behind the code, while the index is the shelf and the installation manual.</p>
 
 <div class="proj-cat-chips mb-4">
   {% for category in page.display_categories %}

@@ -13,7 +13,7 @@ horizontal: false
 
 <!-- pages/projects.md -->
 {% assign page_lang = page.lang | default: site.lang | default: 'en' %}
-<p class="lead">这里是我的「作品展厅」：集中展示我参与过的科研项目与基金、奖学金与公派资助、产业合作以及共享科研平台，也包括我开发的开源科研软件与 Obsidian 插件。每张卡片都链接到中英俄三语详情页（English · 中文 · Русский），配有示意图、本人角色与官方记录链接。代码本身则整理在紧凑的<a href="{{ '/repositories/' | lang_url | relative_url }}">代码仓库索引</a>中，包含版本、发布与安装命令——如果说本页是“作品与故事”，仓库索引就是“代码货架与安装手册”。</p>
+<p class="lead">这里是我的「作品展厅」：集中展示我参与过的科研项目与基金、奖学金与公派资助、产业合作以及共享科研平台，也包括我开发的开源科研软件与 Obsidian 插件。每张卡片都打开当前语言的案例详情页；如需切换语言，请用右上角导航栏里的语言开关（English / 中文 / Русский）。详情页配有示意图、本人角色与官方记录链接。代码本身则整理在紧凑的<a href="{{ '/repositories/' | lang_url | relative_url }}">代码仓库索引</a>中，包含版本、发布与安装命令——如果说本页是“作品与故事”，仓库索引就是“代码货架与安装手册”。</p>
 
 <div class="proj-cat-chips mb-4">
   {% for category in page.display_categories %}

@@ -10,8 +10,10 @@
 # translated. The research/grant case studies carry fully localized titles
 # and descriptions.
 #
-# Every long-form case study under /projects/<slug>/ is a single URL with
-# English + 中文 + Русский sections reached through #chinese / #russian.
+# Each long-form case study is authored as one three-section file in
+# _projects/<slug>.md and split at build time by _plugins/project_i18n.rb into
+# three real URLs: /projects/<slug>/ (en), /zh/projects/<slug>/ (zh) and
+# /ru/projects/<slug>/ (ru), sharing lang_ref project-<slug>.
 # -----------------------------------------------------------------------------
 
 # ---- Research projects, grants and fellowships -----------------------------

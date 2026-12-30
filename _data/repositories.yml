@@ -2,7 +2,7 @@
 # 每张卡片渲染成：名称 + 描述 + 元信息行 + Source / Releases 两个按钮。
 # 描述分中英俄三份，三个页面各自取用，改这里一处即可。
 # case_slug 指向 Projects 展厅里对应的案例详情页，用于“代码货架 ↔ 案例橱窗”双向互链；
-# 留空则不显示案例入口。三语页面会自动补上 #chinese / #russian 锚点。
+# 留空则不显示案例入口。三个语言页面分别链接到 /projects、/zh/projects、/ru/projects 下的同一条案例。
 
 repositories:
   - name: Code Studio

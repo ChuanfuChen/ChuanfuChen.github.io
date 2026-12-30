@@ -6,6 +6,8 @@
     {%- assign post_alts = site.posts | where: "lang_ref", page.lang_ref -%}
     {%- assign i18n_alts = i18n_alts | concat: post_alts -%}
   {%- endif -%}
+  {%- assign project_alts = site.projects | where: "lang_ref", page.lang_ref -%}
+  {%- assign i18n_alts = i18n_alts | concat: project_alts -%}
 {%- endif -%}
 {%- assign i18n_languages = site.data.i18n_languages -%}
 {%- assign i18n_current = i18n_languages | where: "code", page_lang | first -%}
@@ -20,8 +22,11 @@
   <a href>, so switching keeps working without JavaScript — CSS :focus-within
   keeps the menu reachable from the keyboard.
   The active language is the one declared by the page being rendered; every
-  other entry points at the same `lang_ref` in that language. When a page has
-  no translation at all, the link falls back to that language's home page.
+  other entry points at the same `lang_ref` in that language. Project detail
+  pages are split into real per-language URLs by _plugins/project_i18n.rb and
+  share the same lang_ref, so they resolve here exactly like every other page.
+  When a page has no translation at all, the link falls back to that language's
+  home page.
 {%- endcomment -%}
 <div class="i18n-switch" data-i18n-switch>
   <button
@@ -35,15 +40,6 @@
     <i class="ti ti-chevron-down" aria-hidden="true"></i>
   </button>
   <div class="i18n-menu">
-    {%- comment -%}
-      Project detail pages are one shared document containing EN + 中文 + Русский
-      sections, so the switcher jumps to the matching in-page anchor instead of
-      sending the visitor to the language home page.
-    {%- endcomment -%}
-    {%- assign i18n_is_project_detail = false -%}
-    {%- if page.collection == "projects" and page.url contains "/projects/" -%}
-      {%- assign i18n_is_project_detail = true -%}
-    {%- endif -%}
     {%- for l in i18n_languages -%}
       {%- assign i18n_target = i18n_alts | where: "lang", l.code | first -%}
       {%- if is_blog_pagination -%}
@@ -55,11 +51,6 @@
         {%- assign i18n_available = true -%}
       {%- elsif i18n_target -%}
         {%- assign i18n_href = i18n_target.url -%}
-        {%- assign i18n_available = true -%}
-      {%- elsif i18n_is_project_detail -%}
-        {%- if l.code == "zh" -%}{%- assign i18n_href = page.url | append: "#chinese" -%}
-        {%- elsif l.code == "ru" -%}{%- assign i18n_href = page.url | append: "#russian" -%}
-        {%- else -%}{%- assign i18n_href = page.url -%}{%- endif -%}
         {%- assign i18n_available = true -%}
       {%- else -%}
         {%- assign i18n_href = l.home -%}
