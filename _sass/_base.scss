@@ -819,6 +819,18 @@ footer.sticky-bottom {
       .abbr {
         margin-bottom: 0.5rem;
 
+        /* Between 576px and 991px the Bootstrap container is only 540–720px
+           wide, so a 2/12 venue column is ~90–120px and the chip has barely
+           60–90px of usable text width: short labels like "Lomonosov" or
+           "JGR‑Space" still broke onto two lines on iPad. Give the column
+           3/12 on those screens (the entry body uses 8/12, so 11/12 total
+           is still inside the row) and the chips stay on one line. */
+        @media (min-width: 576px) and (max-width: 991.98px) {
+          flex: 0 0 25%;
+          width: 25%;
+          max-width: 25%;
+        }
+
         /* Venue chip: keep the coloured box, but always print its label in
            white — in dark mode the chip used to inherit the card background
            (a near-black grey), so the venue name was barely legible.
