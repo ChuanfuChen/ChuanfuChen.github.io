@@ -19,7 +19,7 @@ profiles:
       <p style="display:block;margin:2px 0">物理数学博士</p>
       <p style="display:block;margin:2px 0">大连海事大学 · <a href="/zh/msu/">莫斯科国立大学</a></p>
   - align: left
-    image: Padokhin_A_M.jpg
+    image: Padokhin_A_M.png
     alt: "阿尔乔姆·帕多欣"
     content: about_padokhin.md
     image_circular: false # crops the image to make it circular
@@ -29,7 +29,7 @@ profiles:
       <p style="display:block;margin:2px 0">莫斯科国立大学 · 日地物理研究所</p>
       <p style="display:block;margin:4px 0 0"><a href="https://orcid.org/0000-0002-0190-2140" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?user=NdyH440AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="http://atmosphere.phys.msu.ru/employee/3457" target="_blank" rel="noopener">莫大主页</a></p>
   - align: right
-    image: Andreeva_E_S.jpg
+    image: Andreeva_E_S.png
     alt: "叶莲娜·安德烈耶娃"
     content: about_andreeva.md
     image_circular: false # crops the image to make it circular
@@ -39,7 +39,7 @@ profiles:
       <p style="display:block;margin:2px 0">莫斯科国立大学物理系</p>
       <p style="display:block;margin:4px 0 0"><a href="https://istina.msu.ru/workers/494942/" target="_blank" rel="noopener">ISTINA</a> · <a href="http://atmosphere.phys.msu.ru/employee/3961" target="_blank" rel="noopener">莫大主页</a> · <a href="mailto:es_andreeva@physics.msu.ru">邮件</a></p>
   - align: left
-    image: Zakharov_V_I.jpg
+    image: Zakharov_V_I.png
     alt: "维克多·扎哈罗夫"
     content: about_zakharov.md
     image_circular: false # crops the image to make it circular

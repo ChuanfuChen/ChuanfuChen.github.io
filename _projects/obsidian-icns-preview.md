@@ -2,7 +2,7 @@
 layout: page
 title: ICNS Preview
 description: Preview Apple .icns icon files inside Obsidian — tab, modal or inline — with a pure-JavaScript parser and zero dependencies.
-img: assets/img/icns-preview-cover.jpg
+img: assets/img/icns-preview-cover.png
 importance: 3
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-icns-preview
@@ -15,7 +15,7 @@ hide_description: true
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/icns-preview-cover.jpg" title="ICNS Preview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/icns-preview-cover.png" title="ICNS Preview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -190,7 +190,7 @@ Assets/AppIcon.icns|128
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/icns-preview-cover.jpg" title="ICNS Preview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/icns-preview-cover.png" title="ICNS Preview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

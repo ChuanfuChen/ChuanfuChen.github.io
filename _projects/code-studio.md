@@ -2,7 +2,7 @@
 layout: page
 title: Code Studio
 description: Edit code files in a real CodeMirror editor inside Obsidian, with live HTML/JSON/CSV/BibTeX preview, notebook, mail, saved-page and reference-list viewers, and in-app execution.
-img: assets/img/code-studio-cover.jpg
+img: assets/img/code-studio-cover.png
 importance: 1
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-code-studio
@@ -17,7 +17,7 @@ It is the largest of the plugins I use daily: one `main.js`, a permissive licenc
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/code-studio-cover.jpg" title="Code Studio" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/code-studio-cover.png" title="Code Studio" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -93,7 +93,7 @@ MIT licensed, no telemetry, no bundled binaries. The repository ships the source
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/code-studio-cover.jpg" title="Code Studio" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/code-studio-cover.png" title="Code Studio" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -169,7 +169,7 @@ MIT 许可，无遥测、无内置二进制。仓库里带源码、变更日志�
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/code-studio-cover.jpg" title="Code Studio" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/code-studio-cover.png" title="Code Studio" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

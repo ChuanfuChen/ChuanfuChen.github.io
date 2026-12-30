@@ -2,7 +2,7 @@
 layout: page
 title: iWork Preview
 description: Preview Pages, Numbers and Keynote documents inside Obsidian — cover rendering, zoom, embedded media and one-click export, fully local.
-img: assets/img/iwork-preview-cover.jpg
+img: assets/img/iwork-preview-cover.png
 importance: 4
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-iwork-preview
@@ -15,7 +15,7 @@ hide_description: true
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/iwork-preview-cover.jpg" title="iWork Preview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/iwork-preview-cover.png" title="iWork Preview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -45,7 +45,7 @@ That is awkward in exactly the situation where a note vault is most useful: a re
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/iwork-cover-compare.jpg" title="Rendering comparison" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/iwork-cover-compare.png" title="Rendering comparison" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -199,7 +199,7 @@ Plugin code is MIT licensed. Current version 1.3.2.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/iwork-preview-cover.jpg" title="iWork Preview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/iwork-preview-cover.png" title="iWork Preview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -229,7 +229,7 @@ Plugin code is MIT licensed. Current version 1.3.2.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/iwork-cover-compare.jpg" title="Сравнение рендеринга" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/iwork-cover-compare.png" title="Сравнение рендеринга" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

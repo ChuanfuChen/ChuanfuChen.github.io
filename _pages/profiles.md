@@ -19,7 +19,7 @@ profiles:
       <p style="display:block;margin:2px 0">Ph.D. in Physics and Mathematics</p>
       <p style="display:block;margin:2px 0">Dalian Maritime University · <a href="/msu/">Lomonosov MSU</a></p>
   - align: left
-    image: Padokhin_A_M.jpg
+    image: Padokhin_A_M.png
     alt: "Artem M. Padokhin"
     content: about_padokhin.md
     image_circular: false # crops the image to make it circular
@@ -29,7 +29,7 @@ profiles:
       <p style="display:block;margin:2px 0">Lomonosov MSU · ISTP SB RAS</p>
       <p style="display:block;margin:4px 0 0"><a href="https://orcid.org/0000-0002-0190-2140" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?user=NdyH440AAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a> · <a href="http://atmosphere.phys.msu.ru/employee/3457" target="_blank" rel="noopener">MSU profile</a></p>
   - align: right
-    image: Andreeva_E_S.jpg
+    image: Andreeva_E_S.png
     alt: "Elena S. Andreeva"
     content: about_andreeva.md
     image_circular: false # crops the image to make it circular
@@ -39,7 +39,7 @@ profiles:
       <p style="display:block;margin:2px 0">Lomonosov MSU, Faculty of Physics</p>
       <p style="display:block;margin:4px 0 0"><a href="https://istina.msu.ru/workers/494942/" target="_blank" rel="noopener">ISTINA</a> · <a href="http://atmosphere.phys.msu.ru/employee/3961" target="_blank" rel="noopener">MSU profile</a> · <a href="mailto:es_andreeva@physics.msu.ru">Email</a></p>
   - align: left
-    image: Zakharov_V_I.jpg
+    image: Zakharov_V_I.png
     alt: "Victor I. Zakharov"
     content: about_zakharov.md
     image_circular: false # crops the image to make it circular

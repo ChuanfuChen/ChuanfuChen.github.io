@@ -18,8 +18,11 @@ layout: default
       </ul>
     </div>
     <figure class="tch-hero-figure">
-      {% assign hero_path = '/assets/img/' | append: t.hero.image | relative_url %}
-      {% include responsive_img.liquid path=hero_path sizes="100vw" alt=t.hero.image_alt loading="eager" %}
+      <img
+        src="{{ '/assets/img/' | append: t.hero.image | relative_url }}"
+        alt="{{ t.hero.image_alt | escape }}"
+        loading="eager"
+      >
       <figcaption>{{ t.hero.image_caption }}</figcaption>
     </figure>
   </header>
@@ -64,8 +67,11 @@ layout: default
         {% when 'courses' %}
           {% if section.banner %}
             <figure class="tch-banner">
-              {% assign banner_path = '/assets/img/' | append: section.banner.image | relative_url %}
-              {% include responsive_img.liquid path=banner_path sizes="(min-width: 1200px) 1140px, 100vw" alt=section.banner.caption %}
+              <img
+                src="{{ '/assets/img/' | append: section.banner.image | relative_url }}"
+                alt="{{ section.banner.caption | escape }}"
+                loading="lazy"
+              >
               <figcaption>{{ section.banner.caption }}</figcaption>
             </figure>
           {% endif %}

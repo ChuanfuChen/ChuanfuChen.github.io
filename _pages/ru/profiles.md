@@ -19,7 +19,7 @@ profiles:
       <p style="display:block;margin:2px 0">Кандидат физико-математических наук</p>
       <p style="display:block;margin:2px 0">Даляньский морской университет · <a href="/ru/msu/">МГУ</a></p>
   - align: left
-    image: Padokhin_A_M.jpg
+    image: Padokhin_A_M.png
     alt: "Артём М. Падохин"
     content: about_padokhin.md
     image_circular: false # crops the image to make it circular
@@ -29,7 +29,7 @@ profiles:
       <p style="display:block;margin:2px 0">МГУ · ИСЗФ СО РАН</p>
       <p style="display:block;margin:4px 0 0"><a href="https://orcid.org/0000-0002-0190-2140" target="_blank" rel="noopener">ORCID</a> · <a href="https://scholar.google.com/citations?user=NdyH440AAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a> · <a href="http://atmosphere.phys.msu.ru/employee/3457" target="_blank" rel="noopener">Страница МГУ</a></p>
   - align: right
-    image: Andreeva_E_S.jpg
+    image: Andreeva_E_S.png
     alt: "Елена С. Андреева"
     content: about_andreeva.md
     image_circular: false # crops the image to make it circular
@@ -39,7 +39,7 @@ profiles:
       <p style="display:block;margin:2px 0">МГУ, физический факультет</p>
       <p style="display:block;margin:4px 0 0"><a href="https://istina.msu.ru/workers/494942/" target="_blank" rel="noopener">ИСТИНА</a> · <a href="http://atmosphere.phys.msu.ru/employee/3961" target="_blank" rel="noopener">Страница МГУ</a> · <a href="mailto:es_andreeva@physics.msu.ru">Почта</a></p>
   - align: left
-    image: Zakharov_V_I.jpg
+    image: Zakharov_V_I.png
     alt: "Виктор И. Захаров"
     content: about_zakharov.md
     image_circular: false # crops the image to make it circular

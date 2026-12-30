@@ -2,7 +2,7 @@
 layout: page
 title: HEIC Image Preview
 description: Decode .heic and .heif photos inside Obsidian — libheif compiled to WebAssembly, bundled in a single main.js, fully offline.
-img: assets/img/heic-preview-cover.jpg
+img: assets/img/heic-preview-cover.png
 importance: 2
 category: obsidian
 github: https://github.com/ChuanfuChen/obsidian-heic-preview
@@ -15,7 +15,7 @@ hide_description: true
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/heic-preview-cover.jpg" title="HEIC Image Preview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/heic-preview-cover.png" title="HEIC Image Preview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -176,7 +176,7 @@ TypeScript + esbuild；运行时唯一依赖是 `libheif-js`（LGPL-3.0）；官
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/heic-preview-cover.jpg" title="HEIC Image Preview" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/heic-preview-cover.png" title="HEIC Image Preview" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
