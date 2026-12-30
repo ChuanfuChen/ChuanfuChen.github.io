@@ -385,13 +385,43 @@ ul.task-list input[type="checkbox"] {
 
 #light-toggle,
 #search-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.5rem;
   padding: 0;
   border: 0;
   background-color: inherit;
   color: var(--global-text-color);
+  line-height: 1;
 
   &:hover {
     color: var(--global-hover-color);
+  }
+}
+
+/* Search entry is icon-only, so the room the old "ctrl k" label took becomes
+   breathing space: the magnifier sits centred between the language switch and
+   the theme toggle with matched optical gaps, and the glyph is sized to the
+   theme icon beside it so the two read as one group of controls. */
+#navbar #search-toggle .nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 0.35rem;
+  padding-left: 0.6rem;
+
+  i {
+    display: inline-block;
+    font-size: 1.05rem;
+    line-height: 1;
+  }
+}
+
+@media (min-width: 1100px) {
+  #navbar #search-toggle .nav-link {
+    padding-right: 0.5rem;
+    padding-left: 1rem;
   }
 }
 
@@ -984,14 +1014,17 @@ footer.sticky-bottom {
         }
       }
 
-      /* Altmetric / Dimensions / Google Scholar badges are three widgets made by
-         three different scripts. Each one draws a ~18–20px image inside a box of
-         its own height, and the Altmetric box keeps the surrounding line-height
-         (~25px), so the image ends up ~3px above the middle of the row while the
-         others sit on it. Making every badge a flex box with line-height 1
-         removes that leading, and the row's own centring then lines the three
-         images up on one axis. */
+      /* Altmetric / Dimensions / Google Scholar badges come from three different
+         vendors, and each ships its own artwork, so their heights never match by
+         default: Altmetric is an 88×18 bitmap, Dimensions an inline SVG (440×90
+         viewBox, so it scales crisply) and shields.io a 89×20 SVG. Everything is
+         therefore pinned to one height and one corner radius here: the images are
+         scaled to exactly --badge-height (the tiny Altmetric bitmap is served at
+         2× so upscaling 18→20px stays sharp) and each badge artwork gets the same
+         --badge-radius, so the row reads as three identical rounded rectangles. */
       .badges {
+        --badge-height: 1.25rem;
+        --badge-radius: 0.25rem;
         display: flex;
         flex-wrap: wrap;
         align-items: center;
@@ -1003,6 +1036,7 @@ footer.sticky-bottom {
         > a {
           display: flex;
           align-items: center;
+          height: var(--badge-height);
           margin: 0;
           padding: 0;
           color: $black-color;
@@ -1013,11 +1047,27 @@ footer.sticky-bottom {
           text-decoration: underline;
         }
 
+        /* Dimensions ships a fixed 88px wide box for its small_rectangle style,
+           which is narrower than its own SVG once that is scaled to the shared
+           height, so let those wrappers shrink to their content instead of
+           cropping the citation count. */
+        .__dimensions_Link,
+        .__dimensions_Badge,
+        .__dimensions_Badge_Image {
+          width: auto !important;
+          height: var(--badge-height) !important;
+        }
+
         img,
+        svg,
         iframe {
           display: block;
-          vertical-align: middle;
+          height: var(--badge-height);
+          width: auto;
+          max-width: none;
           margin: 0;
+          border-radius: var(--badge-radius);
+          vertical-align: middle;
         }
       }
 
