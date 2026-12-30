@@ -9,15 +9,15 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-блог",
-          title: "Блог",
+  },{id: "nav-博客",
+          title: "博客",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-博客",
-          title: "博客",
+        },{id: "nav-блог",
+          title: "Блог",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -30,19 +30,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-публикации",
-          title: "Публикации",
-          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/publications/";
-          },
         },{id: "nav-论文",
           title: "论文",
           description: "经同行评议的期刊论文与会议论文，按发表时间倒序排列。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/publications/";
+          },
+        },{id: "nav-публикации",
+          title: "Публикации",
+          description: "Рецензируемые журнальные статьи и материалы конференций в обратном хронологическом порядке.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/publications/";
           },
         },{id: "nav-publications",
           title: "publications",
@@ -51,33 +51,26 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-проекты",
-          title: "Проекты",
-          description: "Трёхъязычная галерея проектов: гранты РНФ/РФФИ и программы МГУ, стипендия CSC, сотрудничество с Huawei RRI, инфраструктура радиотомографии ионосферы МГУ, открытое научное ПО и плагины Obsidian.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/projects/";
-          },
         },{id: "nav-项目",
           title: "项目",
-          description: "陈川福的三语项目展厅：RSF/RFBR/莫斯科大学科研项目与基金、CSC 公派奖学金、华为俄罗斯研究院合作、电离层科研平台、开源软件与 Obsidian 插件。",
+          description: "陈川福的科研项目与开源作品：电离层与 GNSS 建模方向的 RSF/RFBR 基金、CSC 博士奖学金、华为俄罗斯研究院合作、电离层科研平台，以及开源软件与 Obsidian 插件。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/projects/";
           },
+        },{id: "nav-проекты",
+          title: "Проекты",
+          description: "Исследовательские проекты и открытые разработки в области моделирования ионосферы и GNSS: гранты РНФ/РФФИ, стипендия CSC, сотрудничество с Huawei RRI, ионосферная исследовательская инфраструктура, открытое ПО и плагины Obsidian.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/projects/";
+          },
         },{id: "nav-projects",
           title: "projects",
-          description: "Trilingual gallery of Chuanfu Chen&#39;s research grants and projects (RSF/RFBR/MSU), CSC scholarship, Huawei RRI collaboration, MSU ionosphere facilities, open-source software and Obsidian plugins.",
+          description: "Research projects and open-source work by Chuanfu Chen in ionospheric and GNSS modeling: RSF/RFBR grants, the CSC doctoral scholarship, Huawei RRI collaboration, an ionospheric research facility, open-source software and Obsidian plugins.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
-          },
-        },{id: "nav-репозитории",
-          title: "Репозитории",
-          description: "Локальные инструменты, которые я пишу для своего научного хранилища — плагины Obsidian, открывающие форматы, которые Obsidian не поддерживает.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/repositories/";
           },
         },{id: "nav-开源仓库",
           title: "开源仓库",
@@ -86,19 +79,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/zh/repositories/";
           },
+        },{id: "nav-репозитории",
+          title: "Репозитории",
+          description: "Локальные инструменты, которые я пишу для своего научного хранилища — плагины Obsidian, открывающие форматы, которые Obsidian не поддерживает.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/repositories/";
+          },
         },{id: "nav-repositories",
           title: "repositories",
           description: "Local-first tools I write for my own research vault — Obsidian plugins that open the file types Obsidian cannot.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
-          },
-        },{id: "nav-резюме",
-          title: "Резюме",
-          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/cv/";
           },
         },{id: "nav-简历",
           title: "简历",
@@ -107,19 +100,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/zh/cv/";
           },
+        },{id: "nav-резюме",
+          title: "Резюме",
+          description: "Полное резюме, версия 2027 года (семь страниц). PDF открывается кнопкой вверху.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/cv/";
+          },
         },{id: "nav-curriculum-vitae",
           title: "Curriculum Vitae",
           description: "Full CV, updated for 2027. The PDF button opens the print layout.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
-          },
-        },{id: "nav-преподавание",
-          title: "Преподавание",
-          description: "Преподавание Чэнь Чуаньфу — курсы на физическом факультете МГУ, руководство выпускными работами и подготовка магистрантов и аспирантов в Даляньском морском университете.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/teaching/";
           },
         },{id: "nav-教学",
           title: "教学",
@@ -128,6 +121,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/zh/teaching/";
           },
+        },{id: "nav-преподавание",
+          title: "Преподавание",
+          description: "Преподавание Чэнь Чуаньфу — курсы на физическом факультете МГУ, руководство выпускными работами и подготовка магистрантов и аспирантов в Даляньском морском университете.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/teaching/";
+          },
         },{id: "nav-teaching",
           title: "Teaching",
           description: "Teaching by Chuanfu Chen — courses at the MSU Faculty of Physics, capstone supervision and graduate training at Dalian Maritime University.",
@@ -135,19 +135,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-коллектив",
-          title: "Коллектив",
-          description: "Наставники, коллеги и члены исследовательской команды Чэнь Чуаньфу в области физики ионосферы, ГНСС и космической погоды в МГУ, ИСЗФ СО РАН и других институтах.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/ru/people/";
-          },
         },{id: "nav-团队",
           title: "团队",
           description: "陈川福在电离层物理、GNSS 与空间天气方向的导师、合作者及研究团队成员，来自莫斯科国立大学、俄罗斯科学院太阳—地球物理研究所等机构。",
           section: "Navigation",
           handler: () => {
             window.location.href = "/zh/people/";
+          },
+        },{id: "nav-коллектив",
+          title: "Коллектив",
+          description: "Наставники, коллеги и члены исследовательской команды Чэнь Чуаньфу в области физики ионосферы, ГНСС и космической погоды в МГУ, ИСЗФ СО РАН и других институтах.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ru/people/";
           },
         },{id: "nav-people",
           title: "people",
