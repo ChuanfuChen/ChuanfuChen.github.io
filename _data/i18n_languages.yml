@@ -8,6 +8,9 @@
 #   code      directory prefix / value of `lang:` in front matter
 #   name      label shown in the switcher (endonym, never translated)
 #   short     compact label used in the navbar pill
+#   badge     small code shown to the right of `name` in the switcher menu;
+#             defaults to `short` (EN / 中 / РУ — the usual convention of a
+#             two-letter code or a single-script character per language)
 #   hreflang  value for <link rel="alternate" hreflang="…">
 #   home      where the switcher goes when the current page has no translation
 #   dir       text direction
@@ -16,6 +19,7 @@
 - code: en
   name: English
   short: EN
+  badge: EN
   hreflang: en
   og_locale: en_US
   home: /
@@ -24,6 +28,7 @@
 - code: zh
   name: 中文
   short: 中文
+  badge: 中
   hreflang: zh-Hans
   og_locale: zh_CN
   home: /zh/
@@ -32,6 +37,7 @@
 - code: ru
   name: Русский
   short: РУ
+  badge: РУ
   hreflang: ru
   og_locale: ru_RU
   home: /ru/

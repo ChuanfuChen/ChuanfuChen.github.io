@@ -37,6 +37,18 @@ $black-color: #000000 !default;
 $code-bg-color-light: rgba($purple-color, 0.05);
 $code-bg-color-dark: #2c3237 !default;
 
+// Footer surface — a quiet tonal step away from the page background, so the
+// copyright bar belongs to the page in both themes (no inverted colour block).
+$footer-bg-light: #f4f5f7 !default;
+$footer-text-light: #5b6169 !default;
+$footer-link-hover-light: #6d0666 !default;
+$footer-border-light: rgba(0, 0, 0, 0.08) !default;
+
+$footer-bg-dark: #151516 !default;
+$footer-text-dark: #9aa0a6 !default;
+$footer-link-hover-dark: #66c4e0 !default;
+$footer-border-dark: #2a2a2c !default;
+
 // Font awesome location
 $fa-font-path: "../webfonts";
 

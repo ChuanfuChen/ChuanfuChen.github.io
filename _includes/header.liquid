@@ -132,10 +132,9 @@
             </li>
           {% endif %}
           {% if site.enable_darkmode %}
-            <!-- Toogle theme mode -->
+            <!-- Toggle theme mode: only light and dark, no third "follow system" step -->
             <li class="toggle-container">
-              <button id="light-toggle" title="{{ 'ui.theme' | t }}">
-                <i class="ti ti-sun-moon" id="light-toggle-system"></i>
+              <button id="light-toggle" title="{{ 'ui.theme' | t }}" aria-label="{{ 'ui.theme' | t }}">
                 <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
                 <i class="ti ti-sun-filled" id="light-toggle-light"></i>
               </button>

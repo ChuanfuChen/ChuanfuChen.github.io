@@ -1,14 +1,14 @@
 // Has to be in the head tag, otherwise a flicker effect will occur.
 
-// Toggle through light, dark, and system theme settings.
+// Toggle between light and dark only. The site has no third "system" state: the
+// very first visit follows the operating-system preference, and from the first
+// click on the toggle the visitor's choice is what counts.
 let toggleThemeSetting = () => {
-  let themeSetting = determineThemeSetting();
-  if (themeSetting == "system") {
+  let theme = determineComputedTheme();
+  if (theme == "dark") {
     setThemeSetting("light");
-  } else if (themeSetting == "light") {
-    setThemeSetting("dark");
   } else {
-    setThemeSetting("system");
+    setThemeSetting("dark");
   }
 };
 
@@ -251,36 +251,43 @@ let transTheme = () => {
   }, 500);
 };
 
-// Determine the expected state of the theme toggle, which can be "dark", "light", or
-// "system". Default is "system".
+// The visitor's own choice, "dark" or "light". Until they click the toggle there
+// is no stored choice, so we fall back to the operating-system preference once.
 let determineThemeSetting = () => {
   let themeSetting = localStorage.getItem("theme");
-  if (themeSetting != "dark" && themeSetting != "light" && themeSetting != "system") {
-    themeSetting = "system";
+  if (themeSetting != "dark" && themeSetting != "light") {
+    themeSetting = determineSystemTheme();
   }
   return themeSetting;
 };
 
-// Determine the computed theme, which can be "dark" or "light". If the theme setting is
-// "system", the computed theme is determined based on the user's system preference.
-let determineComputedTheme = () => {
-  let themeSetting = determineThemeSetting();
-  if (themeSetting == "system") {
-    const userPref = window.matchMedia;
-    if (userPref && userPref("(prefers-color-scheme: dark)").matches) {
-      return "dark";
-    } else {
-      return "light";
-    }
-  } else {
-    return themeSetting;
+// The operating-system preference, reduced to the two themes this site has.
+let determineSystemTheme = () => {
+  const userPref = window.matchMedia;
+  if (userPref && userPref("(prefers-color-scheme: dark)").matches) {
+    return "dark";
   }
+  return "light";
 };
+
+// Whether the visitor has already picked a theme themselves.
+let hasStoredThemeSetting = () => {
+  let themeSetting = localStorage.getItem("theme");
+  return themeSetting == "dark" || themeSetting == "light";
+};
+
+// Determine the computed theme, which can be "dark" or "light".
+let determineComputedTheme = () => determineThemeSetting();
 
 let initTheme = () => {
   let themeSetting = determineThemeSetting();
 
-  setThemeSetting(themeSetting);
+  // Reflect the choice in CSS (which icon the toggle shows) but do not persist it:
+  // the first visit simply follows the system, and nothing is written until the
+  // visitor clicks the toggle.
+  document.documentElement.setAttribute("data-theme-setting", themeSetting);
+
+  applyTheme();
 
   // Add event listener to the theme toggle button.
   document.addEventListener("DOMContentLoaded", function () {
@@ -291,8 +298,12 @@ let initTheme = () => {
     });
   });
 
-  // Add event listener to the system theme preference change.
+  // Follow the system preference only while the visitor has not chosen a theme.
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", ({ matches }) => {
+    if (hasStoredThemeSetting()) {
+      return;
+    }
+    document.documentElement.setAttribute("data-theme-setting", determineSystemTheme());
     applyTheme();
   });
 };

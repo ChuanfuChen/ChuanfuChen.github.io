@@ -68,8 +68,9 @@
         {% endif %}
       >
         <span class="i18n-name">{{ l.name }}</span>
-        {%- unless l.short == l.name -%}
-          <span class="i18n-tag">{{ l.short }}</span>
+        {%- assign i18n_badge = l.badge | default: l.short -%}
+        {%- unless i18n_badge == l.name -%}
+          <span class="i18n-tag">{{ i18n_badge }}</span>
         {%- endunless -%}
       </a>
     {%- endfor -%}
