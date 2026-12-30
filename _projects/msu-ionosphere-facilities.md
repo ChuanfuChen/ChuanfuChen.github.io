@@ -18,7 +18,7 @@ The ionospheric research of the Chair of Atmospheric Physics at the **Faculty of
     </div>
 </div>
 <div class="caption">
-    A rooftop array of directional antennas and receiver racks forms the ground segment of the chair's satellite-signal and radio-tomography measurements.
+    A rooftop antenna illustrates reception of satellite signals at three frequencies.
 </div>
 
 ### The two complexes
@@ -70,7 +70,7 @@ The research programs that operate this infrastructure are documented on the [MS
     </div>
 </div>
 <div class="caption">
-    屋顶上的定向天线阵列与接收机机柜构成教研室卫星信号与无线电层析测量的地面段。
+    屋顶天线接收三频卫星信号的示意图。
 </div>
 
 ### 两套设备
@@ -122,7 +122,7 @@ The research programs that operate this infrastructure are documented on the [MS
     </div>
 </div>
 <div class="caption">
-    Крышная решётка направленных антенн и приёмные стойки образуют наземный сегмент измерений спутниковых сигналов и радиотомографии кафедры.
+    Иллюстрация приёма спутниковых сигналов на трёх частотах с помощью антенны на крыше.
 </div>
 
 ### Два комплекса

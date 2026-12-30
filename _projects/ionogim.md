@@ -21,7 +21,7 @@ It is an independent implementation of the phase-difference GIM method, written 
     </div>
 </div>
 <div class="caption">
-    Slant TEC between ground receivers and four GNSS constellations, inverted onto a thin shell of ionospheric electron density.
+    Example VTEC map from CODE GIM, 23 March 2015 at 12:00 UTC. The display is illustrative and uses Natural Earth coastlines.
 </div>
 
 ## The pipeline
@@ -113,7 +113,7 @@ MIT licensed. English, 中文 and Русский READMEs are in the repository.
     </div>
 </div>
 <div class="caption">
-    地面接收机与四大 GNSS 星座之间的斜向 TEC，被反演到一层薄壳上的电离层电子密度。
+    屏幕上的 VTEC 示例来自 CODE GIM（2015 年 3 月 23 日 12:00 UTC），海岸线来自 Natural Earth。此图仅作示意。
 </div>
 
 ### 处理链路
@@ -205,7 +205,7 @@ result = pipe.run("examples/synthetic_demo.csv", out_dir="results/")
     </div>
 </div>
 <div class="caption">
-    Наклонное TEC между наземными приёмниками и четырьмя созвездиями GNSS, инвертированное на тонкую оболочку ионосферной электронной плотности.
+    Пример карты вертикального ПЭС по данным CODE GIM за 23 марта 2015 г., 12:00 UTC. Береговые линии — Natural Earth.
 </div>
 
 ### Конвейер

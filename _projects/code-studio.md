@@ -21,7 +21,7 @@ It is the largest of the plugins I use daily: one `main.js`, a permissive licenc
     </div>
 </div>
 <div class="caption">
-    A file in the vault, a real editor, a run button and an output panel — the whole loop stays inside Obsidian.
+    An illustrative Python editing session with a surface plot in the output pane.
 </div>
 
 ## The problem it solves
@@ -97,7 +97,7 @@ MIT licensed, no telemetry, no bundled binaries. The repository ships the source
     </div>
 </div>
 <div class="caption">
-    库里的文件、真编辑器、运行按钮和输出面板——整个闭环都留在 Obsidian 里。
+    左侧编辑 Python 代码，右侧查看曲面图。界面为示意。
 </div>
 
 ### 它解决的问题
@@ -173,7 +173,7 @@ MIT 许可，无遥测、无内置二进制。仓库里带源码、变更日志�
     </div>
 </div>
 <div class="caption">
-    Файл в хранилище, настоящий редактор, кнопка запуска и панель вывода — весь цикл остаётся внутри Obsidian.
+    Пример редактирования кода Python с графиком поверхности в области вывода.
 </div>
 
 ### Какую проблему он решает

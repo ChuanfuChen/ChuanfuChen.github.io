@@ -49,7 +49,7 @@ That is awkward in exactly the situation where a note vault is most useful: a re
     </div>
 </div>
 <div class="caption">
-    Left: the cover bitmap stretched directly by the browser. Right: the same bitmap with 3× resampling and luminance sharpening.
+    Illustration of the same document at two preview resolutions. <a href="https://github.com/ChuanfuChen/obsidian-iwork-preview/blob/main/screenshots/cover-compare.png">Original rendering comparison</a>.
 </div>
 
 ## The ceiling is in the file, not in the plugin
@@ -233,7 +233,7 @@ Plugin code is MIT licensed. Current version 1.3.2.
     </div>
 </div>
 <div class="caption">
-    Слева: обложка, растянутая браузером напрямую. Справа: тот же bitmap с ресемплингом 3× и повышением яркостной резкости.
+    Иллюстрация одного документа при двух разрешениях предпросмотра. <a href="https://github.com/ChuanfuChen/obsidian-iwork-preview/blob/main/screenshots/cover-compare.png">Исходное сравнение</a>.
 </div>
 
 ### Потолок качества задаёт файл, а не плагин

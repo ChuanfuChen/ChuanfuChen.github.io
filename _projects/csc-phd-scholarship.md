@@ -20,7 +20,7 @@ The scholarship supported the doctoral stage (2021–2024), during which I worke
     </div>
 </div>
 <div class="caption">
-    A symbolic bridge between Chinese and Russian universities: the CSC program supported a full doctoral path at Moscow State University.
+    The CSC scholarship supported my doctoral studies at Lomonosov Moscow State University. A winter view of the main building, illustrated.
 </div>
 
 | Field | Record |
@@ -72,7 +72,7 @@ CSC 博士奖学金（2021–2024）支持了我的博士阶段，使我得以�
     </div>
 </div>
 <div class="caption">
-    连接中俄高校的象征性桥梁：CSC 项目支持了在莫斯科国立大学的完整博士培养路径。
+    CSC 奖学金支持我在罗蒙诺索夫莫斯科国立大学攻读博士学位。图为主楼冬景插画。
 </div>
 
 | 项目信息 | 内容 |
@@ -124,7 +124,7 @@ CSC 博士奖学金（2021–2024）支持了我的博士阶段，使我得以�
     </div>
 </div>
 <div class="caption">
-    Символический мост между китайскими и российскими университетами: программа CSC поддержала полный докторский путь в МГУ.
+    Стипендия CSC поддержала моё обучение в аспирантуре МГУ имени М. В. Ломоносова. На иллюстрации — главное здание зимой.
 </div>
 
 | Поле | Запись |

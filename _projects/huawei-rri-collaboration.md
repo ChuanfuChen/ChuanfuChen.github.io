@@ -20,7 +20,7 @@ The collaboration connected directly to my ionosphere and GNSS work. In June 202
     </div>
 </div>
 <div class="caption">
-    GNSS signals, mathematical waveforms and a research laboratory merge into a technology-insight workflow — generic illustration, no company or document identifiers.
+    An optical bench illustrates the application of physics to engineering problems.
 </div>
 
 | Field | Record |
@@ -46,7 +46,7 @@ The collaboration connected directly to my ionosphere and GNSS work. In June 202
     </div>
 </div>
 <div class="caption">
-    Overlapping waveforms and a magnified insight spark: time–frequency and spectral analysis turns complex signals into engineering decisions.
+    A spectrogram illustrates how signal frequencies change over time.
 </div>
 
 ### Related public outputs
@@ -72,7 +72,7 @@ The collaboration connected directly to my ionosphere and GNSS work. In June 202
     </div>
 </div>
 <div class="caption">
-    GNSS 信号、数学波形与实验室场景融合为技术洞察流程——通用示意图，不含任何公司标识或文件信息。
+    以光学实验台示意物理分析在工程问题中的应用。
 </div>
 
 | 项目信息 | 内容 |
@@ -98,7 +98,7 @@ The collaboration connected directly to my ionosphere and GNSS work. In June 202
     </div>
 </div>
 <div class="caption">
-    交叠的波形与放大镜中的洞察之光：时频与谱分析把复杂信号转化为工程决策。
+    时频图示意信号频率随时间的变化。
 </div>
 
 ### 相关公开成果
@@ -124,7 +124,7 @@ The collaboration connected directly to my ionosphere and GNSS work. In June 202
     </div>
 </div>
 <div class="caption">
-    Сигналы GNSS, математические волны и исследовательская лаборатория сливаются в рабочий процесс технологического форсайта — обобщённая иллюстрация без логотипов и документов.
+    Оптическая скамья иллюстрирует применение физики к инженерным задачам.
 </div>
 
 | Поле | Запись |
@@ -150,7 +150,7 @@ The collaboration connected directly to my ionosphere and GNSS work. In June 202
     </div>
 </div>
 <div class="caption">
-    Перекрывающиеся волновые формы и светящаяся искра в лупе: частотно-временной и спектральный анализ превращает сложные сигналы в инженерные решения.
+    Спектрограмма иллюстрирует изменение частот сигнала во времени.
 </div>
 
 ### Связанные публичные работы

@@ -20,7 +20,7 @@ I contributed as a researcher during my doctoral studies (2021–2024) and in th
     </div>
 </div>
 <div class="caption">
-    Crossing ray paths from a ground receiver network reconstruct a three-dimensional voxel field of ionospheric electron density above the Earth.
+    Intersecting satellite links sample a vertical section of the ionosphere above a ground network.
 </div>
 
 | Field | Record |
@@ -73,7 +73,7 @@ I contributed as a researcher during my doctoral studies (2021–2024) and in th
     </div>
 </div>
 <div class="caption">
-    地面接收台网的交叉射线路径把三维体素化的电离层电子密度场重建在地球之上。
+    交叉的星地观测路径穿过电离层，彩色剖面示意电子密度分布。
 </div>
 
 | 项目信息 | 内容 |
@@ -126,7 +126,7 @@ I contributed as a researcher during my doctoral studies (2021–2024) and in th
     </div>
 </div>
 <div class="caption">
-    Пересекающиеся лучи наземной сети приёмников восстанавливают трёхмерное воксельное поле электронной плотности ионосферы над Землёй.
+    Пересекающиеся лучи между спутниками и приёмниками. Цветом показан условный разрез электронной концентрации в ионосфере.
 </div>
 
 | Поле | Запись |

@@ -20,7 +20,7 @@ The central question is how space-weather and ionospheric variability degrade GN
     </div>
 </div>
 <div class="caption">
-    A cargo ship receives GNSS signals through ionospheric layers and a TEC correction grid: the maritime-navigation setting of the DMU start-up program.
+    A container ship approaches a coastal port. The line marks its route.
 </div>
 
 | Field | Record |
@@ -48,7 +48,7 @@ The central question is how space-weather and ionospheric variability degrade GN
     </div>
 </div>
 <div class="caption">
-    A distorted ionospheric path (amber) is corrected to a straight, calibrated path (cyan) toward the ship's antenna, improving positioning integrity.
+    The amber and cyan lines illustrate ionospheric delay and its correction at a shipborne GNSS receiver. The separation is exaggerated.
 </div>
 
 ### Related outputs and links
@@ -74,7 +74,7 @@ The central question is how space-weather and ionospheric variability degrade GN
     </div>
 </div>
 <div class="caption">
-    货轮在电离层分层与 TEC 改正网格之下接收 GNSS 信号：大连海事大学启动项目的海事导航场景。
+    集装箱船驶过沿岸港区，细线标示航线。
 </div>
 
 | 项目信息 | 内容 |
@@ -102,7 +102,7 @@ The central question is how space-weather and ionospheric variability degrade GN
     </div>
 </div>
 <div class="caption">
-    畸变的电离层路径（琥珀色）被校正为通向船载天线的平直、校准路径（青色），从而提升定位完好性。
+    琥珀色和青色线条示意船载 GNSS 接收机的电离层延迟及其改正。两条线的间距经过放大。
 </div>
 
 ### 相关成果与链接
@@ -128,7 +128,7 @@ The central question is how space-weather and ionospheric variability degrade GN
     </div>
 </div>
 <div class="caption">
-    Грузовое судно принимает сигналы ГНСС сквозь ионосферные слои и сетку поправок TEC: морской контекст стартовой программы ДМОРУ.
+    Контейнеровоз у побережья. Тонкая линия обозначает маршрут.
 </div>
 
 | Поле | Запись |
@@ -156,7 +156,7 @@ The central question is how space-weather and ionospheric variability degrade GN
     </div>
 </div>
 <div class="caption">
-    Искажённый ионосферный путь (янтарный) исправляется в прямой калиброванный путь (голубой) к антенне судна, повышая целостность позиционирования.
+    Две линии условно показывают ионосферную задержку и её коррекцию для судового приёмника ГНСС. Расхождение увеличено.
 </div>
 
 ### Связанные работы и ссылки
