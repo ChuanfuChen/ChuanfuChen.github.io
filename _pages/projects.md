@@ -4,7 +4,7 @@ lang: en
 lang_ref: projects
 title: projects
 permalink: /projects/
-description: "Trilingual gallery of Chuanfu Chen's research grants and projects (RSF/RFBR/MSU), CSC scholarship, Huawei RRI collaboration, MSU ionosphere facilities, open-source software and Obsidian plugins."
+description: "Research projects and open-source work by Chuanfu Chen in ionospheric and GNSS modeling: RSF/RFBR grants, the CSC doctoral scholarship, Huawei RRI collaboration, an ionospheric research facility, open-source software and Obsidian plugins."
 nav: true
 nav_order: 3
 display_categories: [grants, fellowships, industry, facilities, software, obsidian]
@@ -13,7 +13,7 @@ horizontal: false
 
 <!-- pages/projects.md -->
 {% assign page_lang = page.lang | default: site.lang | default: 'en' %}
-<p class="lead">A case-study showroom of the research programs, grants, fellowships, industry collaboration and shared infrastructure I have worked with — alongside the open-source research software and Obsidian plugins I build. Every card opens the case study in the language of this page; use the language switcher in the top-right navigation to move between English, 中文 and Русский. Each write-up includes figures, my role and official record links. The code itself lives on the compact <a href="{{ '/repositories/' | lang_url | relative_url }}">Repositories index</a> with versions, releases and install commands: this gallery is the story and the results behind the code, while the index is the shelf and the installation manual.</p>
+<p class="lead">This page collects 13 selected case studies: five research projects and grants (two RSF projects, plus one each from RFBR, the MSU state task and a Dalian Maritime University start-up grant), one CSC doctoral scholarship, one industry collaboration with Huawei RRI, one ionospheric research facility, and five open-source tools — the ionogim scientific package and four Obsidian plugins, including Code Studio. Each case covers the research context, my role, key results, figures and official records; source code, releases and installation instructions are collected in the <a href="{{ '/repositories/' | lang_url | relative_url }}">Repositories index</a>.</p>
 
 <div class="proj-cat-chips mb-4">
   {% for category in page.display_categories %}

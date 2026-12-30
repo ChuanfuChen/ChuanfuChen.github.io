@@ -4,7 +4,7 @@ title: 项目
 permalink: /zh/projects/
 lang: zh
 lang_ref: projects
-description: "陈川福的三语项目展厅：RSF/RFBR/莫斯科大学科研项目与基金、CSC 公派奖学金、华为俄罗斯研究院合作、电离层科研平台、开源软件与 Obsidian 插件。"
+description: "陈川福的科研项目与开源作品：电离层与 GNSS 建模方向的 RSF/RFBR 基金、CSC 博士奖学金、华为俄罗斯研究院合作、电离层科研平台，以及开源软件与 Obsidian 插件。"
 nav: true
 nav_order: 3
 display_categories: [grants, fellowships, industry, facilities, software, obsidian]
@@ -13,7 +13,7 @@ horizontal: false
 
 <!-- pages/projects.md -->
 {% assign page_lang = page.lang | default: site.lang | default: 'en' %}
-<p class="lead">这里是我的「作品展厅」：集中展示我参与过的科研项目与基金、奖学金与公派资助、产业合作以及共享科研平台，也包括我开发的开源科研软件与 Obsidian 插件。每张卡片都打开当前语言的案例详情页；如需切换语言，请用右上角导航栏里的语言开关（English / 中文 / Русский）。详情页配有示意图、本人角色与官方记录链接。代码本身则整理在紧凑的<a href="{{ '/repositories/' | lang_url | relative_url }}">代码仓库索引</a>中，包含版本、发布与安装命令——如果说本页是“作品与故事”，仓库索引就是“代码货架与安装手册”。</p>
+<p class="lead">本页收录 13 个代表性案例：5 项科研项目与基金（RSF 2 项，RFBR、莫斯科国立大学国家任务、大连海事大学启动基金各 1 项）、1 项国家留学基金委（CSC）博士奖学金、1 项华为俄罗斯研究院产业合作、1 个电离层科研平台，以及 5 个开源工具：ionogim 科研软件，加上 Code Studio 等 4 个 Obsidian 插件。每个案例包含研究背景、本人角色、关键成果、配图与官方记录；源代码、版本发布与安装命令统一整理在<a href="{{ '/repositories/' | lang_url | relative_url }}">代码仓库索引</a>。</p>
 
 <div class="proj-cat-chips mb-4">
   {% for category in page.display_categories %}
