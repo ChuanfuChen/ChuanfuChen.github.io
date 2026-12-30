@@ -821,20 +821,40 @@ footer.sticky-bottom {
 
         /* Venue chip: keep the coloured box, but always print its label in
            white — in dark mode the chip used to inherit the card background
-           (a near-black grey), so the venue name was barely legible. */
+           (a near-black grey), so the venue name was barely legible.
+           Bootstrap badges never wrap, so a long venue name ("Phys. Auroral
+           Phenom.", "Ionospheric Radio Sounding") used to spill out of the
+           coloured box on tablets. The chip is now a wrapping block: it stays
+           as wide as its column and grows taller instead of overflowing. */
         abbr {
-          display: inline-block;
+          display: block;
+          width: 100%;
+          max-width: 100%;
+          padding: 0.3rem 0.35rem;
           background-color: var(--global-theme-color);
+          border-radius: 0.25rem;
           margin-bottom: 0.5rem;
           color: $white-color !important;
+          font-size: 0.72rem;
+          font-weight: 600;
+          line-height: 1.3;
+          text-align: center;
+          white-space: normal;
+          overflow-wrap: anywhere;
+          word-break: break-word;
 
           a {
+            display: block;
             color: $white-color !important;
 
             &:hover {
               color: $white-color !important;
               text-decoration: none;
             }
+          }
+
+          div {
+            overflow-wrap: anywhere;
           }
         }
 
