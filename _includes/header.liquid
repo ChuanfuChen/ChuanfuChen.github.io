@@ -126,8 +126,13 @@
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
-              <button id="search-toggle" title="{{ 'ui.search' | t }}" onclick="openSearchModal()">
-                <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
+              <button
+                id="search-toggle"
+                title="{{ 'ui.search' | t }}"
+                aria-label="{{ 'ui.search' | t }}"
+                onclick="openSearchModal()"
+              >
+                <span class="nav-link"><i class="ti ti-search"></i></span>
               </button>
             </li>
           {% endif %}
