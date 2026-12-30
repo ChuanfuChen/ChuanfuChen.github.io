@@ -312,16 +312,29 @@
             ></span>
           {% endif %}
           {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
-            <a
-              href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.data.socials.scholar_userid }}&citation_for_view={{ site.data.socials.scholar_userid }}:{{ entry.google_scholar_id }}"
-              aria-label="Google Scholar link"
-              role="button"
-            >
-              <img
-                src="https://img.shields.io/badge/scholar-{% google_scholar_citations site.data.socials.scholar_userid entry.google_scholar_id %}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{% google_scholar_citations site.data.socials.scholar_userid entry.google_scholar_id %} Google Scholar citations"
+            {%- assign scholar_cites = entry.scholar_cites | default: '' | strip -%}
+            {%- if scholar_cites == '' -%}
+              {%- capture scholar_cites -%}{% google_scholar_citations site.data.socials.scholar_userid entry.google_scholar_id %}{%- endcapture -%}
+              {%- assign scholar_cites = scholar_cites | strip -%}
+            {%- endif -%}
+            {%- comment -%}
+              Google Scholar blocks most CI machines, so the scraped value can come
+              back as "N/A". Printing that badge looked like a bug on the site, so
+              when no number is known the badge is simply omitted. Pin a number with
+              `scholar_cites={12}` in the bib entry if you want it always visible.
+            {%- endcomment -%}
+            {%- unless scholar_cites contains 'N/A' or scholar_cites == '' %}
+              <a
+                href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.data.socials.scholar_userid }}&citation_for_view={{ site.data.socials.scholar_userid }}:{{ entry.google_scholar_id }}"
+                aria-label="Google Scholar link"
+                role="button"
               >
-            </a>
+                <img
+                  src="https://img.shields.io/badge/scholar-{{ scholar_cites }}-4285F4?logo=googlescholar&labelColor=beige"
+                  alt="{{ scholar_cites }} Google Scholar citations"
+                >
+              </a>
+            {% endunless %}
           {% endif %}
           {% if site.enable_publication_badges.inspirehep and entry_has_inspirehep_badge %}
             <a

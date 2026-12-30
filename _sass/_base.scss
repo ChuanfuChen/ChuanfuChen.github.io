@@ -984,18 +984,38 @@ footer.sticky-bottom {
         }
       }
 
+      /* Altmetric / Dimensions / Google Scholar badges are three widgets made by
+         three different scripts, so their own heights differ (30px donut,
+         20px rectangles, 20px shields.io image). With inline-block + baseline
+         alignment the shorter ones sat visibly lower than the donut. A flex
+         row centred vertically keeps their middle lines on one axis. */
       .badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
         padding-bottom: 0.5rem;
+
         span {
           display: inline-block;
           color: $black-color;
-          height: 100%;
-          padding-right: 0.5rem;
+          padding-right: 0;
           vertical-align: middle;
 
           &:hover {
             text-decoration: underline;
           }
+        }
+
+        a {
+          display: inline-flex;
+          align-items: center;
+        }
+
+        img,
+        iframe {
+          display: block;
+          vertical-align: middle;
         }
       }
 
