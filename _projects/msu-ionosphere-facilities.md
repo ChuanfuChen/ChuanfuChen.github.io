@@ -84,7 +84,7 @@ The research programs that operate this infrastructure are documented on the [MS
 
 | 项目信息 | 内容 |
 | --- | --- |
-| 所属单位 | 莫斯科大学物理系大气物理教研室 |
+| 所属单位 | 莫斯科国立大学物理系大气物理教研室 |
 | 类型 | 共享科学设备 / 科研基础设施 |
 | ISTINA 卡片 | [791391860](https://istina.msu.ru/equipment/card/791391860/) · [791393980](https://istina.msu.ru/equipment/card/791393980/) |
 | 与本人关系 | 博士及初级研究员阶段的使用者 / 研究人员（非研制者或负责人） |

@@ -4,7 +4,7 @@
 
 eyebrow: "Lomonosov Moscow State University"
 title: "Moscow State University"
-description: "Founded in 1755, the oldest university in Russia — and the place where I spent seven years of graduate study."
+description: "Founded in 1755, the oldest university in Russia — and the place where I spent nine years — seven of them in graduate study."
 hero_caption: "Flying over the Main Building and the Sparrow Hills campus, Moscow, 2017. Footage: Vecteezy."
 
 stats:
@@ -22,7 +22,7 @@ lead: >-
   written by Mikhail Lomonosov and carried to the Empress by Ivan Shuvalov. It is a public research university
   with 43 faculties, 15 research institutes and more than 300 departments, around 40,000 students and 5,000
   academic staff — and it remains the highest-placed Russian university in the QS World University Rankings
-  (105th in the 2026 edition).
+  (94th, tied, in the 2025 edition).
 
 history:
   kicker: "1755"
@@ -76,14 +76,14 @@ building:
     caption: "The Main Building and the Sparrow Hills campus from the air: the central tower, the wings with their dormitories, and the park that surrounds them."
 
 personal:
-  kicker: "2018—2024"
-  title: "Seven years on the same hill"
+  kicker: "2018—2026"
+  title: "Nine years on the same hill"
   paragraphs:
     - >-
       I arrived in 2018 for a year of Russian at the Institute of Russian Language and Culture, stayed for a
       master's degree in physics, and defended my doctoral thesis at the Faculty of Physics in September 2024.
       The Chair of Atmospheric Physics, where I worked under Prof. Artem M. Padokhin, sits beside the Main
-      Building; my doctoral work on ionospheric modelling and GNSS corrections was done there.
+      Building; my doctoral work on ionospheric modelling and GNSS corrections was done there. From September 2025 I stayed on there as a junior researcher, part-time from 2026, until I left Moscow in August 2026 — nine years on the same hill in all.
   timeline:
     - period: "2018.03 – 2019.06"
       what: "Institute of Russian Language and Culture"
