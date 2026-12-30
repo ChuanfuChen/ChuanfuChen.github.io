@@ -19,7 +19,15 @@
 {%- assign ext = parts.last | downcase -%}
 {%- assign raster = false -%}
 {%- if ext == 'jpg' or ext == 'jpeg' or ext == 'png' or ext == 'tiff' -%}{%- assign raster = true -%}{%- endif -%}
-{%- assign base = include.path | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.tiff' -%}
+{%- comment -%}
+  Strip the extension by dropping the last dot-segment instead of string-replacing
+  a lower-cased one, so a file saved as `.JPG` (wechat_qr.JPG) still resolves to the
+  `<name>-<width>.webp` variants imagemagick writes; otherwise the srcset points at
+  `<name>.JPG-480.webp`, every candidate 404s, and the picture renders broken even
+  though the original file is fine.
+{%- endcomment -%}
+{%- assign stem_parts = parts.size | minus: 1 -%}
+{%- assign base = parts | slice: 0, stem_parts | join: '.' -%}
 {%- assign sizes = include.sizes | default: '100vw' -%}
 {%- assign loading = include.loading | default: 'lazy' -%}
 {%- assign decoding = include.decoding | default: 'async' -%}

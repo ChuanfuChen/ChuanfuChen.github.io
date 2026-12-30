@@ -1,6 +1,8 @@
-{% assign img_path = include.path | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.tiff' | remove: '.gif' %}
 {% assign parts = include.path | split: '.' %}
-{% assign ext = parts.last %}
+{% assign ext = parts.last | downcase %}
+{% comment %}Drop the last dot-segment so an upper-case extension (.JPG) still maps to the <name>-<width>.webp set{% endcomment %}
+{% assign stem_parts = parts.size | minus: 1 %}
+{% assign img_path = parts | slice: 0, stem_parts | join: '.' %}
 
 <figure
   {% if include.slot %}
