@@ -50,14 +50,9 @@ sections:
     type: bullets
     items:
       - >-
-        陈川福，男，1992-12-13，物理数学博士，大连海事大学兴海副教授，交通运输北斗卫星导航系统应用专
-        家组专家。国家留学基金委（CSC）公派赴俄，在罗蒙诺索夫莫斯科国立大学物理系硕博连读，为所在研
-        究方向近十年来首位获博士学位的毕业生，现兼任该系初级研究员。
+        陈川福，男，1992-12-13，物理数学博士，大连海事大学兴海副教授，交通运输北斗卫星导航系统应用专家组专家。国家留学基金委（CSC）公派赴俄，在罗蒙诺索夫莫斯科国立大学物理系硕博连读，为所在研究方向近十年来首位获博士学位的毕业生，现兼任该系初级研究员。
       - >-
-        围绕北斗与伽利略卫星导航信号开展电离层物理研究。以第一作者发表的研究表明，采用单频宽带信号测
-        量电离层总电子含量，噪声水平与传统双频组合相近。研究成果发表于 <em>Journal of Geophysical
-        Research: Space Physics</em>、<em>The Astrophysical Journal</em> 和
-        <em>Sensors</em> 等期刊。曾参与华为俄罗斯研究院光刻机项目研发，获“极限洞察奖”。
+        围绕北斗与伽利略卫星导航信号开展电离层物理研究。以第一作者发表的研究表明，采用单频宽带信号测量电离层总电子含量，噪声水平与传统双频组合相近。研究成果发表于 <em>Journal of Geophysical Research: Space Physics</em>、<em>The Astrophysical Journal</em> 和 <em>Sensors</em> 等期刊。曾参与华为俄罗斯研究院光刻机项目研发，获“极限洞察奖”。
 
   - id: education
     title: 教育背景
@@ -94,8 +89,7 @@ sections:
       - >-
         <strong>卫星导航信号处理</strong>　北斗 B2 与伽利略 E5 超宽带 AltBOC 信号的单频电离层探测
       - >-
-        <strong>数学物理与电磁理论</strong>　基于麦克斯韦方程组分析电磁波传播，运用傅里叶变换、时频分析与
-        小波分析研究电离层扰动及 GNSS 信号反演。
+        <strong>数学物理与电磁理论</strong>　基于麦克斯韦方程组分析电磁波传播，运用傅里叶变换、时频分析与小波分析研究电离层扰动及 GNSS 信号反演。
       - >-
         <strong>电离层物理与建模</strong>　电离层总电子含量（TEC）和全球电子总量（GEC）的时空变化
       - >-
@@ -150,8 +144,7 @@ sections:
         role: 助理教授
         org: 莫斯科国立大学物理系
         note: >-
-          讲授《环境遥感物理基础》。参与课程教学体系建设与教学材料编写，课程材料获俄罗斯
-          科学院专家“优秀”评价。
+          讲授《环境遥感物理基础》。参与课程教学体系建设与教学材料编写，课程材料获俄罗斯科学院专家“优秀”评价。
         logo: msu
         url: /zh/msu/
   - id: appointments
@@ -188,20 +181,16 @@ sections:
           指导 6 名本科生；为 2027 届设计 6 项毕业设计课题，并逐项完成实验验证。
         logo: dlmu
       - text: >-
-          <strong>本科毕业设计实验：</strong>GPS 单频伪距定位、中国近海电离层格网插值、
-          北斗 B1I 伪距多路径、GPS 载波相位周跳检测、北斗三号广播轨道评估、GPS L1 C/A
-          信号捕获仿真。
+          <strong>本科毕业设计实验：</strong>GPS 单频伪距定位、中国近海电离层格网插值、北斗 B1I 伪距多路径、GPS 载波相位周跳检测、北斗三号广播轨道评估、GPS L1 C/A 信号捕获仿真。
   - id: outreach
     title: 学术影响
     icon: fa-solid fa-bullhorn
     type: bullets
     items:
       - >-
-        <strong>媒体报道。</strong>第一作者论文关于北斗与伽利略 AltBOC 信号的研究获俄罗斯科学媒体
-        <em>Scientific Russia</em> 和 <em>Naked Science</em> 报道。
+        <strong>媒体报道。</strong>第一作者论文关于北斗与伽利略 AltBOC 信号的研究获俄罗斯科学媒体 <em>Scientific Russia</em> 和 <em>Naked Science</em> 报道。
       - >-
-        <strong>传播关注度。</strong>该论文的 Altmetric 关注度得分为 19，在同期同刊成果中位列第 96
-        百分位。
+        <strong>传播关注度。</strong>该论文的 Altmetric 关注度得分为 19，在同期同刊成果中位列第 96 百分位。
 
   - id: contributions
     title: 代表性研究成果
@@ -209,21 +198,13 @@ sections:
     type: bullets
     items:
       - >-
-        <strong>单频宽带信号探测电离层。</strong>对比北斗 B2 与伽利略 E5 的观测数据，发现单频 AltBOC
-        码相组合估计 TEC 的噪声水平与传统双频载波相位组合接近。ACRG 测站为期两周的高采样率观测表明，
-        在卫星高度角 60°–90° 时，北斗 B2(a+b) 单频组合与 B1/B3 双频组合的 100 秒 TEC 均方根平均值均
-        为 0.09 TECU（<em>Sensors</em>，2024，第一作者）。
+        <strong>单频宽带信号探测电离层。</strong>对比北斗 B2 与伽利略 E5 的观测数据，发现单频 AltBOC 码相组合估计 TEC 的噪声水平与传统双频载波相位组合接近。ACRG 测站为期两周的高采样率观测表明，在卫星高度角 60°–90° 时，北斗 B2(a+b) 单频组合与 B1/B3 双频组合的 100 秒 TEC 均方根平均值均为 0.09 TECU（<em>Sensors</em>，2024，第一作者）。
       - >-
-        <strong>广播模型与全球电子总量。</strong>对比 Klobuchar、BDGIM 和 NeQuickG 三种广播模型对全球
-        电子总量变化的表征，分析不同模型描述电离层长期变化的适用性（<em>Журнал
-        радиоэлектроники</em>，2025，第一作者）。
+        <strong>广播模型与全球电子总量。</strong>对比 Klobuchar、BDGIM 和 NeQuickG 三种广播模型对全球电子总量变化的表征，分析不同模型描述电离层长期变化的适用性（<em>Журнал радиоэлектроники</em>，2025，第一作者）。
       - >-
-        <strong>电离层模型与定位性能。</strong>参与九种电离层模型的国际联合评估，分别从总电子含量和
-        定位误差两个方面比较模型性能（<em>Sensors</em>，2023）。
+        <strong>电离层模型与定位性能。</strong>参与九种电离层模型的国际联合评估，分别从总电子含量和定位误差两个方面比较模型性能（<em>Sensors</em>，2023）。
       - >-
-        <strong>卫星观测与电离层波动。</strong>与 Victor I. Zakharov 教授合作，利用 Swarm 和 CSES 卫星
-        数据研究电离层中尺度波动。摘要收入第六届“湍流、大气动力学与气候”国际会议摘要集（莫斯科，
-        2026，第 236 页，第二作者）。
+        <strong>卫星观测与电离层波动。</strong>与 Victor I. Zakharov 教授合作，利用 Swarm 和 CSES 卫星数据研究电离层中尺度波动。摘要收入第六届“湍流、大气动力学与气候”国际会议摘要集（莫斯科， 2026，第 236 页，第二作者）。
 
   - id: honors
     title: 荣誉与奖励（共 32 项，择列）
@@ -272,18 +253,14 @@ sections:
     icon: fa-solid fa-microphone-lines
     type: entries
     note: >-
-      累计参加学术会议与研讨会 50 余场。在俄罗斯科学院空间研究所、日地物理研究所、地磁学、电离层与
-      电波传播研究所分别作报告 6 次、6 次和 2 次，在罗蒙诺索夫国际青年学者学术会议作报告 4 次。以下
-      按年月列出代表性活动。
+      累计参加学术会议与研讨会 50 余场。在俄罗斯科学院空间研究所、日地物理研究所、地磁学、电离层与电波传播研究所分别作报告 6 次、6 次和 2 次，在罗蒙诺索夫国际青年学者学术会议作报告 4 次。以下按年月列出代表性活动。
     items:
       - period: "2026.11"
         text: >-
-          哈尔滨工业大学（深圳）第十五届卓越青年学者神舟论坛，报告《电离层环境感知与可靠瞬时导航定位
-          研究》
+          哈尔滨工业大学（深圳）第十五届卓越青年学者神舟论坛，报告《电离层环境感知与可靠瞬时导航定位研究》
       - period: "2026.11"
         text: >-
-          第六届“湍流、大气动力学与气候”国际会议，莫斯科，线上参会并合著 Swarm 与 CSES 电离层研究
-          摘要
+          第六届“湍流、大气动力学与气候”国际会议，莫斯科，线上参会并合著 Swarm 与 CSES 电离层研究摘要
       - period: "2026.11"
         text: 中国航海学会第五届船舶机电学术会议，参会
       - period: "2026.10"
@@ -299,8 +276,7 @@ sections:
         text: 华为终端算法峰会，莫斯科，合著 GNSS 电离层层析成像与遥感报告
       - period: "2024.05"
         text: >-
-          俄罗斯科学院地磁学、电离层与电波传播研究所，ПРОГНОЗ-2024，第一作者，BDGIM 与 NeQuickG
-          模型中的全球电子总量
+          俄罗斯科学院地磁学、电离层与电波传播研究所，ПРОГНОЗ-2024，第一作者，BDGIM 与 NeQuickG 模型中的全球电子总量
       - period: "2024.03"
         text: >-
           俄罗斯科学院西伯利亚分院日地物理研究所“电离层无线电探测”研讨会，合著全球电子总量研究报告
@@ -310,8 +286,7 @@ sections:
         text: 受邀参加洛巴切夫斯基大学“科学无国界”独联体青年科学家国际论坛
       - period: "2020.11"
         text: >-
-          莫斯科国立大学罗蒙诺索夫国际青年学者学术会议，报告单站 GNSS 观测对 BDGIM 的检验，获物理类
-          优秀报告奖
+          莫斯科国立大学罗蒙诺索夫国际青年学者学术会议，报告单站 GNSS 观测对 BDGIM 的检验，获物理类优秀报告奖
       - period: "2019.04"
         text: 莫斯科国立大学第 26 届罗蒙诺索夫国际学术会议，俄语口头报告《我眼中的当代中国教育》
 
@@ -357,60 +332,31 @@ sections:
     note: 期刊论文 5 篇，会议论文与摘要 8 篇，第一作者 6 篇。以下按年份倒序合列。
     items:
       - >-
-        Zakharov, V. I., &amp; Chen, Chuanfu (2026). Исследования мезомасштабных волн в ионосфере по
-        данным миссий Swarm и CSES. Turbulence, Atmospheric Dynamics and Climate, 6th International
-        Conference, Moscow, 17–19 November, p. 236. ISBN 978-5-89155-486-3.
+        Zakharov, V. I., &amp; Chen, Chuanfu (2026). Исследования мезомасштабных волн в ионосфере по данным миссий Swarm и CSES. Turbulence, Atmospheric Dynamics and Climate, 6th International Conference, Moscow, 17–19 November, p. 236. ISBN 978-5-89155-486-3.
       - >-
-        Zhang, J., Xu, Z., Shen, C., Zhou, Y., Bogdanova, Y. V., E, P., Ren, N., Ma, L., Cheng, K.,
-        Chen, Chuanfu, et al. (2026). Resolving fine-scale undulations on the low-to-midlatitude
-        magnetopause. <em>Journal of Geophysical Research: Space Physics</em>, 131, e2026JA035211.
-        DOI: <a href="https://doi.org/10.1029/2026JA035211">10.1029/2026JA035211</a>.
+        Zhang, J., Xu, Z., Shen, C., Zhou, Y., Bogdanova, Y. V., E, P., Ren, N., Ma, L., Cheng, K., Chen, Chuanfu, et al. (2026). Resolving fine-scale undulations on the low-to-midlatitude magnetopause. <em>Journal of Geophysical Research: Space Physics</em>, 131, e2026JA035211. DOI: <a href="https://doi.org/10.1029/2026JA035211">10.1029/2026JA035211</a>.
       - >-
-        Cheng, K., Shen, C., Liu, K., Mousavi, A., Ma, L., Zhou, Y., &amp; Chen, Chuanfu (2026).
-        Influence of Solar Wind Parameters on Pickup Ion Beam Instabilities Upstream of Mars: Linear
-        Analysis. <em>The Astrophysical Journal</em>, 1004(2), 170. DOI:
-        <a href="https://doi.org/10.3847/1538-4357/ae6a88">10.3847/1538-4357/ae6a88</a>.
+        Cheng, K., Shen, C., Liu, K., Mousavi, A., Ma, L., Zhou, Y., &amp; Chen, Chuanfu (2026). Influence of Solar Wind Parameters on Pickup Ion Beam Instabilities Upstream of Mars: Linear Analysis. <em>The Astrophysical Journal</em>, 1004(2), 170. DOI: <a href="https://doi.org/10.3847/1538-4357/ae6a88">10.3847/1538-4357/ae6a88</a>.
       - >-
-        Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Chen, Chuanfu, Pavlov, I., Vesnin, A.,
-        &amp; Danilchuk, E. (2025). GNSS AltBOC Signals and Their Perspectives for Ionospheric TEC
-        Studies. <em>Physics of Auroral Phenomena</em>, Apatity.
+        Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Chen, Chuanfu, Pavlov, I., Vesnin, A., &amp; Danilchuk, E. (2025). GNSS AltBOC Signals and Their Perspectives for Ionospheric TEC Studies. <em>Physics of Auroral Phenomena</em>, Apatity.
       - >-
-        Chen, Chuanfu, Padokhin, A. M., Ivanov, A. I., &amp; Pavlov, I. A. (2025). Особенности
-        представления глобального электронного содержания в операционных ионосферных моделях
-        Клобучара, BDGIM и NeQuickG. <em>Журнал радиоэлектроники</em>, 1. DOI:
-        <a href="https://doi.org/10.30898/1684-1719.2025.1.4">10.30898/1684-1719.2025.1.4</a>.
+        Chen, Chuanfu, Padokhin, A. M., Ivanov, A. I., &amp; Pavlov, I. A. (2025). Особенности представления глобального электронного содержания в операционных ионосферных моделях Клобучара, BDGIM и NeQuickG. <em>Журнал радиоэлектроники</em>, 1. DOI: <a href="https://doi.org/10.30898/1684-1719.2025.1.4">10.30898/1684-1719.2025.1.4</a>.
       - >-
-        Chen, Chuanfu, Pavlov, I., Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Danilchuk, E.,
-        &amp; Vesnin, A. (2024). Galileo and BeiDou AltBOC Signals and Their Perspectives for
-        Ionospheric TEC Studies. <em>Sensors</em>, 24(19), 6472. DOI:
-        <a href="https://doi.org/10.3390/s24196472">10.3390/s24196472</a>.
+        Chen, Chuanfu, Pavlov, I., Padokhin, A. M., Yasyukevich, Y. V., Demyanov, V., Danilchuk, E., &amp; Vesnin, A. (2024). Galileo and BeiDou AltBOC Signals and Their Perspectives for Ionospheric TEC Studies. <em>Sensors</em>, 24(19), 6472. DOI: <a href="https://doi.org/10.3390/s24196472">10.3390/s24196472</a>.
       - >-
-        Padokhin, A. M., &amp; Chen, Chuanfu (2024). GNSS, ionospheric tomography and remote sensing,
-        natural and artificial ionospheric disturbances and their influence on GNSS and positioning.
-        <em>Huawei Device Algorithm Summit</em>, Moscow.
+        Padokhin, A. M., &amp; Chen, Chuanfu (2024). GNSS, ionospheric tomography and remote sensing, natural and artificial ionospheric disturbances and their influence on GNSS and positioning. <em>Huawei Device Algorithm Summit</em>, Moscow.
       - >-
-        Chen, Chuanfu, &amp; Padokhin, A. M. (2024). Особенности представления GEC в операционных
-        моделях BDGIM и NeQuickG. <em>ПРОГНОЗ-2024</em>, Moscow.
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2024). Особенности представления GEC в операционных моделях BDGIM и NeQuickG. <em>ПРОГНОЗ-2024</em>, Moscow.
       - >-
-        Padokhin, A. M., Chen, Chuanfu, Ivanov, A. I., Yasyukevich, Y. V., &amp; Vesnin, A. (2024).
-        Особенности представления GEC в моделях NeQuickG, BDGIM и глобальных ионосферных моделях.
-        <em>Ionospheric Radio Sounding</em>, Institute of Solar-Terrestrial Physics.
+        Padokhin, A. M., Chen, Chuanfu, Ivanov, A. I., Yasyukevich, Y. V., &amp; Vesnin, A. (2024). Особенности представления GEC в моделях NeQuickG, BDGIM и глобальных ионосферных моделях. <em>Ionospheric Radio Sounding</em>, Institute of Solar-Terrestrial Physics.
       - >-
-        Yasyukevich, Y. V., Zatolokin, D., Padokhin, A. M., Yuan, Y., Yasyukevich, A., Chen, Chuanfu,
-        Wang, N., Nava, B., Li, Z., &amp; Vesnin, A. (2023). Klobuchar, NeQuickG, BDGIM, GLONASS,
-        IRI-2016, IRI-2012, IRI-Plas, NeQuick2, and GEMTEC Ionospheric Models: A Comparison in Total
-        Electron Content and Positioning Domains. <em>Sensors</em>, 23(10), 4773. DOI:
-        <a href="https://doi.org/10.3390/s23104773">10.3390/s23104773</a>.
+        Yasyukevich, Y. V., Zatolokin, D., Padokhin, A. M., Yuan, Y., Yasyukevich, A., Chen, Chuanfu, Wang, N., Nava, B., Li, Z., &amp; Vesnin, A. (2023). Klobuchar, NeQuickG, BDGIM, GLONASS, IRI-2016, IRI-2012, IRI-Plas, NeQuick2, and GEMTEC Ionospheric Models: A Comparison in Total Electron Content and Positioning Domains. <em>Sensors</em>, 23(10), 4773. DOI: <a href="https://doi.org/10.3390/s23104773">10.3390/s23104773</a>.
       - >-
-        Chen, Chuanfu, &amp; Padokhin, A. M. (2022). Тестирование модели ионосферной задержки BDGIM в
-        регионе Китая. <em>Modern Problems of Remote Sensing of the Earth from Space</em>, Moscow.
-        DOI: <a href="https://doi.org/10.21046/20DZZconf-2022a">10.21046/20DZZconf-2022a</a>.
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2022). Тестирование модели ионосферной задержки BDGIM в регионе Китая. <em>Modern Problems of Remote Sensing of the Earth from Space</em>, Moscow. DOI: <a href="https://doi.org/10.21046/20DZZconf-2022a">10.21046/20DZZconf-2022a</a>.
       - >-
-        Chen, Chuanfu, &amp; Padokhin, A. M. (2020). Тестирование ионосферной модели BDGIM в средних
-        широтах на основе данных одиночного GNSS-приемника. <em>Lomonosov 2020</em>, Moscow.
+        Chen, Chuanfu, &amp; Padokhin, A. M. (2020). Тестирование ионосферной модели BDGIM в средних широтах на основе данных одиночного GNSS-приемника. <em>Lomonosov 2020</em>, Moscow.
       - >-
-        Chen, Chuanfu (2019). Мое видение современного китайского образования. <em>XXVI Международная
-        конференция студентов, аспирантов и молодых учёных «Ломоносов-2019»</em>, Москва, 8–12 апреля.
+        Chen, Chuanfu (2019). Мое видение современного китайского образования. <em>XXVI Международная конференция студентов, аспирантов и молодых учёных «Ломоносов-2019»</em>, Москва, 8–12 апреля.
 
   - id: dissertation
     title: 博士学位论文
@@ -418,5 +364,4 @@ sections:
     type: bullets
     items:
       - >-
-        <strong>北斗 BDGIM 模型、伽利略 NeQuickG 模型及超宽带全球卫星导航系统信号在电离层参数估计
-        问题中的应用。</strong>罗蒙诺索夫莫斯科国立大学物理系。
+        <strong>北斗 BDGIM 模型、伽利略 NeQuickG 模型及超宽带全球卫星导航系统信号在电离层参数估计问题中的应用。</strong>罗蒙诺索夫莫斯科国立大学物理系。
