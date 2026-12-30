@@ -73,9 +73,14 @@ layout: default
                     <div class="cv-item-date">
                       <span class="badge cv-badge">{{ item.period }}</span>
                       {% if item.logo %}
+                        {% if item.logo_light %}
+                          {% assign cv_logo_light = item.logo_light %}
+                        {% else %}
+                          {% assign cv_logo_light = item.logo | append: '-blue' %}
+                        {% endif %}
                         <div class="cv-item-logo">
                           <img
-                            src="{{ '/assets/img/logos/' | append: item.logo | append: '-blue.svg' | relative_url }}"
+                            src="{{ '/assets/img/logos/' | append: cv_logo_light | append: '.svg' | relative_url }}"
                             alt="{{ item.org }} logo"
                             class="cv-logo cv-logo-light"
                             loading="lazy"

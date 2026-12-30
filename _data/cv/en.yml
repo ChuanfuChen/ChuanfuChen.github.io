@@ -151,6 +151,7 @@ sections:
           Analyzed mathematical and physical problems for a lithography R&amp;D team.
           Received the Extreme Insight Award.
         logo: huawei
+        logo_light: huawei-red
       - period: "2022.09 – 2023.06"
         role: Lecturer
         org: Lomonosov Moscow State University, Faculty of Physics

@@ -139,6 +139,7 @@ sections:
         note: >-
           参与光刻机项目研发，负责复杂工程问题的数学与物理分析，获研究院“极限洞察奖”。
         logo: huawei
+        logo_light: huawei-red
       - period: "2022.09 — 2023.06"
         role: 讲师
         org: 莫斯科国立大学物理系
